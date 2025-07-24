@@ -9,3 +9,29 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+
+@keyframes dash {
+    to {
+        background-position: 100% 0;
+    }
+}
+
+.animate-dash {
+    background-image: repeating-linear-gradient(to right,
+            #3b82f6 0px,
+            #bbc3d1 10px,
+            transparent 10px,
+            transparent 20px);
+    background-size: 40px 2px;
+    animation: dash 35S linear infinite;
+}
+
+.main-div {
+    display: flex;
+    height: 172.875rem;
+    padding: 5rem 0rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+}
