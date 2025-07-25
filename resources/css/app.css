@@ -35,3 +35,8 @@
     align-items: center;
     gap: 2.5rem;
 }
+
+.smooth-fallback {
+    border-radius: 32px;
+    overflow: hidden;
+}

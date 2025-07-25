@@ -10,9 +10,8 @@
 
 <body>
     <div id="header"></div>
-    <div id="topmenu"></div>
-    <div class="w-full h-1 overflow-hidden bg-transparent relative animate-dash">
-    </div>
+    {{-- <div class="w-full h-1 overflow-hidden bg-transparent relative animate-dash">
+    </div> --}}
     <div id="app"></div>
     <div id="footer"></div>
 </body>
