@@ -1,5 +1,5 @@
-import HeroSection from '../homepage/HeroSection';
-import PromotionBanner from '../homepage/PromotionBanner';
+import PromotionBanner from '../../../common/PromotionBannerComponent';
+import HeroSection from '../homepage/hero/HeroSection';
 
 export default function HeaderComponent() {
     return (

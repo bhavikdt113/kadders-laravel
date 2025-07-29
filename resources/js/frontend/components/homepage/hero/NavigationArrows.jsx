@@ -1,5 +1,7 @@
 "use client";
-import * as React from "react";
+
+import { ArrowLeft } from "../../../../common/icons/ArrowLeft";
+import { ArrowRight } from "../../../../common/icons/ArrowRight";
 
 function NavigationArrows({ onNext, onPrev, currentSlide, totalSlides }) {
   const handleKeyDown = (event, action) => {
@@ -19,12 +21,7 @@ function NavigationArrows({ onNext, onPrev, currentSlide, totalSlides }) {
         role="button"
         tabIndex={0}
       >
-        <div
-          dangerouslySetInnerHTML={{
-            __html:
-              "<svg width=\"78\" height=\"78\" viewBox=\"0 0 78 78\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"arrow-icon\" style=\"width: 76.364px; height: 76.364px; flex-shrink: 0; aspect-ratio: 76.36/76.36; position: relative\"> <path d=\"M61.2727 39H16.7273M16.7273 39L39 61.2727M16.7273 39L39 16.7273\" stroke=\"white\" stroke-width=\"4.51613\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
-          }}
-        />
+        <ArrowLeft height={78} width={78} />
       </button>
 
       <button
@@ -35,12 +32,7 @@ function NavigationArrows({ onNext, onPrev, currentSlide, totalSlides }) {
         role="button"
         tabIndex={0}
       >
-        <div
-          dangerouslySetInnerHTML={{
-            __html:
-              "<svg width=\"78\" height=\"78\" viewBox=\"0 0 78 78\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" class=\"arrow-icon\" style=\"width: 76.364px; height: 76.364px; flex-shrink: 0; aspect-ratio: 76.36/76.36; position: relative\"> <path d=\"M16.7273 39H61.2727M61.2727 39L39 16.7273M61.2727 39L39 61.2727\" stroke=\"white\" stroke-width=\"4.51613\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
-          }}
-        />
+        <ArrowRight height={78} width={78} />
       </button>
     </div>
   );

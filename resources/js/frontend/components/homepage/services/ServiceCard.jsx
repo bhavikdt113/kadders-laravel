@@ -1,34 +1,21 @@
 import React from 'react';
-import { ArrowIcon } from './ArrowIcon';
-import { BrowserMockup } from './BrowserMockup';
+import { ArrowUpRight } from '../../../../common/icons/ArrowUpRight';
 
 export const ServiceCard = ({ title, description }) => {
     return (
-        <article className="flex relative gap-6 items-start self-stretch p-6 rounded-[32px] max-sm:p-4">
-            <div className="flex relative flex-col gap-6 items-start self-stretch px-6 py-12 flex-[1_0_0]">
-                <div className="flex relative flex-col gap-5 items-start self-stretch">
-                    <h3 className="relative self-stretch text-3xl font-medium tracking-tighter leading-10 text-white">
-                        {title}
-                    </h3>
-                    <div className="flex relative flex-col gap-4 items-start self-stretch">
-                        <p className="relative self-stretch text-base tracking-normal leading-6 text-neutral-300">
-                            {description}
-                        </p>
+        <div className="self-stretch p-6 rounded-[32px] inline-flex justify-start items-center gap-6">
+            <div className="flex-1 self-stretch px-6 py-12 inline-flex flex-col justify-start items-start gap-6">
+                <div className="self-stretch flex flex-col justify-start items-start gap-5">
+                    <div className="self-stretch justify-start text-white text-3xl font-medium font-['Mona_Sans'] leading-10">Custom Web Development Services</div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <div className="self-stretch justify-start text-neutral-300 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">We build fast, responsive websites using modern frameworks like React and Next.js — designed for performance, scalability, and real-world results.</div>
                     </div>
                 </div>
-                <button
-                    className="flex relative gap-2 justify-center items-center px-6 py-4 rounded-2xl border border-sky-500 border-solid bg-white bg-opacity-10 hover:bg-opacity-20 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-900 transition-all duration-200"
-                    aria-label={`Learn more about ${title}`}
-                >
-                    <span className="relative text-lg font-semibold leading-5 text-sky-500">
-                        Know more
-                    </span>
-                    <ArrowIcon />
-                </button>
+                <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="true" data-size="btn_md" data-state="Default" data-veriant="Secondary" className="px-6 py-4 bg-white/10 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] outline outline-1 outline-offset-[-1px] outline-sky-500 inline-flex justify-center items-center gap-2 overflow-hidden">
+                    <div className="justify-start text-sky-500 text-lg font-semibold font-['Mona_Sans'] leading-snug">Know more</div>
+                    <ArrowUpRight height={20} width={20} />
+                </div>
             </div>
-            <div className="max-md:hidden">
-                <BrowserMockup />
-            </div>
-        </article>
+        </div>
     );
 };

@@ -10,7 +10,6 @@
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
 
-
 @keyframes dash {
     to {
         background-position: 100% 0;
@@ -39,4 +38,33 @@
 .smooth-fallback {
     border-radius: 32px;
     overflow: hidden;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    height: 4px;
+    /* Thinner scrollbar */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #cbd5e1;
+    /* Slate-300 track color */
+    border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #0ea5e9;
+    /* Sky-500 thumb color */
+    border-radius: 9999px;
+    border: 1px solid #cbd5e1;
+    /* Match border with track for a line look */
+}
+
+.custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #0ea5e9 #cbd5e1;
+    /* Thumb | Track for Firefox */
 }

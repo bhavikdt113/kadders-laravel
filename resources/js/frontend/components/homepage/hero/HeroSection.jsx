@@ -1,9 +1,9 @@
 "use client";
 import * as React from "react";
-import Navigation from "./Navigation";
 import HeroContent from "./HeroContent";
 import NavigationArrows from "./NavigationArrows";
 import PaginationDots from "./PaginationDots";
+import Navigation from "../../../../common/Navigation";
 
 function HeroSection() {
     const [currentSlide, setCurrentSlide] = React.useState(0);
@@ -11,7 +11,7 @@ function HeroSection() {
     const slides = [
         {
             id: 1,
-            backgroundImage: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+            backgroundImage: "/assets/images/hero1.jpg",
             title: "Empowering Digital Transformation for Modern Enterprises",
             description: "Kadders is your trusted IT partner delivering scalable software, cloud, and consulting solutions tailored for business growth.",
             color: "bg-sky-500",
@@ -19,7 +19,7 @@ function HeroSection() {
         },
         {
             id: 2,
-            backgroundImage: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+            backgroundImage: "/assets/images/hero2.jpg",
             title: "Innovative Cloud Solutions for Challenges",
             description: "Transform your business with cutting-edge cloud infrastructure and AI-powered solutions designed for scalability and performance.",
             color: "bg-sky-500",
@@ -27,7 +27,7 @@ function HeroSection() {
         },
         {
             id: 3,
-            backgroundImage: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+            backgroundImage: "/assets/images/hero3.jpg",
             title: "Expert Consulting Services for Digital Excellence",
             description: "Our team of experts provides strategic guidance and technical expertise to accelerate your digital transformation journey.",
             color: "bg-sky-500",
@@ -35,7 +35,7 @@ function HeroSection() {
         },
         {
             id: 4,
-            backgroundImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80",
+            backgroundImage: "/assets/images/hero4.jpg",
             title: "Scalable Software Development Solutions",
             description: "Custom software development that grows with your business, built with modern technologies and best practices.",
             color: "bg-sky-500",
@@ -58,24 +58,19 @@ function HeroSection() {
     React.useEffect(() => {
         const interval = setInterval(() => {
             nextSlide();
-        }, 5000);
+        }, 7000);
 
         return () => clearInterval(interval);
     }, []);
 
     return (
-        <>
-            <link
-                href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
-                rel="stylesheet"
-            />
-
-            <main
-                className="smooth-fallback flex relative flex-col gap-32 items-start self-stretch px-6 pt-6 pb-20 h-[920px] rounded-[32px] max-md:gap-20 max-md:p-5 max-md:h-auto max-md:min-h-[800px] max-sm:gap-16 max-sm:p-4 max-sm:h-auto max-sm:rounded-3xl max-sm:min-h-[700px] bg-cover bg-center bg-no-repeat transition-all duration-1000 ease-in-out"
-                style={{
-                    backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url(${slides[currentSlide].backgroundImage})`
-                }}
-            >
+        <main
+            className="relative flex flex-col items-start gap-24 md:gap-28 lg:gap-32 px-4 sm:px-6 md:px-10 lg:px-20 pt-6 pb-20 rounded-2xl md:rounded-[32px] min-h-[700px] sm:min-h-[800px] md:min-h-[920px] transition-all duration-1000 ease-in-out bg-cover bg-center bg-no-repeat"
+            style={{
+                backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url(${slides[currentSlide].backgroundImage})`
+            }}
+        >
+            <div className="w-full max-w-7xl mx-auto">
                 <Navigation />
                 <HeroContent
                     title={slides[currentSlide].title}
@@ -94,8 +89,8 @@ function HeroSection() {
                     color={slides[currentSlide].color}
                     borderColor={slides[currentSlide].borderColor}
                 />
-            </main>
-        </>
+            </div>
+        </main>
     );
 }
 

@@ -1,5 +1,5 @@
 "use client";
-import * as React from "react";
+import { BadgeTransparent } from "../../../../common/badges/BadgeTransparent";
 
 function HeroContent({ title, description }) {
     return (
@@ -7,9 +7,7 @@ function HeroContent({ title, description }) {
             <div className="self-stretch inline-flex flex-col justify-start items-start gap-10 w-1/2">
                 <div className="self-stretch flex flex-col justify-start items-start gap-8">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
-                        <div className="size- px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
-                            <div className="text-center justify-start text-neutral-50 text-sm font-semibold font-['Mona_Sans'] uppercase leading-tight tracking-widest">Build. Scale. Elevate</div>
-                        </div>
+                        <BadgeTransparent badgeTitle="Build. Scale. Elevate" />
                         <div className="self-stretch justify-start text-white text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">{title}</div>
                     </div>
                     <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-loose">{description}</div>
