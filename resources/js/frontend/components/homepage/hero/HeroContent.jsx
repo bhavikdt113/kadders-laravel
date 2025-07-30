@@ -3,20 +3,20 @@ import { BadgeTransparent } from "../../../../common/badges/BadgeTransparent";
 
 function HeroContent({ title, description }) {
     return (
-        <section className="flex relative flex-col gap-10 items-start self-stretch py-0 pl-20 max-md:py-0 max-md:pr-52 max-md:pl-10 max-sm:px-5 max-sm:py-0">
-            <div className="self-stretch inline-flex flex-col justify-start items-start gap-10 w-1/2">
-                <div className="self-stretch flex flex-col justify-start items-start gap-8">
-                    <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
-                        <BadgeTransparent badgeTitle="Build. Scale. Elevate" />
-                        <div className="self-stretch justify-start text-white text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">{title}</div>
-                    </div>
-                    <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-loose">{description}</div>
+        <div className="self-stretch pl-1 lg:pl-14 xl:pl-14 2xl:pl-14 pr-[10px] md:pr-[300px] lg:pr-[300px] xl:pr-[300px] inline-flex flex-col justify-start items-start gap-10">
+            <div className="self-stretch flex flex-col justify-start items-start gap-8">
+                <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
+                    <BadgeTransparent badgeTitle="Build. Scale. Elevate" />
                 </div>
-                <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-size="btn_lg" data-state="Default" data-veriant="Default" className="size- px-8 py-5 bg-sky-500 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] inline-flex justify-center items-center gap-2 overflow-hidden">
-                    <div className="justify-start text-white text-lg font-semibold font-['Mona_Sans'] leading-snug">Contact us today</div>
+                <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
+                    <div className="self-stretch justify-start text-white text-2xl lg:text-4xl xl:text-6xl 2xl:text-6xl font-medium font-['Mona_Sans'] leading-[30px] md:leading-[30px] lg:leading-[40px] xl:leading-[76.80px]">{title}</div>
                 </div>
+                <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-[30px]">{description}</div>
             </div>
-        </section>
+            <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-size="btn_lg" data-state="Default" data-veriant="Default" className="px-8 py-5 bg-sky-500 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] inline-flex justify-center items-center gap-2 overflow-hidden">
+                <div className="justify-start text-white text-lg font-semibold font-['Mona_Sans'] leading-snug">Contact us today</div>
+            </div>
+        </div>
     );
 }
 

@@ -1,7 +1,7 @@
 export const TechnologiesSection = () => {
     return (
-        <div className="self-stretch px-20 py-48 bg-white inline-flex flex-col justify-start items-start gap-20">
-            <div className="self-stretch pr-72 flex flex-col justify-start items-start gap-6">
+        <div className="self-stretch md:px-20 py-48 bg-white inline-flex flex-col justify-start items-start gap-20">
+            <div className="self-stretch md:pr-72 flex flex-col justify-start items-start gap-6">
                 <div className="self-stretch flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2">
                         <div className="px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">

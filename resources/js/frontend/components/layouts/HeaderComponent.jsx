@@ -3,9 +3,12 @@ import HeroSection from '../homepage/hero/HeroSection';
 
 export default function HeaderComponent() {
     return (
-        <div className="app-component">
-            <PromotionBanner />
-            <div className="p-8">
+        <div className="header-section max-w-[1920px] mx-auto">
+            <div>
+                <PromotionBanner />
+            </div>
+
+            <div className="md:p-8 lg:p-8 xl:p-8 2xl:p-8">
                 <HeroSection />
             </div>
         </div>

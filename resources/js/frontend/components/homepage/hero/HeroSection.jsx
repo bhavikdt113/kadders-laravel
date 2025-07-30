@@ -64,33 +64,27 @@ function HeroSection() {
     }, []);
 
     return (
-        <main
-            className="relative flex flex-col items-start gap-24 md:gap-28 lg:gap-32 px-4 sm:px-6 md:px-10 lg:px-20 pt-6 pb-20 rounded-2xl md:rounded-[32px] min-h-[700px] sm:min-h-[800px] md:min-h-[920px] transition-all duration-1000 ease-in-out bg-cover bg-center bg-no-repeat"
+        <div
+            className="relative self-stretch w-full h-[50vh] md:h-[90vh] px-6 pt-6 pb-20 bg-cover bg-center bg-no-repeat bg-gradient-to-br from-black/70 to-black/0 md:rounded-[32px] flex flex-col justify-start items-start gap-28 overflow-hidden"
             style={{
                 backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url(${slides[currentSlide].backgroundImage})`
+         
             }}
         >
-            <div className="w-full max-w-7xl mx-auto">
-                <Navigation />
-                <HeroContent
-                    title={slides[currentSlide].title}
-                    description={slides[currentSlide].description}
-                />
-                <NavigationArrows
-                    onNext={nextSlide}
-                    onPrev={prevSlide}
-                    currentSlide={currentSlide}
-                    totalSlides={slides.length}
-                />
-                <PaginationDots
-                    currentSlide={currentSlide}
-                    totalSlides={slides.length}
-                    onDotClick={goToSlide}
-                    color={slides[currentSlide].color}
-                    borderColor={slides[currentSlide].borderColor}
-                />
-            </div>
-        </main>
+            <Navigation />
+            <HeroContent
+                title={slides[currentSlide].title}
+                description={slides[currentSlide].description}
+            />
+            <NavigationArrows onNext={nextSlide} onPrev={prevSlide} currentSlide={currentSlide} totalSlides={slides.length} />
+            <PaginationDots
+                currentSlide={currentSlide}
+                totalSlides={slides.length}
+                onDotClick={goToSlide}
+                color={slides[currentSlide].color}
+                borderColor={slides[currentSlide].borderColor}
+            />
+        </div>
     );
 }
 

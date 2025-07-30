@@ -3,9 +3,9 @@ import { HandWithGlow } from "./HandWithGlow";
 
 function GlowHandDesign() {
     return (
-        <main className="flex overflow-hidden relative gap-2.5 justify-center items-center self-stretch w-screen h-screen">
+        <div className="flex rounded-[24px_24px_0_0] bg-slate-900 w-full overflow-hidden relative gap-2.5 justify-center items-center self-stretch border-b border-solid border-b-sky-700">
             <HandWithGlow />
-        </main>
+        </div>
     );
 }
 

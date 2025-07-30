@@ -4,7 +4,7 @@ import { GlowEffect } from "./GlowEffect";
 export const HandWithGlow = () => {
     return (
         <section
-            className="relative -bottom-24 h-[708px] right-[295px] w-[708px] max-md:bottom-[-50px] max-md:h-[140px] max-md:inset-x-[200px] max-md:top-[120px] max-md:w-[150px] max-sm:-bottom-5 max-sm:top-20 max-sm:h-[95px] max-sm:left-[140px] max-sm:right-[100px] max-sm:w-[100px]"
+            className="relative bottom-24 h-[708px] w-[708px] max-md:bottom-[-50px] max-md:h-[140px] max-md:inset-x-[200px] max-md:top-[120px] max-md:w-[150px] max-sm:-bottom-5 max-sm:top-20 max-sm:h-[95px] max-sm:left-[140px] max-sm:right-[100px] max-sm:w-[100px]"
             aria-label="Hand with neon glow effect"
         >
             <GlowEffect />

@@ -12,8 +12,10 @@ import WhyChooseUs from "../homepage/why/WhyChooseUs";
 
 export default function AppComponent() {
     return (
-        // <div className="about-section">
-        {/* <AboutSection />
+        <div className="main-section max-w-[1920px] mx-auto">
+            <div>
+                <AboutSection />
+            </div>
             <div className="p-8">
                 <ServicesSection />
             </div>
@@ -43,7 +45,7 @@ export default function AppComponent() {
             </div>
             <div className="px-8">
                 <ContactUsSection />
-            </div> */}
-        // </div>
+            </div>
+        </div>
     )
 }

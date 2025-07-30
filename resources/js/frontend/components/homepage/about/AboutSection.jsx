@@ -6,7 +6,7 @@ import LogoIcon from '../../../../common/logo/LogoIcon';
 const AboutSection = () => {
     return (
         <section
-            className="flex relative flex-col gap-2.5 items-start self-stretch px-20 py-52 bg-white"
+            className="flex relative flex-col gap-2.5 items-start self-stretch px-10 md:px-20 py-52 bg-white"
             aria-labelledby="about-heading"
             role="region"
         >
