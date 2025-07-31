@@ -1,15 +1,24 @@
+import { ChevronDown } from "../../../common/icons/ChevronDown";
+import { UploadIcon } from "../../../common/icons/UploadIcon";
+
 export const ContactUsSection = () => {
     return (
-        <div className="self-stretch w-full p-20 bg-slate-900 rounded-[32px] border-b border-sky-700 inline-flex flex-col justify-center items-start gap-20">
-            <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                <div className="size- px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
-                    <div className="text-center justify-start text-zinc-100 text-sm font-semibold font-['Mona_Sans'] uppercase leading-tight tracking-widest">Contact us</div>
+        <div className="self-stretch w-full bg-white rounded-[32px] inline-flex flex-col justify-center items-start gap-20" style={{
+            backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('/assets/images/contact-bg.jpg')`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat'
+        }}>
+            <div className="self-stretch p-5 relative rounded-[32px] inline-flex justify-start items-start gap-10 overflow-hidden">
+                <div className="w-[2063.21px] h-[1047.67px] left-[1725.82px] top-[318.73px] absolute origin-top-left rotate-[155.55deg] bg-gradient-to-b from-teal-950/0 to-teal-950" />
+                <div className="flex-1 pl-5 pr-28 py-5 inline-flex flex-col justify-start items-start gap-4 z-11">
+                    <div className="size- px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
+                        <div className="text-center justify-start text-zinc-100 text-sm font-semibold font-['Mona_Sans'] uppercase leading-tight tracking-widest">Contact us</div>
+                    </div>
+                    <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">Let's begin with a conversation</div>
+                    <div className="self-stretch justify-start text-neutral-300 text-xl font-normal font-['Mona_Sans'] leading-7">Fill out the form below or schedule the meeting, at your convenience.</div>
                 </div>
-                <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">Let's begin with a conversation</div>
-                <div className="justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">Fill out the form below or schedule the meeting, at your convenience.</div>
-            </div>
-            <div className="self-stretch p-5 rounded-[32px] flex flex-col justify-center items-end gap-10">
-                <div className="w-[600px] max-w-[600px] px-6 py-8 bg-white rounded-3xl shadow-[0px_4px_34px_0px_rgba(0,0,0,0.08)] flex flex-col justify-center items-start gap-12">
+                <div className="w-[600px] max-w-[600px] px-6 py-8 bg-white rounded-3xl shadow-[0px_4px_34px_0px_rgba(0,0,0,0.08)] inline-flex flex-col justify-center items-start gap-12 z-11">
                     <div className="self-stretch flex flex-col justify-center items-end gap-8">
                         <div className="self-stretch flex flex-col justify-start items-start gap-6">
                             <div className="self-stretch inline-flex justify-start items-start gap-8">
@@ -58,9 +67,7 @@ export const ContactUsSection = () => {
                                             <div className="self-stretch h-12 px-4 py-3 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-3 overflow-hidden">
                                                 <div className="size- flex justify-start items-center gap-2">
                                                     <div className="justify-start text-neutral-950 text-base font-normal font-['Mona_Sans'] leading-snug">US</div>
-                                                    <div className="size-5 relative overflow-hidden">
-                                                        <div className="w-2.5 h-[5px] left-[5px] top-[7.50px] absolute outline outline-[1.67px] outline-offset-[-0.83px] outline-neutral-950" />
-                                                    </div>
+                                                    <ChevronDown height={20} width={20} />
                                                 </div>
                                                 <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">00-000-000</div>
                                             </div>
@@ -77,9 +84,7 @@ export const ContactUsSection = () => {
                                                 <div className="flex-1 flex justify-start items-center gap-2">
                                                     <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">Select Service</div>
                                                 </div>
-                                                <div className="size-5 relative overflow-hidden">
-                                                    <div className="w-2.5 h-[5px] left-[5px] top-[7.50px] absolute outline outline-2 outline-offset-[-1px] outline-neutral-950" />
-                                                </div>
+                                                <ChevronDown height={20} width={20} />
                                             </div>
                                         </div>
                                     </div>
@@ -92,9 +97,7 @@ export const ContactUsSection = () => {
                                                 <div className="flex-1 flex justify-start items-center gap-2">
                                                     <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">Select Budget</div>
                                                 </div>
-                                                <div className="size-5 relative overflow-hidden">
-                                                    <div className="w-2.5 h-[5px] left-[5px] top-[7.50px] absolute outline outline-2 outline-offset-[-1px] outline-neutral-950" />
-                                                </div>
+                                                <ChevronDown height={20} width={20} />
                                             </div>
                                         </div>
                                     </div>
@@ -111,9 +114,7 @@ export const ContactUsSection = () => {
                             <div className="self-stretch flex flex-col justify-start items-start gap-2">
                                 <div className="self-stretch px-4 py-5 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex justify-between items-center">
                                     <div data-show-label="true" data-show-leading-icon="true" data-show-trailing-icon="false" data-size="btn_sm" data-state="Default" data-veriant="Link Button" className="size- rounded-xl flex justify-center items-center gap-2">
-                                        <div className="size-5 relative overflow-hidden">
-                                            <div className="w-4 h-3.5 left-[1.67px] top-[2.50px] absolute outline outline-2 outline-offset-[-1px] outline-sky-500" />
-                                        </div>
+                                        <UploadIcon height={20} width={20} />
                                         <div className="justify-start text-sky-500 text-base font-semibold font-['Inter'] leading-tight">Upload a document</div>
                                     </div>
                                 </div>

@@ -25,7 +25,7 @@ const logoText = "Kadders Tech revolutionizes tech with user-friendly solutions.
 
 export const Footer = () => {
     return (
-        <footer className="flex relative flex-col gap-6 items-start self-stretch px-20 pt-10 pb-32 bg-slate-900 rounded-[0_0_24px_24px]" role="contentinfo">
+        <footer className="flex relative flex-col gap-6 items-start self-stretch px-20 pt-10 bg-slate-900 rounded-[0_0_24px_24px]" role="contentinfo">
             <div className="flex relative gap-6 items-start self-stretch h-[262px] max-md:h-auto max-sm:flex-col max-sm:gap-5 max-sm:h-auto">
                 <section className="flex relative flex-col gap-8 items-start self-stretch p-6 w-[443px] max-md:w-full max-md:max-w-[443px]">
                     <div className="flex relative flex-col gap-6 items-start self-stretch">
@@ -53,6 +53,10 @@ export const Footer = () => {
             </div>
 
             <FooterBottom />
+
+            <div className="left-0">
+                <img src="/assets/images/footer-bg.png" alt="Footer Background" className="absolute w-full bottom-0 opacity-10 left-0" />
+            </div>
         </footer>
     );
 };

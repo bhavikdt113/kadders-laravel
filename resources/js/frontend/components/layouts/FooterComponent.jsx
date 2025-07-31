@@ -4,8 +4,8 @@ import LocationsSection from "../../../common/footer/locations/LocationsSection"
 
 export default function FooterComponent() {
     return (
-        <div className="footer-section max-w-[1920px] mx-auto">
-            <div className="pt-40 px-8">
+        <footer className="footer-section max-w-[1920px] mx-auto">
+            <div className="pt-10 px-8">
                 <GlowHandDesign />
             </div>
             <div className="px-8">
@@ -14,6 +14,6 @@ export default function FooterComponent() {
             <div className="px-8 pb-8">
                 <Footer />
             </div>
-        </div>
+        </footer>
     )
 }

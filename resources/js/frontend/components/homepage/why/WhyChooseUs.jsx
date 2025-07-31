@@ -99,7 +99,7 @@ export const WhyChooseUs = () => {
     }, []);
 
     return (
-        <section ref={sectionRef} className="relative px-20 bg-white" aria-labelledby="why-choose-us-heading">
+        <section ref={sectionRef} className="relative pl-20 bg-white" aria-labelledby="why-choose-us-heading">
             <div className="py-32 bg-white flex flex-col justify-start items-start max-md:px-5 max-md:py-24">
                 <div className="flex flex-wrap justify-between items-center w-full max-md:max-w-full">
                     <SectionHeader

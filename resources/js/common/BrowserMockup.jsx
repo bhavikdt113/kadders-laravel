@@ -1,6 +1,6 @@
 export const BrowserMockup = ({ title, image }) => {
     return (
-        <div className="w-[598px] relative rounded-3xl inline-flex flex-col justify-start items-start gap-2.5 overflow-hidden">
+        <div className="w-[100%] relative rounded-3xl inline-flex flex-col justify-start items-start gap-2.5 overflow-hidden">
             <div className="self-stretch h-[566px] bg-slate-900 rounded-3xl" />
             <div className="w-80 h-80 left-[380px] top-[-188px] absolute opacity-40 bg-sky-500 rounded-full blur-[110.35px]" />
             <div className="w-80 h-80 left-[-65px] top-[444px] absolute opacity-40 bg-blue-400 rounded-full blur-[110.35px]" />

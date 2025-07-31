@@ -1,4 +1,31 @@
+import { TechnologyCard } from "./TechnologyCard";
+
 export const TechnologiesSection = () => {
+    const technologies = [
+        { title: "HTML", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "CSS", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Bootstrap 5", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Tailwind", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Figma", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "ReactNative", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "ReactJs", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "VueJS", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Remix", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Node", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "PHP", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Laravel", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Yii2", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "CodeIgnitor", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Wordpress", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Shopify", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Python", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "AWS", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Docker", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "MySQL", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "MongoDB", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "PostgreSQL", image: "/assets/images/technologies/tech-python.jpg" },
+        { title: "Sqlite", image: "/assets/images/technologies/tech-python.jpg" },
+    ];
     return (
         <div className="self-stretch md:px-20 py-48 bg-white inline-flex flex-col justify-start items-start gap-20">
             <div className="self-stretch md:pr-72 flex flex-col justify-start items-start gap-6">
@@ -13,50 +40,9 @@ export const TechnologiesSection = () => {
             </div>
             <div className="self-stretch flex flex-col justify-start items-start gap-5">
                 <div className="self-stretch inline-flex justify-start items-center gap-6 flex-wrap content-center">
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Gradio</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">PyTorch</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">TensorFlow</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Keras</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Scikit</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Langchain</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Streamlit</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Python</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Python</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Python</div>
-                    </div>
-                    <div className="w-36 h-36 pb-4 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex flex-col justify-center items-center">
-                        <img className="w-20 h-20" src="https://placehold.co/80x80" />
-                        <div className="justify-start text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-tight">Python</div>
-                    </div>
+                    {technologies.map((tech) => (
+                        <TechnologyCard width={40} height={40} imageWidth={20} imageHeight={20} title={tech.title} image={tech.image} />
+                    ))}
                 </div>
             </div>
         </div>

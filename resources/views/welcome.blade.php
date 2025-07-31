@@ -12,9 +12,9 @@
 </head>
 
 <body>
-    <div id="header"></div>
+    <header id="header"></header>
     <div id="app"></div>
-    <div id="footer"></div>
+    <footer id="footer"></footer>
     {{-- <div class="w-full h-1 overflow-hidden bg-transparent relative animate-dash">
     </div> --}}
 </body>
