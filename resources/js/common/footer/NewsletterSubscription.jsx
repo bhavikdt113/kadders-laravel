@@ -1,14 +1,12 @@
 "use client";
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 export const NewsletterSubscription = () => {
-    const [email, setEmail] = useState('');
+    const [email, setEmail] = useState("");
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        // Handle newsletter subscription logic here
-        console.log('Newsletter subscription:', email);
-        setEmail('');
+        setEmail("");
     };
 
     return (

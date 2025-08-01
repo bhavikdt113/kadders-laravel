@@ -3,7 +3,7 @@ import { BadgeTransparent } from "../../../../common/badges/BadgeTransparent";
 
 function HeroContent({ title, description }) {
     return (
-        <div className="self-stretch pl-1 lg:pl-14 xl:pl-14 2xl:pl-14 pr-[10px] md:pr-[300px] lg:pr-[300px] xl:pr-[300px] inline-flex flex-col justify-start items-start gap-10">
+        <div className="self-stretch pl-1 lg:pl-14 xl:pl-14 2xl:pl-14 pr-[10px] md:pr-[300px] lg:pr-[300px] xl:pr-[850px] inline-flex flex-col justify-start items-start gap-10">
             <div className="self-stretch flex flex-col justify-start items-start gap-8">
                 <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
                     <BadgeTransparent badgeTitle="Build. Scale. Elevate" />

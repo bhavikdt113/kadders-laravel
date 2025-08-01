@@ -1,26 +1,13 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { ServiceCard } from './ServiceCard';
-import { BrowserMockup } from '../../../../common/BrowserMockup';
-import BadgeDark from '../../../../common/badges/BadgeDark';
+import React, { useEffect, useRef, useState } from "react";
+import { ServiceCard } from "./ServiceCard";
+import { BrowserMockup } from "../../../../common/BrowserMockup";
+import BadgeDark from "../../../../common/badges/BadgeDark";
+import { useTranslation } from "react-i18next";
+import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 const ServicesSection = () => {
-    const services = [
-        {
-            title: "Custom Web Development Services",
-            description: "We build fast, responsive websites using modern frameworks like React and Next.js — designed for performance, scalability, and real-world results.",
-            image: "/assets/images/service-web.png",
-        },
-        {
-            title: "SEO & Digital Marketing",
-            description: "Boost your online presence with smart SEO, ad campaigns, and data-driven strategies that help your brand connect and convert.",
-            image: "/assets/images/seo.png",
-        },
-        {
-            title: "User-Centered UI/UX",
-            description: "From wireframes to pixel-perfect screens, we design intuitive user experiences that feel natural and drive engagement.",
-            image: "/assets/images/uiux.png",
-        },
-    ];
+    const { t } = useTranslation();
+    const services = useArrayTranslation("services");
 
     const [currentIndex, setCurrentIndex] = useState(0);
     const cardsRef = useRef([]);
@@ -30,7 +17,7 @@ const ServicesSection = () => {
             (entries) => {
                 entries.forEach((entry) => {
                     if (entry.isIntersecting) {
-                        const index = Number(entry.target.getAttribute('data-index'));
+                        const index = Number(entry.target.getAttribute("data-index"));
                         setCurrentIndex(index);
                     }
                 });
@@ -70,6 +57,8 @@ const ServicesSection = () => {
                                     <ServiceCard
                                         title={service.title}
                                         description={service.description}
+                                        href={service.href}
+                                        hasLink={service.hasLink}
                                     />
                                 </div>
                             ))}
@@ -85,8 +74,8 @@ const ServicesSection = () => {
                                         key={index}
                                         className={`absolute inset-0 transition-all duration-700 ease-in-out transform
                                             ${currentIndex === index
-                                                ? 'opacity-100 translate-y-0 scale-100'
-                                                : 'opacity-0 translate-y-6 scale-95 pointer-events-none'
+                                                ? "opacity-100 translate-y-0 scale-100"
+                                                : "opacity-0 translate-y-6 scale-95 pointer-events-none"
                                             }`}
                                     >
                                         <BrowserMockup

@@ -45,11 +45,9 @@ const StickyNavigation = () => {
                 entries.forEach((entry) => {
                     if (entry.target === header) {
                         setIsHeaderVisible(entry.isIntersecting);
-                        console.log("Header visible:", entry.isIntersecting);
                     }
                     if (entry.target === footer) {
                         setIsFooterVisible(entry.isIntersecting);
-                        console.log("Footer visible:", entry.isIntersecting);
                     }
                 });
             },

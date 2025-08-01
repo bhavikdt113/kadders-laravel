@@ -1,23 +1,24 @@
-import ReactDOM from 'react-dom/client';
-import HeaderComponent from './frontend/components/layouts/HeaderComponent';
-import AppComponent from './frontend/components/layouts/AppComponent';
-import FooterComponent from './frontend/components/layouts/FooterComponent';
+import "./i18n"; // must initialize before using translations
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { useTranslation } from "react-i18next";
 
-const headerElement = document.getElementById('header');
-const rootElement = document.getElementById('app');
-const footerElement = document.getElementById('footer');
+import HeaderComponent from "./frontend/components/layouts/HeaderComponent";
+import AppComponent from "./frontend/components/layouts/AppComponent";
+import FooterComponent from "./frontend/components/layouts/FooterComponent";
 
-if (headerElement) {
-    const root = ReactDOM.createRoot(headerElement);
-    root.render(<HeaderComponent />);
-}
+// Mount helpers (you can keep these separate)
+const mountIfExists = (el, Component) => {
+    if (el) {
+        const root = ReactDOM.createRoot(el);
+        root.render(<Component />);
+    }
+};
 
-if (rootElement) {
-    const root = ReactDOM.createRoot(rootElement);
-    root.render(<AppComponent />);
-}
+const headerElement = document.getElementById("header");
+const rootElement = document.getElementById("app");
+const footerElement = document.getElementById("footer");
 
-if (footerElement) {
-    const root = ReactDOM.createRoot(footerElement);
-    root.render(<FooterComponent />);
-}
+mountIfExists(headerElement, HeaderComponent);
+mountIfExists(rootElement, AppComponent);
+mountIfExists(footerElement, FooterComponent);

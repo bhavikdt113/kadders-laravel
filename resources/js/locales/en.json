@@ -1,0 +1,62 @@
+{
+    "services": [
+        {
+            "title": "Custom Web Development Services",
+            "description": "We build fast, responsive websites using modern frameworks like React and Next.js — designed for performance, scalability, and real-world results.",
+            "image": "/assets/images/service-web.png",
+            "href": "#",
+            "hasLink": true
+        },
+        {
+            "title": "SEO & Digital Marketing",
+            "description": "Boost your online presence with smart SEO, ad campaigns, and data-driven strategies that help your brand connect and convert.",
+            "image": "/assets/images/seo.png",
+            "href": "#",
+            "hasLink": true
+        },
+        {
+            "title": "User-Centered UI/UX",
+            "description": "From wireframes to pixel-perfect screens, we design intuitive user experiences that feel natural and drive engagement.",
+            "image": "/assets/images/uiux.png",
+            "href": "#",
+            "hasLink": true
+        }
+    ],
+    "feature_card_data": [
+        {
+            "id": 1,
+            "title": "Growth-Driven Approach",
+            "description": "We build scalable systems that grow with your business.",
+            "imageUrl": "/assets/images/slider-1.png",
+            "imageAlt": "Growth-driven approach illustration"
+        },
+        {
+            "id": 2,
+            "title": "End-to-End Expertise",
+            "description": "From UX to deployment, we cover everything in-house.",
+            "imageUrl": "/assets/images/slider-2.png",
+            "imageAlt": "End-to-end expertise illustration"
+        },
+        {
+            "id": 3,
+            "title": "Clean Code, Clean Design",
+            "description": "Engineering and design teams create seamless experiences.",
+            "imageUrl": "/assets/images/slider-3.png",
+            "imageAlt": "Clean code and design illustration"
+        },
+        {
+            "id": 4,
+            "title": "Agile & Adaptive",
+            "description": "We move fast, iterate smarter, and stay aligned with your goals.",
+            "imageUrl": "/assets/images/slider-4.png",
+            "imageAlt": "Agile and adaptive methodology illustration"
+        },
+        {
+            "id": 5,
+            "title": "Transparent Communication",
+            "description": "We keep you informed at every stage of the process.",
+            "imageUrl": "/assets/images/slider-5.jpg",
+            "imageAlt": "Transparent communication illustration"
+        }
+    ]
+}

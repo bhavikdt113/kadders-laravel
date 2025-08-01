@@ -1,62 +1,39 @@
-import React, { useRef, useEffect } from 'react';
-import gsap from 'gsap';
-import ScrollTrigger from 'gsap/ScrollTrigger';
-import { SectionHeader } from './SectionHeader';
-import { ContactButton } from './ContactButton';
-import { FeatureCard } from './FeatureCard';
+import React, { useRef, useEffect } from "react";
+import gsap from "gsap";
+import ScrollTrigger from "gsap/ScrollTrigger";
+import { SectionHeader } from "./SectionHeader";
+import { FeatureCard } from "./FeatureCard";
+import { useArrayTranslation } from "../../../../useArrayTranslation";
+import { ArrowLeft } from "../../../../common/icons/ArrowLeft";
+import { ArrowRight } from "../../../../common/icons/ArrowRight";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const featureData = [
-    {
-        id: 1,
-        title: 'Growth-Driven Approach',
-        description: 'We build scalable systems that grow with your business.',
-        imageUrl:
-            'https://api.builder.io/api/v1/image/assets/TEMP/2c000b7b0eef95cf137a051fba981036dc8ad586?placeholderIfAbsent=true&apiKey=b29e2e4df52d492aa09df9be3d9f124d',
-        imageAlt: 'Growth-driven approach illustration',
-    },
-    {
-        id: 2,
-        title: 'End-to-End Expertise',
-        description: 'From UX to deployment, we cover everything in-house.',
-        imageUrl:
-            'https://api.builder.io/api/v1/image/assets/TEMP/f3bd6bcb1f4542ec6baf6ba7880bda4ec0948bc6?placeholderIfAbsent=true&apiKey=b29e2e4df52d492aa09df9be3d9f124d',
-        imageAlt: 'End-to-end expertise illustration',
-    },
-    {
-        id: 3,
-        title: 'Clean Code, Clean Design',
-        description: 'Engineering and design teams create seamless experiences.',
-        imageUrl:
-            'https://api.builder.io/api/v1/image/assets/TEMP/627d9310c4031719f1136ee6c0311bc01c46d5bc?placeholderIfAbsent=true&apiKey=b29e2e4df52d492aa09df9be3d9f124d',
-        imageAlt: 'Clean code and design illustration',
-    },
-    {
-        id: 4,
-        title: 'Agile & Adaptive',
-        description: 'We move fast, iterate smarter, and stay aligned with your goals.',
-        imageUrl:
-            'https://api.builder.io/api/v1/image/assets/TEMP/a92f614d17f447f5d89963284a3d3467eecbba75?placeholderIfAbsent=true&apiKey=b29e2e4df52d492aa09df9be3d9f124d',
-        imageAlt: 'Agile and adaptive methodology illustration',
-    },
-    {
-        id: 5,
-        title: 'Transparent Communication',
-        description: 'We keep you informed at every stage of the process.',
-        imageUrl:
-            'https://api.builder.io/api/v1/image/assets/TEMP/54f18baf998ad6d7b99d4535d195f64dd368cdcc?placeholderIfAbsent=true&apiKey=b29e2e4df52d492aa09df9be3d9f124d',
-        imageAlt: 'Transparent communication illustration',
-    },
-];
-
 export const WhyChooseUs = () => {
+    const featureData = useArrayTranslation("feature_card_data");
     const sectionRef = useRef(null);
     const cardsWrapperRef = useRef(null);
     const cardsRef = useRef(null);
+    const triggerRef = useRef(null);
 
-    const handleContactClick = () => {
-        console.log('Contact us clicked');
+    const getCardIncrement = () => {
+        if (!cardsRef.current) return 0;
+        const firstCard = cardsRef.current.children[0];
+        if (!firstCard) return 0;
+
+        const cardWidth = firstCard.getBoundingClientRect().width;
+
+        let gap = 0;
+        if (cardsRef.current) {
+            const style = window.getComputedStyle(cardsRef.current);
+            const gapStr = style.gap || style.getPropertyValue("gap");
+            if (gapStr) {
+                const parsed = parseFloat(gapStr);
+                if (!isNaN(parsed)) gap = parsed;
+            }
+        }
+
+        return cardWidth + gap;
     };
 
     useEffect(() => {
@@ -71,32 +48,65 @@ export const WhyChooseUs = () => {
             const containerWidth = wrapper.offsetWidth;
             const scrollAmount = totalWidth - containerWidth;
 
-            ScrollTrigger.getAll().forEach(trigger => trigger.kill());
+            ScrollTrigger.getAll().forEach((t) => t.kill());
+            triggerRef.current = null;
 
             if (scrollAmount <= 0) return;
 
-            gsap.to(cards, {
+            const tl = gsap.to(cards, {
                 x: -scrollAmount,
-                ease: 'none',
+                ease: "none",
                 scrollTrigger: {
                     trigger: section,
-                    start: 'top top',
+                    start: "top top",
                     end: `+=${scrollAmount}`,
                     scrub: true,
                     pin: true,
                     invalidateOnRefresh: true,
                 },
             });
+
+            const st = tl.scrollTrigger;
+            triggerRef.current = st;
         };
 
         updateAnimation();
-        window.addEventListener('resize', updateAnimation);
+        window.addEventListener("resize", updateAnimation);
 
         return () => {
-            window.removeEventListener('resize', updateAnimation);
-            ScrollTrigger.getAll().forEach(trigger => trigger.kill());
+            window.removeEventListener("resize", updateAnimation);
+            ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
+            triggerRef.current = null;
         };
     }, []);
+
+    const adjustByCard = (direction) => {
+        if (!triggerRef.current || !sectionRef.current) return;
+
+        const st = triggerRef.current;
+        const totalWidth = cardsRef.current?.scrollWidth ?? 0;
+        const containerWidth = cardsWrapperRef.current?.offsetWidth ?? 0;
+        const scrollAmount = totalWidth - containerWidth;
+        if (scrollAmount <= 0) return;
+
+        const increment = getCardIncrement();
+        if (increment <= 0) return;
+
+        const deltaProgress = increment / scrollAmount;
+        let newProgress = st.progress + (direction === "next" ? deltaProgress : -deltaProgress);
+        newProgress = Math.min(Math.max(newProgress, 0), 1);
+
+        const sectionTop = sectionRef.current.getBoundingClientRect().top + window.scrollY;
+        const targetScrollY = sectionTop + newProgress * scrollAmount;
+
+        window.scrollTo({
+            top: targetScrollY,
+            behavior: "smooth",
+        });
+    };
+
+    const handleNext = () => adjustByCard("next");
+    const handlePrev = () => adjustByCard("prev");
 
     return (
         <section ref={sectionRef} className="relative pl-20 bg-white" aria-labelledby="why-choose-us-heading">
@@ -107,7 +117,24 @@ export const WhyChooseUs = () => {
                         title="Why choose us"
                         description="Partner with a team that understands growth, technology, and design — and knows how to scale all three."
                     />
-                    <ContactButton onClick={handleContactClick}>Contact us today</ContactButton>
+
+                    <div className="flex inline-flex gap-5 pr-20 pt-10">
+                        <button
+                            aria-label="Click Prev"
+                            onClick={handlePrev}
+                            className="p-2.5 bg-[#00a6f4] rounded-[40px] outline outline-1 outline-offset-[-1px] outline-zinc-100 flex items-center cursor-pointer"
+                        >
+                            <ArrowLeft height={30} width={30} viewbox="0 0 80 80" />
+                        </button>
+
+                        <button
+                            aria-label="Click Next"
+                            onClick={handleNext}
+                            className="p-2.5 bg-[#00a6f4] rounded-[40px] outline outline-1 outline-offset-[-1px] outline-zinc-100 flex items-center cursor-pointer"
+                        >
+                            <ArrowRight height={30} width={30} viewbox="0 0 80 80" />
+                        </button>
+                    </div>
                 </div>
 
                 <div

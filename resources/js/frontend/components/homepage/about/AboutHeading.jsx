@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const AboutHeading = () => {
     const containerRef = useRef(null);
@@ -44,7 +44,7 @@ const AboutHeading = () => {
             return (
                 <span
                     key={index + offset}
-                    className={`transition-colors duration-500 ease-in-out ${isHighlighted ? "text-black" : "text-neutral-300"
+                    className={`transition-colors duration-500 ease-in-out ${isHighlighted ? "text-black" : "text-[#00a6f4]"
                         }`}
                 >
                     {word + " "}
