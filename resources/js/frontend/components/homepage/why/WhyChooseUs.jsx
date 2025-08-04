@@ -63,10 +63,17 @@ export const WhyChooseUs = () => {
                     scrub: true,
                     pin: true,
                     invalidateOnRefresh: true,
+                    onRefresh(self) {
+                        triggerRef.current = self;
+                    },
+                    onUpdate(self) {
+                        triggerRef.current = self;
+                    },
                 },
             });
 
-            const st = tl.scrollTrigger;
+            // initial store (fallback if onRefresh hasn't fired yet)
+            const st = tl.scrollTrigger || ScrollTrigger.getAll()[0];
             triggerRef.current = st;
         };
 
@@ -81,9 +88,9 @@ export const WhyChooseUs = () => {
     }, []);
 
     const adjustByCard = (direction) => {
-        if (!triggerRef.current || !sectionRef.current) return;
-
         const st = triggerRef.current;
+        if (!st) return;
+
         const totalWidth = cardsRef.current?.scrollWidth ?? 0;
         const containerWidth = cardsWrapperRef.current?.offsetWidth ?? 0;
         const scrollAmount = totalWidth - containerWidth;
@@ -96,8 +103,10 @@ export const WhyChooseUs = () => {
         let newProgress = st.progress + (direction === "next" ? deltaProgress : -deltaProgress);
         newProgress = Math.min(Math.max(newProgress, 0), 1);
 
-        const sectionTop = sectionRef.current.getBoundingClientRect().top + window.scrollY;
-        const targetScrollY = sectionTop + newProgress * scrollAmount;
+        // Use the trigger's start/end to compute exact scroll position
+        const start = typeof st.start === "number" ? st.start : st.start || 0;
+        const end = typeof st.end === "number" ? st.end : st.end || 0;
+        const targetScrollY = start + newProgress * (end - start);
 
         window.scrollTo({
             top: targetScrollY,

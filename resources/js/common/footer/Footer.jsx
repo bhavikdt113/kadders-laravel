@@ -42,7 +42,7 @@ export const Footer = () => {
                     <FooterNavColumn title="SERVICES" links={servicesLinks} />
                     <div className="self-stretch p-6 inline-flex flex-col justify-start items-start gap-4">
                         <div className="self-stretch justify-start text-sky-500 text-xs font-medium font-['Mona_Sans'] uppercase leading-none tracking-wide">Social</div>
-                        <div className="self-stretch h-5 inline-flex justify-between items-center">
+                        <div className="self-stretch h-5 inline-flex justify-between items-center gap-6">
                             <InstaIcon height="20" width="21" />
                             <TwitterIcon height="20" width="21" />
                             <FacebookIcon height="20" width="21" />

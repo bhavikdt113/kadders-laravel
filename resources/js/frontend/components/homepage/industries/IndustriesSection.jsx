@@ -62,11 +62,11 @@ export const IndustriesSection = () => {
     ];
 
     return (
-        <div className="self-stretch w-full h-[750px] p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-center gap-20 overflow-hidden">
+        <div className="self-stretch w-full h-[810px] p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-center gap-20 overflow-hidden">
             <div className="self-stretch pr-[600px] inline-flex justify-start items-center gap-6">
                 <div className="flex-1 inline-flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2">
-                        <BadgeDark badgeTitle="Why Us?" />
+                        <BadgeDark badgeTitle="Industries" />
                         <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">Industries we serve</div>
                     </div>
                     <div className="self-stretch justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">Partner with a team that understands growth, technology, and design — and knows how to scale all three.</div>

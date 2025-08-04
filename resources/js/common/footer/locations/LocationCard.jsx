@@ -7,7 +7,7 @@ const LocationCard = ({
 }) => {
     return (
         <article
-            className={`flex flex-col flex-1 shrink items-center self-stretch px-20 py-6 my-auto basis-0 min-w-60 max-md:px-5 ${!isLast ? 'border-r border-solid border-r-sky-700' : ''
+            className={`flex flex-col flex-1 shrink items-center self-stretch px-20 py-6 my-auto basis-0 min-w-60 max-md:px-5 ${!isLast ? 'border-r border-solid border-r-sky-900' : ''
                 }`}
             role="region"
             aria-labelledby={`location-${country.toLowerCase()}`}
