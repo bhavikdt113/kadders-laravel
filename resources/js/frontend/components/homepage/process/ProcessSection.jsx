@@ -1,26 +1,29 @@
 import { useEffect, useRef, useState } from "react";
 import BadgeWhite from "../../../../common/badges/BadgeWhite";
-import { CodeIcon } from "../../../../common/icons/CodeIcon";
-import { PenIcon } from "../../../../common/icons/PenIcon";
-import { SearchIcon } from "../../../../common/icons/SearchIcon";
-import { RocketIcon } from "../../../../common/icons/RocketIcon";
-import { LineChartUpIcon } from "../../../../common/icons/LineChartUpIcon";
+import { useArrayTranslation } from "../../../../useArrayTranslation";
+import { MiddleLine } from "./MiddleLine";
 
 const CARD_SPEEDS = [0.3, 0.6, 0.9, 1.2, 1.5];
 const STICKY_TOP = 32; // px
 
 export const ProcessSection = () => {
+    const processes = useArrayTranslation("processes");
+    const badgeTitle = useArrayTranslation("processes_badge");
+    const heading = useArrayTranslation("processes_heading");
+    const description = useArrayTranslation("processes_desc");
+
+
     const sectionRef = useRef(null);
     const leftRef = useRef(null);
     const cardRefs = useRef([]);
     const lineRef = useRef(null);
+
     const [isSticky, setIsSticky] = useState(false);
     const [scrollProgress, setScrollProgress] = useState(0);
     const [activeIconIndex, setActiveIconIndex] = useState(0);
 
     useEffect(() => {
         let ticking = false;
-
         const iconPositions = [30, 417, 784, 1151, 1350];
 
         const handleScroll = () => {
@@ -100,123 +103,17 @@ export const ProcessSection = () => {
                 className="flex-1 inline-flex flex-col justify-start items-start gap-4 max-w-[50%] pl-20 pr-40 sticky top-32 self-start z-10"
             >
                 <div className="self-stretch flex flex-col justify-start items-start gap-2">
-                    <BadgeWhite badgeTitle="Our Process" />
-                    <div className="self-stretch text-neutral-900 text-5xl font-medium leading-[57.60px]">
-                        Our streamline development process
-                    </div>
+                    <BadgeWhite badgeTitle={badgeTitle} />
+                    <div className="self-stretch text-neutral-900 text-5xl font-medium leading-[57.60px]">{heading}</div>
                 </div>
-                <div className="self-stretch text-neutral-500 text-xl font-normal leading-7">
-                    Tailored pricing models that support your journey from MVP to market
-                    leader.
-                </div>
+                <div className="self-stretch text-neutral-500 text-xl font-normal leading-7">{description}</div>
             </div>
 
-            {/* Middle Line + Icons */}
-            <div className="self-stretch px-5 py-2.5 relative inline-flex flex-col justify-center items-start gap-2.5">
-                <div className="w-full flex-1 origin-top-left outline outline-2 outline-offset-[-1px] outline-zinc-100 relative">
-                    {/* Background line */}
-                    <div className="absolute left-1/2 -translate-x-1/2 w-1 top-0 bottom-0 rounded-full bg-zinc-200"></div>
-                    {/* Animated / sticky fill */}
-                    <div
-                        ref={lineRef}
-                        className="absolute left-1/2 -translate-x-1/2 w-1 bg-sky-500 origin-top rounded-full"
-                        style={{
-                            top: 0,
-                            height: "0%",
-                            transition: "height 0.1s linear",
-                        }}
-                    ></div>
-                </div>
-
-                {/* Icons */}
-                <div
-                    className={`w-10 h-10 p-2.5 left-0 top-[30px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
-                    ${activeIconIndex >= 0 ? "bg-sky-500" : "bg-white"}`}
-                >
-                    <SearchIcon
-                        width={24}
-                        height={24}
-                        stroke={activeIconIndex >= 0 ? "white" : undefined}
-                        fill={activeIconIndex >= 0 ? "white" : undefined}
-                    />
-                </div>
-
-                <div
-                    className={`w-10 h-10 p-2.5 left-[2px] top-[305px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
-                    ${activeIconIndex >= 1 ? "bg-sky-500" : "bg-white"}`}
-                >
-                    <PenIcon
-                        width={24}
-                        height={24}
-                        stroke={activeIconIndex >= 1 ? "white" : "#0392EA"}
-                    />
-                </div>
-
-                <div
-                    className={`w-10 h-10 p-2.5 left-[2px] top-[580px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
-                    ${activeIconIndex >= 2 ? "bg-sky-500" : "bg-white"}`}
-                >
-                    <CodeIcon
-                        width={24}
-                        height={24}
-                        stroke={activeIconIndex >= 2 ? "white" : "#0392EA"}
-                    />
-                </div>
-
-                <div
-                    className={`w-10 h-10 p-2.5 left-[2px] top-[850px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
-                    ${activeIconIndex >= 3 ? "bg-sky-500" : "bg-white"}`}
-                >
-                    <RocketIcon
-                        width={24}
-                        height={24}
-                        stroke={activeIconIndex >= 3 ? "white" : "#0392EA"}
-                        fill={activeIconIndex >= 3 ? "white" : "#0392EA"}
-                    />
-                </div>
-
-                <div
-                    className={`w-10 h-10 p-2.5 left-[2px] top-[1130px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
-                    ${activeIconIndex >= 4 ? "bg-sky-500" : "bg-white"}`}
-                >
-                    <LineChartUpIcon
-                        width={24}
-                        height={24}
-                        stroke={activeIconIndex >= 4 ? "white" : "#0392EA"}
-                        fill={activeIconIndex >= 4 ? "white" : "#0392EA"}
-                    />
-                </div>
-            </div>
+            <MiddleLine lineRef={lineRef} activeIconIndex={activeIconIndex} />
 
             {/* Right Cards */}
             <div className="flex-1 pl-10 pr-20 inline-flex flex-col justify-start items-end gap-14 relative">
-                {[
-                    {
-                        title: "Discover & Define",
-                        desc: "Successful products begin with well-defined objectives that guide the development process. By clearly outlining goals and expectations, we set the foundation for a product that truly meets user needs.",
-                        bigNum: "1",
-                    },
-                    {
-                        title: "Design & Prototype",
-                        desc: "Transforming your innovative concepts into engaging and user-friendly designs is our passion. We believe that great design not only captivates users but also enhances their overall experience.",
-                        bigNum: "2",
-                    },
-                    {
-                        title: "Develop",
-                        desc: "We develop robust and maintainable code by utilizing the latest frameworks and technologies available. Our team is dedicated to ensuring that the code we create is not only efficient but also easy to update and scale.",
-                        bigNum: "3",
-                    },
-                    {
-                        title: "Test & Deploy",
-                        desc: "Our dependable launches are supported by thorough testing processes and ongoing assistance. We prioritize quality and reliability to ensure that your product performs flawlessly in the real world.",
-                        bigNum: "4",
-                    },
-                    {
-                        title: "Support & Scale",
-                        desc: "Our primary focus lies in analytics, performance tuning, and strategic planning for future enhancements. We are dedicated to ensuring that our systems operate at optimal functionality, allowing for seamless user experiences and efficient operations.",
-                        bigNum: "5",
-                    },
-                ].map((card, idx) => (
+                {processes.map((card, idx) => (
                     <div
                         key={idx}
                         ref={(el) => (cardRefs.current[idx] = el)}

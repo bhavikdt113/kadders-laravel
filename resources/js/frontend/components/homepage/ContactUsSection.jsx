@@ -1,7 +1,14 @@
+import { BadgeTransparent } from "../../../common/badges/BadgeTransparent";
 import { ChevronDown } from "../../../common/icons/ChevronDown";
 import { UploadIcon } from "../../../common/icons/UploadIcon";
+import { PrimaryBigButton } from "../../../common/PrimaryBigButton";
+import { useArrayTranslation } from "../../../useArrayTranslation";
 
 export const ContactUsSection = () => {
+    const badgeTitle = useArrayTranslation("contact_badge");
+    const heading = useArrayTranslation("contact_heading");
+    const description = useArrayTranslation("contact_desc");
+
     return (
         <div className="self-stretch w-full bg-white rounded-[32px] inline-flex flex-col justify-center items-start gap-20" style={{
             backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('/assets/images/contact-bg.jpg')`,
@@ -12,11 +19,9 @@ export const ContactUsSection = () => {
             <div className="self-stretch p-5 relative rounded-[32px] inline-flex justify-start items-start gap-10 overflow-hidden">
                 <div className="w-[2063.21px] h-[1047.67px] left-[1725.82px] top-[318.73px] absolute origin-top-left rotate-[155.55deg] bg-gradient-to-b from-teal-950/0 to-teal-950" />
                 <div className="flex-1 pl-5 pr-28 py-5 inline-flex flex-col justify-start items-start gap-4 z-11">
-                    <div className="size- px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
-                        <div className="text-center justify-start text-zinc-100 text-sm font-semibold font-['Mona_Sans'] uppercase leading-tight tracking-widest">Contact us</div>
-                    </div>
-                    <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">Let's begin with a conversation</div>
-                    <div className="self-stretch justify-start text-neutral-300 text-xl font-normal font-['Mona_Sans'] leading-7">Fill out the form below or schedule the meeting, at your convenience.</div>
+                    <BadgeTransparent badgeTitle={badgeTitle} />
+                    <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
+                    <div className="self-stretch justify-start text-neutral-300 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
                 </div>
                 <div className="w-[600px] max-w-[600px] px-6 py-8 bg-white rounded-3xl shadow-[0px_4px_34px_0px_rgba(0,0,0,0.08)] inline-flex flex-col justify-center items-start gap-12 z-11">
                     <div className="self-stretch flex flex-col justify-center items-end gap-8">
@@ -127,9 +132,7 @@ export const ContactUsSection = () => {
                                 <div className="flex-1 justify-start"><span class="text-gray-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">You agree to our friendly </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">privacy policy</span><span class="text-gray-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">.</span></div>
                             </div>
                         </div>
-                        <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-size="btn_lg" data-state="Default" data-veriant="Default" className="size- px-8 py-5 bg-sky-500 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] inline-flex justify-center items-center gap-2 overflow-hidden">
-                            <div className="justify-start text-white text-lg font-semibold font-['Mona_Sans'] leading-snug">Submit</div>
-                        </div>
+                        <PrimaryBigButton title="Submit" />
                     </div>
                 </div>
             </div>

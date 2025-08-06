@@ -1,15 +1,15 @@
-import AboutSection from "../homepage/about/AboutSection";
-import { ContactUsSection } from "../homepage/ContactUsSection";
-import { FaqSection } from "../faq/FaqSection";
-import { IndustriesSection } from "../homepage/industries/IndustriesSection";
-import JourneySection from "../homepage/journey/JourneySection";
-import { PricingSection } from "../homepage/pricing/PricingSection";
-import { ProcessSection } from "../homepage/process/ProcessSection";
-import ServicesSection from "../homepage/services/ServicesSection";
-import { TechnologiesSection } from "../homepage/technologies/TechnologiesSection";
-import WhyChooseUs from "../homepage/why/WhyChooseUs";
-import { BlogsSection } from "../homepage/blogs/BlogsSection";
-import StickyNavigation from "../../../common/StickyNavigation";
+import AboutSection from "../frontend/components/homepage/about/AboutSection";
+import { ContactUsSection } from "../frontend/components/homepage/ContactUsSection";
+import { IndustriesSection } from "../frontend/components/homepage/industries/IndustriesSection";
+import JourneySection from "../frontend/components/homepage/journey/JourneySection";
+import { PricingSection } from "../frontend/components/homepage/pricing/PricingSection";
+import { ProcessSection } from "../frontend/components/homepage/process/ProcessSection";
+import ServicesSection from "../frontend/components/homepage/services/ServicesSection";
+import { TechnologiesSection } from "../frontend/components/homepage/technologies/TechnologiesSection";
+import WhyChooseUs from "../frontend/components/homepage/why/WhyChooseUs";
+import { BlogsSection } from "../frontend/components/homepage/blogs/BlogsSection";
+import StickyNavigation from "../common/StickyNavigation";
+import FaqSection from "../frontend/components/homepage/faq/FaqSection";
 
 export default function AppComponent() {
     return (

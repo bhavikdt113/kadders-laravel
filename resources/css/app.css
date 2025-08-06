@@ -118,3 +118,42 @@
     position: relative;
     top: -50%;
 }
+
+.glow-border-animation {
+    pointer-events: none;
+    z-index: 0;
+    border-radius: 0;
+    width: 294px;
+    height: 264px;
+    position: absolute;
+    top: 14px;
+    left: 0px;
+    overflow: visible;
+}
+
+.glow-border-animation:before {
+    content: "";
+    border-radius: inherit;
+    filter: blur(80px);
+    opacity: 0.8;
+    z-index: -10;
+    background: conic-gradient(#631717, #0ff, #8d2626, #0ff, #211779 360deg);
+    animation: 4s linear infinite moveGlow;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    -webkit-mask: none;
+    mask: none;
+}
+
+@keyframes moveGlow {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

@@ -1,5 +1,3 @@
-import React from 'react';
-
 export const FeatureCard = ({ title, description, imageUrl, imageAlt }) => {
     return (
         <article className="flex overflow-hidden relative flex-col p-6 rounded-3xl aspect-[0.734] min-w-100 w-[400px] max-md:px-5">

@@ -15,8 +15,6 @@
     <header id="header"></header>
     <div id="app"></div>
     <footer id="footer"></footer>
-    {{-- <div class="w-full h-1 overflow-hidden bg-transparent relative animate-dash">
-    </div> --}}
 </body>
 
 </html>

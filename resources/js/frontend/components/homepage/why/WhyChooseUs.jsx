@@ -11,6 +11,10 @@ gsap.registerPlugin(ScrollTrigger);
 
 export const WhyChooseUs = () => {
     const featureData = useArrayTranslation("feature_card_data");
+    const badgeTitle = useArrayTranslation("why_us_badge");
+    const heading = useArrayTranslation("why_us_heading");
+    const description = useArrayTranslation("why_us_desc");
+
     const sectionRef = useRef(null);
     const cardsWrapperRef = useRef(null);
     const cardsRef = useRef(null);
@@ -122,9 +126,9 @@ export const WhyChooseUs = () => {
             <div className="py-32 bg-white flex flex-col justify-start items-start max-md:px-5 max-md:py-24">
                 <div className="flex flex-wrap justify-between items-center w-full max-md:max-w-full">
                     <SectionHeader
-                        badge="why us?"
-                        title="Why choose us"
-                        description="Partner with a team that understands growth, technology, and design — and knows how to scale all three."
+                        badge={badgeTitle}
+                        title={heading}
+                        description={description}
                     />
 
                     <div className="flex inline-flex gap-5 pr-20 pt-10">

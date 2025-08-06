@@ -1,15 +1,14 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 const AboutHeading = () => {
     const containerRef = useRef(null);
+    const about = useArrayTranslation("about_kadders");
     const [highlightedWords, setHighlightedWords] = useState([]);
 
-    const sentence1 = "At Kadders, we write clean code, design smart";
-    const sentence2 = "systems, and help you climb toward digital success.";
-
-    const words1 = sentence1.split(" ");
-    const words2 = sentence2.split(" ");
+    const words1 = about.heading_sentence_one.split(" ");
+    const words2 = about.heading_sentence_two.split(" ");
     const allWords = [...words1, ...words2];
 
     useEffect(() => {

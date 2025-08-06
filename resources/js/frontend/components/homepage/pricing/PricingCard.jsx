@@ -23,9 +23,9 @@ export const PricingCard = ({ title, description, imgSrc, features, isRecommende
                 <div className="size- p-3 bg-white/10 rounded-[99px] outline outline-1 outline-offset-[-1px] outline-sky-900 flex justify-center items-center gap-2">
                     <ArrowUpRight height="20" width="20" />
                 </div>
-                {/* <div className="size- px-4 py-2 left-[244.67px] top-0 absolute bg-sky-500 rounded-bl-lg rounded-br-lg shadow-[0px_0px_0px_2px_rgba(255,255,255,0.16)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
+                {isRecommended ? <div className="size- px-4 py-2 top-0 absolute bg-sky-500 rounded-bl-lg rounded-br-lg shadow-[0px_0px_0px_2px_rgba(255,255,255,0.16)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
                     <div className="justify-start text-white text-xs font-medium font-['Inter'] tracking-tight">Recommended </div>
-                </div> */}
+                </div> : <div></div>}
             </div>
         </div>
     )

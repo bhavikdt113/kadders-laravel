@@ -1,4 +1,53 @@
 {
+    "us_phone_number": "+1 12345 12345",
+    "ind_phone_number": "+91 12345 12345",
+    "sales_email": "sales@kadders.com",
+    "get_quote": "Get Quote",
+    "contact_us_today": "Contact us today",
+    "hero_badge": "Build. Scale. Elevate",
+    "slides": [
+        {
+            "id": 1,
+            "backgroundImage": "/assets/images/hero1.jpg",
+            "title": "Empowering Digital Transformation for Modern Enterprises",
+            "description": "Kadders is your trusted IT partner delivering scalable software, cloud, and consulting solutions tailored for business growth.",
+            "color": "bg-sky-500",
+            "borderColor": "border-sky-500"
+        },
+        {
+            "id": 2,
+            "backgroundImage": "/assets/images/hero2.jpg",
+            "title": "Innovative Cloud Solutions for Challenges",
+            "description": "Transform your business with cutting-edge cloud infrastructure and AI-powered solutions designed for scalability and performance.",
+            "color": "bg-sky-500",
+            "borderColor": "border-sky-500"
+        },
+        {
+            "id": 3,
+            "backgroundImage": "/assets/images/hero3.jpg",
+            "title": "Expert Consulting Services for Digital Excellence",
+            "description": "Our team of experts provides strategic guidance and technical expertise to accelerate your digital transformation journey.",
+            "color": "bg-sky-500",
+            "borderColor": "border-sky-500"
+        },
+        {
+            "id": 4,
+            "backgroundImage": "/assets/images/hero4.jpg",
+            "title": "Scalable Software Development Solutions",
+            "description": "Custom software development that grows with your business, built with modern technologies and best practices.",
+            "color": "bg-sky-500",
+            "borderColor": "border-sky-500"
+        }
+    ],
+    "about_badge": "About US",
+    "about_kadders": {
+        "heading_sentence_one": "At Kadders, we write clean code, design smart",
+        "heading_sentence_two": "systems, and help you climb toward digital success.",
+        "first_paragraph_right": "At Kadders, we turn your vision into scalable software with our \"Code + Ladders\" approach—combining clean engineering and intuitive design to build products that stand on a solid foundation.",
+        "second_paragraph_right": "Our transparent, step-by-step process keeps you involved from planning through launch, with rigorous testing and ongoing support to ensure your solution climbs higher at every stage."
+    },
+    "services_badge": "Our Services",
+    "services_heading": "Services we offer",
     "services": [
         {
             "title": "Custom Web Development Services",
@@ -22,6 +71,9 @@
             "hasLink": true
         }
     ],
+    "why_us_badge": "Why Us?",
+    "why_us_heading": "Why choose us",
+    "why_us_desc": "Partner with a team that understands growth, technology, and design — and knows how to scale all three.",
     "feature_card_data": [
         {
             "id": 1,
@@ -58,5 +110,338 @@
             "imageUrl": "/assets/images/slider-5.jpg",
             "imageAlt": "Transparent communication illustration"
         }
-    ]
+    ],
+    "industries_badge": "Industries",
+    "industries_heading": "Industries we serve",
+    "industries_desc": "Partner with a team that understands growth, technology, and design — and knows how to scale all three.",
+    "tech_badge": "Technologies We Use",
+    "tech_heading": "Our tech stack is the ladder to your digital future.",
+    "frontend_technologies": [
+        {
+            "title": "HTML",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "CSS",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Bootstrap 5",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Tailwind",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Figma",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "ReactNative",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "ReactJs",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "VueJS",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Remix",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        }
+    ],
+    "backend_technologies": [
+        {
+            "title": "Node",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "PHP",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Laravel",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Yii2",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "CodeIgnitor",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Python",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        }
+    ],
+    "ecomm_technologies": [
+        {
+            "title": "Shopify",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Woo-commerce",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Odoo",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        }
+    ],
+    "cms_technologies": [
+        {
+            "title": "Wordpress",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "Silverstripe",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        }
+    ],
+    "dbms_technologies": [
+        {
+            "title": "MySQL",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "MongoDB",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "PostgreSQL",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        },
+        {
+            "title": "SQlite",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        }
+    ],
+    "cloud_technologies": [
+        {
+            "title": "AWS",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        }
+    ],
+    "other_technologies": [
+        {
+            "title": "Docker",
+            "image": "/assets/images/technologies/tech-python.jpg"
+        }
+    ],
+    "pricing_badge": "Pricing Model",
+    "pricing_heading": "Flexible Pricing Plans Tailored to Your Growth",
+    "pricing_desc": "We provide flexible partnership options that enable you to utilize our innovative solutions and achieve your business goals.",
+    "start_journey_title": "Not sure which model suits you? Let's talk.",
+    "start_journey_button_title": "Start Your Journey",
+    "pricing_model": [
+        {
+            "title": "Fixed Cost Model",
+            "description": "Perfect for well-defined projects with clear requirements and timelines. You get a one-time quote with no surprises.",
+            "imgSrc": "/assets/images/fixed-cost.gif",
+            "features": [
+                "You know exactly what you need",
+                "Clear scope and deadlines",
+                "Budget control is top priority"
+            ],
+            "isRecommended": false
+        },
+        {
+            "title": "Time & Material",
+            "description": "Ideal for evolving projects or when you want flexibility. You pay based on hours worked and materials used",
+            "imgSrc": "/assets/images/time-and-material.gif",
+            "features": [
+                "You know exactly what you need",
+                "Clear scope and deadlines",
+                "Budget control is top priority"
+            ],
+            "isRecommended": true
+        },
+        {
+            "title": "Dedicated Team Model",
+            "description": "Get a skilled team that works exclusively on your project — ideal for long-term builds or startups scaling fast.",
+            "imgSrc": "/assets/images/dedicated-team.gif",
+            "features": [
+                "You know exactly what you need",
+                "Clear scope and deadlines",
+                "Budget control is top priority"
+            ],
+            "isRecommended": false
+        }
+    ],
+    "processes_badge": "Our Process",
+    "processes_heading": "Our streamline development process",
+    "processes_desc": "Tailored pricing models that support your journey from MVP to market leader.",
+    "processes": [
+        {
+            "title": "Discover & Define",
+            "desc": "Successful products begin with well-defined objectives that guide the development process. By clearly outlining goals and expectations, we set the foundation for a product that truly meets user needs.",
+            "bigNum": "1"
+        },
+        {
+            "title": "Design & Prototype",
+            "desc": "Transforming your innovative concepts into engaging and user-friendly designs is our passion. We believe that great design not only captivates users but also enhances their overall experience.",
+            "bigNum": "2"
+        },
+        {
+            "title": "Develop",
+            "desc": "We develop robust and maintainable code by utilizing the latest frameworks and technologies available. Our team is dedicated to ensuring that the code we create is not only efficient but also easy to update and scale.",
+            "bigNum": "3"
+        },
+        {
+            "title": "Test & Deploy",
+            "desc": "Our dependable launches are supported by thorough testing processes and ongoing assistance. We prioritize quality and reliability to ensure that your product performs flawlessly in the real world.",
+            "bigNum": "4"
+        },
+        {
+            "title": "Support & Scale",
+            "desc": "Our primary focus lies in analytics, performance tuning, and strategic planning for future enhancements. We are dedicated to ensuring that our systems operate at optimal functionality, allowing for seamless user experiences and efficient operations.",
+            "bigNum": "5"
+        }
+    ],
+    "vision_heading": "Where Vision Meets Structure",
+    "vision_desc": "Engineering Growth, One Step at a Time",
+    "faq_badge": "FAQ's",
+    "faq_heading": "Common Inquiries",
+    "faq_desc": "Curious about our digital services? Check out our FAQ page or reach out to us for tailored support and details.",
+    "faqs": [
+        {
+            "question": "What services does Kadders offer?",
+            "answer": "We offer end-to-end digital solutions including UI/UX design, web and mobile development, branding, and Figma-to-code services (HTML, WordPress, Shopify, etc.)."
+        },
+        {
+            "question": "Kadders provides web development solutions.",
+            "answer": "Yes, we specialize in creating responsive and high-performance websites using the latest technologies."
+        },
+        {
+            "question": "They offer digital marketing services.",
+            "answer": "Absolutely, we provide comprehensive digital marketing strategies to enhance your online presence and drive traffic."
+        },
+        {
+            "question": "Kadders specializes in UX/UI design.",
+            "answer": "Yes, our design team focuses on creating user-centered designs that enhance user experience and engagement."
+        },
+        {
+            "question": "They provide cloud computing services.",
+            "answer": "We offer cloud solutions that ensure scalability, security, and performance for your applications."
+        },
+        {
+            "question": "Kadders offers mobile app development.",
+            "answer": "Yes, we develop mobile applications for both iOS and Android platforms, ensuring a seamless user experience."
+        },
+        {
+            "question": "They have expertise in e-commerce solutions.",
+            "answer": "We build robust e-commerce platforms that are secure, scalable, and user-friendly."
+        },
+        {
+            "question": "Kadders provides IT consultancy services.",
+            "answer": "Our consultancy services help businesses strategize and implement effective IT solutions tailored to their needs."
+        }
+    ],
+    "blog_badge": "Our Blogs",
+    "blog_heading": "News & Insights from our blog",
+    "blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
+    "view_all_blogs": "View all blogs",
+    "main_blog": {
+        "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+        "author": "Ayaan Devarajan",
+        "publishedDate": "24 Nov. 2024",
+        "blogLink": "#",
+        "image": "/assets/images/blog-1.jpg"
+    },
+    "blogs": [
+        {
+            "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+            "author": "Vihaan Chaudhry",
+            "publishedDate": "12 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-1.jpg"
+        },
+        {
+            "title": "Mobile-First Design: Why It Matters More Than Ever",
+            "author": "Ishita Batra",
+            "publishedDate": "15 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-2.jpg"
+        },
+        {
+            "title": "Building Brand Credibility Through Content & Strategy",
+            "author": "Dev Kapoor",
+            "publishedDate": "24 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-3.jpg"
+        }
+    ],
+    "contact_badge": "Contact Us",
+    "contact_heading": "Let's begin with a conversation",
+    "contact_desc": "Fill out the form below or schedule the meeting, at your convenience.",
+    "locations": [
+        {
+            "country": "USA",
+            "flagSrc": "/assets/images/us_map.svg",
+            "address": "420 Sierra Vista Dr, Beverly Hills, CA 90210, USA",
+            "phone": "+1 202-555-0198"
+        },
+        {
+            "country": "India",
+            "flagSrc": "/assets/images/india_map.svg",
+            "address": "123 Mango Lane, Jaipur, Rajasthan,302001, India",
+            "phone": "+91 98765 43210"
+        },
+        {
+            "country": "UAE",
+            "flagSrc": "/assets/images/uae_map.svg",
+            "address": "19th Floor, Burj Khalifa, Dubai, UAE",
+            "phone": "+971 50 123 4567"
+        }
+    ],
+    "company_links": [
+        {
+            "text": "About us",
+            "href": "#"
+        },
+        {
+            "text": "Blogs",
+            "href": "#"
+        },
+        {
+            "text": "Careers",
+            "href": "#"
+        },
+        {
+            "text": "Contact",
+            "href": "#"
+        }
+    ],
+    "service_links": [
+        {
+            "text": "Web Development",
+            "href": "#"
+        },
+        {
+            "text": "Mobile App Development",
+            "href": "#"
+        },
+        {
+            "text": "UI/UX Design",
+            "href": "#"
+        },
+        {
+            "text": "SEO & Digital Marketing",
+            "href": "#"
+        }
+    ],
+    "footer_logo_text": "Kadders Tech revolutionizes tech with user-friendly solutions. The Kadders Hub simplifies your digital life by integrating with devices.",
+    "footer_bg_img": "/assets/images/footer-bg.png",
+    "rights_reserved": "Kadders all rights reserved.",
+    "insta_link": "https://www.instagram.com/kadderstech/",
+    "fb_link": "https://www.youtube.com/@Kadders_Tech",
+    "ex_link": "https://x.com/Kadders_Tech",
+    "linkedin_link": "https://www.linkedin.com/company/kadders",
+    "youtube_link": "https://www.youtube.com/@Kadders_Tech"
 }

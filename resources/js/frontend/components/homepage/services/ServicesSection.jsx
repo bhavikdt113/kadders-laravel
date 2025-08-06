@@ -2,12 +2,12 @@ import React, { useEffect, useRef, useState } from "react";
 import { ServiceCard } from "./ServiceCard";
 import { BrowserMockup } from "../../../../common/BrowserMockup";
 import BadgeDark from "../../../../common/badges/BadgeDark";
-import { useTranslation } from "react-i18next";
 import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 const ServicesSection = () => {
-    const { t } = useTranslation();
     const services = useArrayTranslation("services");
+    const badgeTitle = useArrayTranslation("services_badge");
+    const heading = useArrayTranslation("services_heading");
 
     const [currentIndex, setCurrentIndex] = useState(0);
     const cardsRef = useRef([]);
@@ -39,10 +39,8 @@ const ServicesSection = () => {
                     <div className="w-full md:w-3/5 flex flex-col">
                         {/* Sticky Header */}
                         <div className="sticky top-0 z-20 bg-slate-900 pb-8 pt-2">
-                            <BadgeDark badgeTitle="Our Services" />
-                            <h2 className="text-3xl sm:text-4xl md:text-5xl font-medium text-white mt-2">
-                                Services we offer
-                            </h2>
+                            <BadgeDark badgeTitle={badgeTitle} />
+                            <h2 className="text-3xl sm:text-4xl md:text-5xl font-medium text-white mt-2">{heading}</h2>
                         </div>
 
                         {/* Scrollable Cards */}

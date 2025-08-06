@@ -1,6 +1,6 @@
-import GlowHandDesign from "../../../common/footer/design/GlowHandDesign";
-import Footer from "../../../common/footer/Footer";
-import LocationsSection from "../../../common/footer/locations/LocationsSection";
+import GlowHandDesign from "../common/footer/design/GlowHandDesign";
+import Footer from "../common/footer/Footer";
+import LocationsSection from "../common/footer/locations/LocationsSection";
 
 export default function FooterComponent() {
     return (

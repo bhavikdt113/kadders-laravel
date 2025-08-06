@@ -1,10 +1,11 @@
+import { useArrayTranslation } from "../useArrayTranslation";
 import { MailIcon } from "./icons/MailIcon";
 import { PhoneIcon } from "./icons/PhoneIcon";
 
 export default function PromotionBanner() {
-    const phoneNumberUS = "+1 12345 12345";
-    const phoneNumberIND = "+91 12345 12345";
-    const salesEmail = "sales@kadders.com";
+    const phoneNumberUS = useArrayTranslation('us_phone_number');
+    const phoneNumberIND = useArrayTranslation('ind_phone_number');
+    const salesEmail = useArrayTranslation('sales@kadders.com');
 
     return (
         <div className="self-stretch h-15 md:h-10 px-5 py-3 bg-slate-900 flex flex-col md:flex-row justify-between items-center">
