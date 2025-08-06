@@ -1,7 +1,5 @@
 import { BadgeTransparent } from "../../../common/badges/BadgeTransparent";
-import { ChevronDown } from "../../../common/icons/ChevronDown";
-import { UploadIcon } from "../../../common/icons/UploadIcon";
-import { PrimaryBigButton } from "../../../common/PrimaryBigButton";
+import ContactForm from "../../../common/ContactForm";
 import { useArrayTranslation } from "../../../useArrayTranslation";
 
 export const ContactUsSection = () => {
@@ -23,117 +21,9 @@ export const ContactUsSection = () => {
                     <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
                     <div className="self-stretch justify-start text-neutral-300 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
                 </div>
-                <div className="w-[600px] max-w-[600px] px-6 py-8 bg-white rounded-3xl shadow-[0px_4px_34px_0px_rgba(0,0,0,0.08)] inline-flex flex-col justify-center items-start gap-12 z-11">
-                    <div className="self-stretch flex flex-col justify-center items-end gap-8">
-                        <div className="self-stretch flex flex-col justify-start items-start gap-6">
-                            <div className="self-stretch inline-flex justify-start items-start gap-8">
-                                <div data-show-help-text="false" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 inline-flex flex-col justify-start items-start">
-                                    <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                        <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                            <div className="self-stretch justify-start text-neutral-500 text-base font-medium font-['Mona_Sans'] leading-snug">First Name *</div>
-                                            <div className="self-stretch h-12 px-4 py-3 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-2 overflow-hidden">
-                                                <div className="flex-1 flex justify-start items-center gap-2">
-                                                    <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">Enter First Name</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div data-show-help-text="false" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 inline-flex flex-col justify-start items-start">
-                                    <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                        <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                            <div className="self-stretch justify-start text-neutral-500 text-base font-medium font-['Mona_Sans'] leading-snug">Last Name *</div>
-                                            <div className="self-stretch h-12 px-4 py-3 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-2 overflow-hidden">
-                                                <div className="flex-1 flex justify-start items-center gap-2">
-                                                    <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">Enter Last Name</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="self-stretch inline-flex justify-start items-start gap-6">
-                                <div data-show-help-text="false" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 inline-flex flex-col justify-start items-start">
-                                    <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                        <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                            <div className="self-stretch justify-start text-neutral-500 text-base font-medium font-['Mona_Sans'] leading-snug">Email</div>
-                                            <div className="self-stretch h-12 px-4 py-3 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-2 overflow-hidden">
-                                                <div className="flex-1 flex justify-start items-center gap-2">
-                                                    <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">Enter Email Address</div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div data-show-help-text="false" data-show-leading-icon="true" data-show-trailing-icon="false" data-state="Default" data-variant="Phone Number" className="flex-1 inline-flex flex-col justify-start items-start">
-                                    <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                        <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                            <div className="self-stretch justify-start text-neutral-500 text-base font-medium font-['Mona_Sans'] leading-snug">Phone Number</div>
-                                            <div className="self-stretch h-12 px-4 py-3 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-3 overflow-hidden">
-                                                <div className="size- flex justify-start items-center gap-2">
-                                                    <div className="justify-start text-neutral-950 text-base font-normal font-['Mona_Sans'] leading-snug">US</div>
-                                                    <ChevronDown height={20} width={20} />
-                                                </div>
-                                                <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">00-000-000</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="self-stretch inline-flex justify-start items-start gap-6">
-                                <div data-show-help-text="false" data-show-leading-icon="false" data-show-trailing-icon="true" data-state="Default" data-variant="Default" className="flex-1 inline-flex flex-col justify-start items-start">
-                                    <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                        <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                            <div className="self-stretch justify-start text-neutral-500 text-base font-medium font-['Mona_Sans'] leading-snug">Service</div>
-                                            <div className="self-stretch h-12 px-4 py-3 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-2 overflow-hidden">
-                                                <div className="flex-1 flex justify-start items-center gap-2">
-                                                    <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">Select Service</div>
-                                                </div>
-                                                <ChevronDown height={20} width={20} />
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div data-show-help-text="false" data-show-leading-icon="false" data-show-trailing-icon="true" data-state="Default" data-variant="Default" className="flex-1 inline-flex flex-col justify-start items-start">
-                                    <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                        <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                                            <div className="self-stretch justify-start text-neutral-500 text-base font-medium font-['Mona_Sans'] leading-snug">Budget</div>
-                                            <div className="self-stretch h-12 px-4 py-3 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-2 overflow-hidden">
-                                                <div className="flex-1 flex justify-start items-center gap-2">
-                                                    <div className="flex-1 justify-start text-zinc-400 text-base font-normal font-['Mona_Sans'] leading-snug">Select Budget</div>
-                                                </div>
-                                                <ChevronDown height={20} width={20} />
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="self-stretch h-40 flex flex-col justify-start items-start">
-                                <div className="self-stretch flex-1 flex flex-col justify-start items-start gap-1.5">
-                                    <div className="self-stretch flex-1 flex flex-col justify-start items-start gap-1.5">
-                                        <div className="justify-start text-neutral-500 text-base font-medium font-['Mona_Sans'] leading-snug">Message</div>
-                                        <div className="self-stretch flex-1 px-3.5 py-2.5 bg-white rounded-xl shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] outline outline-1 outline-offset-[-1px] outline-gray-300 inline-flex justify-start items-center gap-2" />
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="self-stretch flex flex-col justify-start items-start gap-2">
-                                <div className="self-stretch px-4 py-5 bg-neutral-50 rounded-2xl outline outline-1 outline-offset-[-1px] outline-zinc-100 inline-flex justify-between items-center">
-                                    <div data-show-label="true" data-show-leading-icon="true" data-show-trailing-icon="false" data-size="btn_sm" data-state="Default" data-veriant="Link Button" className="size- rounded-xl flex justify-center items-center gap-2">
-                                        <UploadIcon height={20} width={20} />
-                                        <div className="justify-start text-sky-500 text-base font-semibold font-['Inter'] leading-tight">Upload a document</div>
-                                    </div>
-                                </div>
-                                <div className="justify-start text-neutral-500 text-sm font-normal font-['Mona_Sans'] leading-snug tracking-tight">Upload .txt, .doc, .pdf or .docx (Max file size 3MB)</div>
-                            </div>
-                            <div className="self-stretch inline-flex justify-start items-center gap-3">
-                                <div className="size- flex justify-center items-center">
-                                    <div className="size-5 relative bg-white rounded-md border border-gray-300" />
-                                </div>
-                                <div className="flex-1 justify-start"><span class="text-gray-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">You agree to our friendly </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">privacy policy</span><span class="text-gray-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">.</span></div>
-                            </div>
-                        </div>
-                        <PrimaryBigButton title="Submit" />
-                    </div>
+
+                <div className="z-11">
+                    <ContactForm />
                 </div>
             </div>
         </div>

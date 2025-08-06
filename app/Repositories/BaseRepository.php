@@ -2,6 +2,7 @@
 
 namespace App\Repositories;
 
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
 
 /**
@@ -43,5 +44,13 @@ class BaseRepository
     public function find($id): ?Model
     {
         return $this->model->find($id);
+    }
+
+    /**
+     * @return Model
+     */
+    public function get(): ?Collection
+    {
+        return $this->model->get();
     }
 }

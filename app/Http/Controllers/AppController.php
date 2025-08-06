@@ -1,0 +1,85 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Http\Controllers\Controller;
+use App\Http\Requests\Frontend\ContactSubmitRequest;
+use App\Services\BudgetServices;
+use App\Services\ContactDetailsServices;
+use App\Services\ServicesServices;
+use Exception;
+use Illuminate\Contracts\View\View;
+use Illuminate\Http\JsonResponse;
+
+/**
+ * Class AppController
+ *
+ * @package App\Http\Controllers
+ */
+class AppController extends Controller
+{
+    protected ContactDetailsServices $cdetails;
+    protected ServicesServices $service;
+    protected BudgetServices $budget;
+
+    public function __construct(ContactDetailsServices $cdetails, BudgetServices $budget, ServicesServices $service)
+    {
+        $this->cdetails = $cdetails;
+        $this->service = $service;
+        $this->budget = $budget;
+    }
+
+    /**
+     * landing
+     *
+     * @return View
+     */
+    public function landing(): View
+    {
+        return view('landing');
+    }
+
+    /**
+     * Method allServices
+     *
+     * @return JsonResponse
+     */
+    public function allServices(): JsonResponse
+    {
+        $services = $this->service->allServices();
+        return response()->json(['data' => $services, 'message' => 'success']);
+    }
+
+    /**
+     * Method allBudgets
+     *
+     * @return JsonResponse
+     */
+    public function allBudgets(): JsonResponse
+    {
+        $budgets = $this->budget->allBudgets();
+        return response()->json(['data' => $budgets, 'message' => 'success']);
+    }
+
+    /**
+     * Method contactSubmit
+     *
+     * @param ContactSubmitRequest $request
+     *
+     * @return JsonResponse
+     */
+    public function contactSubmit(ContactSubmitRequest $request): JsonResponse
+    {
+        try {
+            $contactData = $request->all();
+            $contactDetails = $this->cdetails->contactSubmit($contactData);
+            if ($contactDetails) {
+                return response()->json(['message' => 'success', 'status' => 200]);
+            }
+
+            return response()->json(['message' => 'failed', 'status' => 500]);
+        } catch (Exception $ex) {
+            return response()->json(['message' => $ex->getMessage(), 'status' => 500]);
+        }
+    }
+}

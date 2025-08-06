@@ -1,11 +1,14 @@
 <?php
 
+use App\Http\Controllers\AppController;
 use App\Http\Controllers\Auth\SiteController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('landing');
-});
+Route::get('/', [AppController::class, 'landing'])->name('landing');
+Route::get('/services', [AppController::class, 'allServices'])->name('get-all-services');
+Route::get('/budgets', [AppController::class, 'allBudgets'])->name('get-all-budgets');
+
+Route::post('/contact-us', [AppController::class, 'contactSubmit'])->name('contact-submit');
 
 Route::prefix("/admin")->group(function () {
     Route::get('/login', [SiteController::class, 'login'])->name('login');

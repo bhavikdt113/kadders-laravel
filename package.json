@@ -19,9 +19,12 @@
         "gsap": "^3.13.0",
         "i18next": "^25.3.2",
         "i18next-http-backend": "^3.0.2",
+        "libphonenumber-js": "^1.12.10",
         "react": "^19.1.0",
         "react-dom": "^19.1.0",
         "react-i18next": "^15.6.1",
-        "react-smooth-corners": "^1.0.4"
+        "react-phone-number-input": "^3.4.12",
+        "react-smooth-corners": "^1.0.4",
+        "react-toastify": "^11.0.5"
     }
 }

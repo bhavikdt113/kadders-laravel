@@ -2,80 +2,12 @@
 import * as React from "react";
 import { KaddersLogoWhite } from "./logo/KaddersLogoWhite";
 import { ChevronDown } from "./icons/ChevronDown";
-
-const megaMenuData = [
-    {
-        title: "Development Services",
-        key: "development",
-        groups: [
-            {
-                heading: "Platform Development",
-                items: [
-                    { title: "Shopify Development", url: "#" },
-                    { title: "WordPress Development", url: "#" },
-                    { title: "WooCommerce Development", url: "#" },
-                    { title: "Custom PHP Development", url: "#" },
-                ],
-            },
-        ],
-    },
-    {
-        title: "Design Services",
-        key: "design",
-        groups: [
-            {
-                heading: "UI/UX Design",
-                items: [
-                    { title: "Web & Mobile App Design", url: "#" },
-                    { title: "Website/Landing Page Design", url: "#" },
-                ],
-            },
-            {
-                heading: "Figma Design",
-                items: [
-                    { title: "Figma to HTML Conversions Service", url: "#" },
-                    { title: "Figma to WordPress Development", url: "#" },
-                    { title: "Figma to Shopify", url: "#" },
-                ],
-            },
-            {
-                heading: "Branding & Store Design",
-                items: [
-                    { title: "Store Design", url: "#" },
-                    { title: "Logo Design & Branding", url: "#" },
-                ],
-            },
-        ],
-    },
-    {
-        title: "Marketing Services",
-        key: "marketing",
-        groups: [
-            {
-                heading: "Growth Strategies",
-                items: [
-                    { title: "SEO Consulting", url: "#" },
-                    { title: "Content Marketing", url: "#" },
-                    { title: "Paid Ads Management", url: "#" },
-                ],
-            },
-        ],
-    },
-];
-
-const topLevelMenu = [
-    {
-        title: "Services",
-        hasMega: true,
-        megaKey: "services",
-    },
-    { title: "Technologies", url: "#technologies" },
-    { title: "Blog", url: "#blog" },
-    { title: "Contact Us", url: "#contact-us" },
-    { title: "About Us", url: "#about-us" },
-];
+import { useArrayTranslation } from "../useArrayTranslation";
 
 function Navigation() {
+    const megaMenuData = useArrayTranslation("mega_menu");
+    const topLevelMenu = useArrayTranslation("top_level_menu");
+
     const [openMega, setOpenMega] = React.useState(false);
     const [activeCategoryIndex, setActiveCategoryIndex] = React.useState(0);
     const megaRef = React.useRef(null);
