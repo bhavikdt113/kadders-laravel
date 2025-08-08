@@ -4,9 +4,44 @@ import React, { useState } from "react";
 export const NewsletterSubscription = () => {
     const [email, setEmail] = useState("");
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
-        setEmail("");
+        setSubmitting(true);
+        setErrors({});
+
+        const data = new FormData();
+        Object.entries(formData).forEach(([key, value]) => {
+            if (value !== null) {
+                data.append(key, value);
+            }
+        });
+
+        try {
+            const response = await axios.post('/subscribe', data, {
+                headers: {
+                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
+                },
+            });
+
+            const status = response.data.status;
+            const message = response.data.message;
+
+            if (status == 200) {
+                toast.success(message);
+                setEmail("");
+            } else {
+                toast.error(message);
+            }
+        } catch (error) {
+            if (error.response?.status === 422) {
+                setErrors(error.response.data.errors);
+            } else {
+                toast.error('Something went wrong!');
+                console.error(error);
+            }
+        } finally {
+            setSubmitting(false);
+        }
     };
 
     return (

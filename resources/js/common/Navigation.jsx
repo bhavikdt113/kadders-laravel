@@ -50,7 +50,7 @@ function Navigation() {
         <header className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl">
             <div className="flex relative flex-col gap-3.5 items-start">
                 <a href="/" aria-label="Kadders">
-                    <KaddersLogoWhite height="30" width="190" />
+                    <KaddersLogoWhite height="30" width="150" viewBox="0 0 210 30" />
                 </a>
             </div>
 

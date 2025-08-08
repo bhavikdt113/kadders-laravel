@@ -7,7 +7,7 @@ function JourneySection() {
 
     return (
         <div className="py-20">
-            <div className="self-stretch w-full h-[490px] p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
+            <div className="self-stretch w-full h-[490px] p-10 md:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
 
                 <img
                     src="/assets/images/journey.jpg"
@@ -15,7 +15,7 @@ function JourneySection() {
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
 
-                <div className="flex-1 pr-[600px] inline-flex flex-col justify-start items-start gap-6">
+                <div className="flex-1 md:pr-[600px] inline-flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
                         <div className="self-stretch flex flex-col justify-start items-center gap-5">
                             <div className="self-stretch flex flex-col justify-start items-start gap-2">

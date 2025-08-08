@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Frontend\ContactSubmitRequest;
+use App\Http\Requests\SubscribeRequest;
 use App\Services\BudgetServices;
 use App\Services\ContactDetailsServices;
 use App\Services\ServicesServices;
@@ -79,6 +80,28 @@ class AppController extends Controller
                 $contactData['document_path'] = Storage::url($path);
             }
 
+            $contactDetails = $this->cdetails->contactSubmit($contactData);
+            if ($contactDetails) {
+                return response()->json(['message' => 'success', 'status' => 200]);
+            }
+
+            return response()->json(['message' => 'failed', 'status' => 500]);
+        } catch (Exception $ex) {
+            return response()->json(['message' => $ex->getMessage(), 'status' => 500]);
+        }
+    }
+
+    /**
+     * Method subscribe
+     *
+     * @param SubscribeRequest $request
+     *
+     * @return JsonResponse
+     */
+    public function subscribe(SubscribeRequest $request): JsonResponse
+    {
+        try {
+            $contactData = $request->all();
             $contactDetails = $this->cdetails->contactSubmit($contactData);
             if ($contactDetails) {
                 return response()->json(['message' => 'success', 'status' => 200]);

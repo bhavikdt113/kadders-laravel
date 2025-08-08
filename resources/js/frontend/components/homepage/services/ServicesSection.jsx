@@ -57,6 +57,7 @@ const ServicesSection = () => {
                                         description={service.description}
                                         href={service.href}
                                         hasLink={service.hasLink}
+                                        image={service.image}
                                     />
                                 </div>
                             ))}

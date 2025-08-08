@@ -249,7 +249,8 @@
                 "Clear scope and deadlines",
                 "Budget control is top priority"
             ],
-            "isRecommended": false
+            "isRecommended": false,
+            "href": "#"
         },
         {
             "title": "Time & Material",
@@ -260,7 +261,8 @@
                 "Clear scope and deadlines",
                 "Budget control is top priority"
             ],
-            "isRecommended": true
+            "isRecommended": true,
+            "href": "#"
         },
         {
             "title": "Dedicated Team Model",
@@ -271,7 +273,8 @@
                 "Clear scope and deadlines",
                 "Budget control is top priority"
             ],
-            "isRecommended": false
+            "isRecommended": false,
+            "href": "#"
         }
     ],
     "processes_badge": "Our Process",

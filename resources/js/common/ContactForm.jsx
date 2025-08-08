@@ -124,7 +124,7 @@ export default function ContactForm() {
 
     return (
         <form onSubmit={handleSubmit}>
-            <div className="w-[600px] max-w-full px-6 py-8 bg-white rounded-3xl shadow-[0px_4px_34px_0px_rgba(0,0,0,0.08)] inline-flex flex-col justify-center items-start gap-12 z-11">
+            <div className="w-full md:w-[600px] max-w-full px-6 py-8 bg-white rounded-3xl shadow-[0px_4px_34px_0px_rgba(0,0,0,0.08)] inline-flex flex-col justify-center items-start gap-12 z-11">
                 <div className="w-full flex flex-col justify-center items-end gap-8">
                     <div className="w-full flex flex-col justify-start items-start gap-6">
                         <input type="hidden" name="phoneCountry" value={formData.phoneCountry} />

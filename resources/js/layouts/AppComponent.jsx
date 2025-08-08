@@ -18,34 +18,34 @@ export default function AppComponent() {
             <div>
                 <AboutSection />
             </div>
-            <div className="p-8">
+            <div className="max-sm:px-2 md:p-8">
                 <ServicesSection />
             </div>
-            <div className="p-8">
+            <div className="max-sm:px-2 md:p-8">
                 <WhyChooseUs />
             </div>
-            <div className="px-8">
+            <div className="max-sm:px-2 md:px-8">
                 <IndustriesSection />
             </div>
             <div className="p-8">
                 <TechnologiesSection />
             </div>
-            <div className="px-8">
+            <div className="max-sm:px-2 md:px-8">
                 <PricingSection />
             </div>
-            <div className="p-8">
+            <div className="max-sm:px-2 md:p-8">
                 <ProcessSection />
             </div>
-            <div className="px-8">
+            <div className="max-sm:px-2 md:px-8">
                 <JourneySection />
             </div>
-            <div className="p-8">
+            <div className="max-sm:px-2 md:p-8">
                 <FaqSection />
             </div>
-            <div className="p-8">
+            <div className="max-sm:px-2 md:p-8">
                 <BlogsSection />
             </div>
-            <div className="px-8 py-20">
+            <div className="max-sm:px-2 md:px-8 py-20">
                 <ContactUsSection />
             </div>
         </div>

@@ -13,17 +13,18 @@ export const BlogsSection = () => {
 
     return (
         <div className="w-full p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-start gap-20 overflow-hidden">
-            <div className="w-full h-[2088.22px] left-[1836.22px] top-[-1040px] absolute origin-top-left rotate-90 bg-blend-luminosity blur-[52.85px]" />
             <div className="self-stretch inline-flex justify-start items-center gap-4">
                 <div className="flex-1 pr-36 inline-flex flex-col justify-start items-start gap-2">
                     <BadgeDark badgeTitle={badgeTitle} />
                     <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
                     <div className="self-stretch opacity-60 justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
                 </div>
-                <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="true" data-size="btn_lg" data-state="Default" data-veriant="Secondary" className="px-8 py-5 bg-white/10 rounded-2xl outline outline-1 outline-offset-[-1px] outline-sky-500 flex justify-center items-center gap-2 overflow-hidden">
-                    <div className="justify-start text-sky-500 text-lg font-semibold font-['Mona_Sans'] leading-snug">{viewAllBlogs}</div>
-                    <a href="#"><ArrowUpRight height={20} width={20} /></a>
-                </div>
+                <a href="#">
+                    <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="true" data-size="btn_lg" data-state="Default" data-veriant="Secondary" className="px-8 py-5 bg-white/10 rounded-2xl outline outline-1 outline-offset-[-1px] outline-sky-500 flex justify-center items-center gap-2 overflow-hidden">
+                        <div className="justify-start text-sky-500 text-lg font-semibold font-['Mona_Sans'] leading-snug">{viewAllBlogs}</div>
+                        <a href="#"><ArrowUpRight height={20} width={20} /></a>
+                    </div>
+                </a>
             </div>
             <div className="self-stretch inline-flex justify-start items-center gap-6">
                 <div className="w-[40%] self-stretch p-8 rounded-3xl inline-flex flex-col justify-end items-end gap-6">
@@ -47,7 +48,7 @@ export const BlogsSection = () => {
                         <BlogsCards
                             title={blog.title}
                             author={blog.author}
-                            publisedDate={blog.publishedDate}
+                            publishedDate={blog.publishedDate}
                             blogLink={blog.blogLink}
                             image={blog.image}
                         />

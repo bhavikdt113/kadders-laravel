@@ -6,8 +6,8 @@ const LocationCard = ({
     isLast = false
 }) => {
     return (
-        <article
-            className={`flex flex-col flex-1 shrink items-center self-stretch px-20 py-6 my-auto basis-0 min-w-60 max-md:px-5 ${!isLast ? 'border-r border-solid border-r-sky-900' : ''
+        <div
+            className={`flex flex-col flex-1 shrink items-center self-stretch px-20 py-6 my-auto basis-0 min-w-60 max-md:px-5 ${!isLast ? 'md:border-r border-solid border-r-sky-900' : ''
                 }`}
             role="region"
             aria-labelledby={`location-${country.toLowerCase()}`}
@@ -39,7 +39,7 @@ const LocationCard = ({
             >
                 {phone}
             </a>
-        </article>
+        </div>
     );
 };
 

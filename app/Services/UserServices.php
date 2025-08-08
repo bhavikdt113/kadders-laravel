@@ -6,6 +6,11 @@ use App\Repositories\UserRepository;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 
+/**
+ * Class UserServices
+ *
+ * @package App\Services
+ */
 class UserServices
 {
     protected UserRepository $user;

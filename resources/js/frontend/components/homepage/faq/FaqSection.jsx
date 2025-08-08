@@ -32,8 +32,8 @@ export const FaqSection = () => {
     }, [activeIndex]);
 
     return (
-        <div className="self-stretch py-40 px-10 bg-white inline-flex justify-start items-start gap-6">
-            <div className="w-1/4 inline-flex flex-col justify-start items-start gap-4">
+        <div className="self-stretch py-40 px-5 md:px-10 bg-white inline-flex justify-start items-start gap-6 max-sm:flex max-sm:flex-col">
+            <div className="w-full md:w-1/4 inline-flex flex-col justify-start items-start gap-4">
                 <BadgeWhite badgeTitle={badgeTitle} />
                 <div className="self-stretch justify-start text-neutral-950 text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
                 <div className="self-stretch justify-start text-neutral-500 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>

@@ -9,6 +9,7 @@ Route::get('/services', [AppController::class, 'allServices'])->name('get-all-se
 Route::get('/budgets', [AppController::class, 'allBudgets'])->name('get-all-budgets');
 
 Route::post('/contact-us', [AppController::class, 'contactSubmit'])->name('contact-submit');
+Route::post('/subscribe', [AppController::class, 'subscribe'])->name('subscribe');
 
 Route::prefix("/admin")->group(function () {
     Route::get('/login', [SiteController::class, 'login'])->name('login');

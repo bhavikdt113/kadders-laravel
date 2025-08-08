@@ -14,8 +14,8 @@ export const ContactUsSection = () => {
             backgroundPosition: 'center',
             backgroundRepeat: 'no-repeat'
         }}>
-            <div className="self-stretch p-5 relative rounded-[32px] inline-flex justify-start items-start gap-10 overflow-hidden">
-                <div className="w-[2063.21px] h-[1047.67px] left-[1725.82px] top-[318.73px] absolute origin-top-left rotate-[155.55deg] bg-gradient-to-b from-teal-950/0 to-teal-950" />
+            <div className="self-stretch p-5 relative rounded-[32px] inline-flex justify-start md:items-start gap-10 overflow-hidden max-sm:flex max-sm:flex-col">
+                <div className="w-full md:w-[2063.21px] h-[1047.67px] left-[1725.82px] top-[318.73px] absolute origin-top-left rotate-[155.55deg] bg-gradient-to-b from-teal-950/0 to-teal-950" />
                 <div className="flex-1 pl-5 pr-28 py-5 inline-flex flex-col justify-start items-start gap-4 z-11">
                     <BadgeTransparent badgeTitle={badgeTitle} />
                     <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>

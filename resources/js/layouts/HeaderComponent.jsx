@@ -8,7 +8,7 @@ export default function HeaderComponent() {
                 <PromotionBanner />
             </div>
 
-            <div className="md:p-8 lg:p-8 xl:p-8 2xl:p-8">
+            <div className="max-sm:px-2 max-sm:pt-2 md:p-8 lg:p-8 xl:p-8 2xl:p-8">
                 <HeroSection />
             </div>
         </div>
