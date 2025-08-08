@@ -8,19 +8,14 @@ export default function PromotionBanner() {
     const salesEmail = useArrayTranslation('sales@kadders.com');
 
     return (
-        <div className="self-stretch h-15 md:h-10 px-5 py-3 bg-slate-900 flex flex-col md:flex-row justify-between items-center">
-            <div className="flex justify-start items-center gap-2">
-                <a href={`tel:${phoneNumberUS}`}>
-                    <PhoneIcon className="size-4 relative overflow-hidden" height="16" width="16" />
-                </a>
-                <div className="justify-start text-white text-xs font-medium font-['Inter']">US: {phoneNumberUS}</div>
-                <div className="justify-start text-white text-xs font-medium font-['Inter']">IN: {phoneNumberIND}</div>
+        <div class="bg-slate-900 text-white text-xs px-4 py-2 flex flex-col sm:flex-row justify-between items-center">
+            <div class="flex gap-3 items-center">
+                <a href="tel:+11234512345" class="hover:underline">US: {phoneNumberUS}</a>
+                <span>|</span>
+                <a href="tel:+911234512345" class="hover:underline">IN: {phoneNumberIND}</a>
             </div>
-            <div className="flex justify-end items-center gap-2">
-                <a href={`mailto:${salesEmail}`}>
-                    <MailIcon className="relative" height="16" width="16" />
-                </a>
-                <div className="justify-start text-white text-xs font-medium font-['Inter']">{salesEmail}</div>
+            <div class="mt-2 sm:mt-0">
+                <a href="mailto:sales@kadders.com" class="hover:underline">{salesEmail}</a>
             </div>
         </div>
     );

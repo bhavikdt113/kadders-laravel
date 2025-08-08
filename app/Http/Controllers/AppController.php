@@ -10,6 +10,7 @@ use App\Services\ServicesServices;
 use Exception;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Support\Facades\Storage;
 
 /**
  * Class AppController
@@ -72,6 +73,12 @@ class AppController extends Controller
     {
         try {
             $contactData = $request->all();
+
+            if ($request->hasFile('document')) {
+                $path = $request->file('document')->store('documents', 'public');
+                $contactData['document_path'] = Storage::url($path);
+            }
+
             $contactDetails = $this->cdetails->contactSubmit($contactData);
             if ($contactDetails) {
                 return response()->json(['message' => 'success', 'status' => 200]);

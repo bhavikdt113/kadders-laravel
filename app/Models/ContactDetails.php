@@ -29,6 +29,7 @@ class ContactDetails extends Model
         'budget_id',
         'message',
         'is_accepted',
+        'document_path',
     ];
 
     /**

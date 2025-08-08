@@ -30,7 +30,8 @@ class ContactSubmitRequest extends FormRequest
             'firstName' => 'required',
             'email' => 'required|email:rfc,dns',
             'phone' => 'required',
-            'accepted' => 'required|in:true'
+            'accepted' => 'required|in:true',
+            'document' => 'file|max:5120',
         ];
     }
 }

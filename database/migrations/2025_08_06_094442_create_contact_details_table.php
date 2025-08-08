@@ -25,6 +25,7 @@ return new class extends Migration
             $table->bigInteger("budget_id")->unsigned()->index()->nullable();
             $table->foreign('budget_id')->references('id')->on('budgets')->onDelete('cascade');
 
+            $table->string("document_path")->length(200)->nullable();
             $table->string("message")->length(2000)->nullable();
             $table->tinyInteger("is_accepted");
             $table->timestamps();

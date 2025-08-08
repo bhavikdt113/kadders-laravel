@@ -44,6 +44,7 @@ class ContactDetailsServices
             'budget_id' => $contactDetailsData['budget'] ?? null,
             'message' => $contactDetailsData['message'] ?? null,
             'is_accepted' => $contactDetailsData['accepted'] ? 1 : 0,
+            'document_path' => $contactDetailsData['document_path'] ?? null,
         ];
 
         $contactDetails = $this->cdetails->create($contactData);

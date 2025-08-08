@@ -119,119 +119,119 @@
     "frontend_technologies": [
         {
             "title": "HTML",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/html.png"
         },
         {
             "title": "CSS",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/css.svg"
         },
         {
             "title": "Bootstrap 5",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/bootstrap.svg"
         },
         {
             "title": "Tailwind",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/tailwind.svg"
         },
         {
             "title": "Figma",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/figma.svg"
         },
         {
             "title": "ReactNative",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/react-native.svg"
         },
         {
             "title": "ReactJs",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/reactjs.svg"
         },
         {
             "title": "VueJS",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/vuejs.svg"
         },
         {
             "title": "Remix",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/remix.svg"
         }
     ],
     "backend_technologies": [
         {
             "title": "Node",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/nodejs.svg"
         },
         {
             "title": "PHP",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/php.svg"
         },
         {
             "title": "Laravel",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/laravel.svg"
         },
         {
             "title": "Yii2",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/yii2.svg"
         },
         {
             "title": "CodeIgnitor",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/codeignitor.svg"
         },
         {
             "title": "Python",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/python.svg"
         }
     ],
     "ecomm_technologies": [
         {
             "title": "Shopify",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/shopify.svg"
         },
         {
             "title": "Woo-commerce",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/woo.svg"
         },
         {
             "title": "Odoo",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/odoo.svg"
         }
     ],
     "cms_technologies": [
         {
             "title": "Wordpress",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/wordpress.svg"
         },
         {
             "title": "Silverstripe",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/silverstripe.svg"
         }
     ],
     "dbms_technologies": [
         {
             "title": "MySQL",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/mysql.svg"
         },
         {
             "title": "MongoDB",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/mongo.svg"
         },
         {
             "title": "PostgreSQL",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/pgsql.svg"
         },
         {
             "title": "SQlite",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/sqlite.svg"
         }
     ],
     "cloud_technologies": [
         {
             "title": "AWS",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/aws.svg"
         }
     ],
     "other_technologies": [
         {
             "title": "Docker",
-            "image": "/assets/images/technologies/tech-python.jpg"
+            "image": "/assets/images/technologies/docker.svg"
         }
     ],
     "pricing_badge": "Pricing Model",
