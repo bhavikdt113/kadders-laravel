@@ -1,0 +1,43 @@
+import { PrimaryBigButton } from "../../../../common/PrimaryBigButton";
+import { useArrayTranslation } from "../../../../useArrayTranslation";
+
+function JourneySection() {
+    const heading = useArrayTranslation("vision_heading");
+    const description = useArrayTranslation("vision_desc");
+
+    return (
+        <div className="py-20">
+            <div className="self-stretch w-full h-[490px] p-10 md:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
+
+                <img
+                    src="/assets/images/journey.jpg"
+                    alt="Background"
+                    className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
+                />
+
+                <div className="flex-1 md:pr-[600px] inline-flex flex-col justify-start items-start gap-6">
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <div className="self-stretch flex flex-col justify-start items-center gap-5">
+                            <div className="self-stretch flex flex-col justify-start items-start gap-2">
+                                <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">
+                                    {heading}
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-center gap-5">
+                            <div className="self-stretch flex flex-col justify-start items-start gap-2">
+                                <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-7">
+                                    {description}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <PrimaryBigButton title="Start Your Journey" href="#" />
+                </div>
+            </div>
+        </div>
+    );
+}
+
+export default JourneySection;
