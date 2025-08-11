@@ -1,23 +1,31 @@
 <?php
 
-namespace Database\Seeders;
-
-use App\Models\User;
-// use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Database\Seeders\BudgetsSeeder;
+use Database\Seeders\ServicesSeeder;
 use Illuminate\Database\Seeder;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 
 class DatabaseSeeder extends Seeder
 {
-    /**
-     * Seed the application's database.
-     */
-    public function run(): void
-    {
-        // User::factory(10)->create();
+    protected $toTruncate = ['services', 'budgets'];
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+    public function run()
+    {
+        Model::unguard();
+
+        Schema::disableForeignKeyConstraints();
+
+        foreach ($this->toTruncate as $table) {
+            DB::table($table)->truncate();
+        }
+
+        Schema::enableForeignKeyConstraints();
+
+        $this->call(ServicesSeeder::class);
+        $this->call(BudgetsSeeder::class);
+
+        Model::reguard();
     }
 }
