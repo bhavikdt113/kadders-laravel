@@ -1,9 +1,14 @@
 <?php
 
-namespace App\Http\Requests;
+namespace App\Http\Requests\Frontend;
 
 use Illuminate\Foundation\Http\FormRequest;
 
+/**
+ * Class SubscribeRequest
+ *
+ * @package App\Http\Requests\Frontend
+ */
 class SubscribeRequest extends FormRequest
 {
     /**
@@ -11,7 +16,7 @@ class SubscribeRequest extends FormRequest
      */
     public function authorize(): bool
     {
-        return false;
+        return true;
     }
 
     /**
@@ -22,7 +27,7 @@ class SubscribeRequest extends FormRequest
     public function rules(): array
     {
         return [
-            //
+            "email" => "email:rfc,dns",
         ];
     }
 }

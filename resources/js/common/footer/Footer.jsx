@@ -7,6 +7,7 @@ import { TwitterIcon } from '../icons/TwitterIcon';
 import { LinkedInIcon } from '../icons/LinkedInIcon';
 import { InstaIcon } from '../icons/InstaIcon';
 import { useArrayTranslation } from '../../useArrayTranslation';
+import { YouTubeIcon } from '../icons/YouTubeIcon';
 
 export const Footer = () => {
     const companyLinks = useArrayTranslation("company_links");
@@ -41,16 +42,16 @@ export const Footer = () => {
                             <a href={instaLink} target="_blank" title="Instagram">
                                 <InstaIcon height="20" width="21" />
                             </a>
-                            <a href={exLink} target="_blank" title="Twitter">
-                                <TwitterIcon height="20" width="21" />
-                            </a>
                             <a href={fbLink} target="_blank" title="Facebook">
                                 <FacebookIcon height="20" width="21" />
                             </a>
-                            <a href={linkedinLink} target="_blank" title="LinkedIn">
-                                <LinkedInIcon height="20" width="21" />
-                            </a>
                             <a href={youtubeLink} target="_blank" title="YouTube">
+                                <YouTubeIcon height="20" width="21" />
+                            </a>
+                            <a href={exLink} target="_blank" title="Twitter">
+                                <TwitterIcon height="20" width="21" />
+                            </a>
+                            <a href={linkedinLink} target="_blank" title="LinkedIn">
                                 <LinkedInIcon height="20" width="21" />
                             </a>
                         </div>

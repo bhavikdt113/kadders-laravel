@@ -4,10 +4,11 @@ namespace App\Http\Controllers;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Frontend\ContactSubmitRequest;
-use App\Http\Requests\SubscribeRequest;
+use App\Http\Requests\Frontend\SubscribeRequest;
 use App\Services\BudgetServices;
 use App\Services\ContactDetailsServices;
 use App\Services\ServicesServices;
+use App\Services\SubscriberServices;
 use Exception;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\JsonResponse;
@@ -21,11 +22,23 @@ use Illuminate\Support\Facades\Storage;
 class AppController extends Controller
 {
     protected ContactDetailsServices $cdetails;
+    protected SubscriberServices $subscribe;
     protected ServicesServices $service;
     protected BudgetServices $budget;
 
-    public function __construct(ContactDetailsServices $cdetails, BudgetServices $budget, ServicesServices $service)
+    /**
+     * Method __construct
+     *
+     * @param ContactDetailsServices $cdetails
+     * @param BudgetServices $budget
+     * @param ServicesServices $service
+     * @param SubscriberServices $subscribe
+     *
+     * @return void
+     */
+    public function __construct(ContactDetailsServices $cdetails, BudgetServices $budget, ServicesServices $service, SubscriberServices $subscribe)
     {
+        $this->subscribe = $subscribe;
         $this->cdetails = $cdetails;
         $this->service = $service;
         $this->budget = $budget;
@@ -102,7 +115,7 @@ class AppController extends Controller
     {
         try {
             $contactData = $request->all();
-            $contactDetails = $this->cdetails->contactSubmit($contactData);
+            $contactDetails = $this->subscribe->subscribe($contactData);
             if ($contactDetails) {
                 return response()->json(['message' => 'success', 'status' => 200]);
             }

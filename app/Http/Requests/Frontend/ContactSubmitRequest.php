@@ -34,4 +34,20 @@ class ContactSubmitRequest extends FormRequest
             'document' => 'file|max:5120',
         ];
     }
+
+    /**
+     * Method messages
+     *
+     * @return array
+     */
+    public function messages(): array
+    {
+        return [
+            'firstName.required' => "First name is required.",
+            'email.required' => "Email address is required.",
+            'phone.required' => "Phone number is required.",
+            'accepted.required' => "Please accept the privacy policy.",
+            'accepted.in' => "You must accept the terms before continuing.",
+        ];
+    }
 }

@@ -4,6 +4,11 @@ namespace App\Http\Requests\Admin\Auth;
 
 use Illuminate\Foundation\Http\FormRequest;
 
+/**
+ * Class LoginRequest
+ *
+ * @package App\Http\Requests\Admin\Auth
+ */
 class LoginRequest extends FormRequest
 {
     /**
@@ -22,7 +27,7 @@ class LoginRequest extends FormRequest
     public function rules(): array
     {
         return [
-            "email" => 'required|email',
+            "email" => 'required|email:rfc,dns',
             "password" => 'required',
         ];
     }

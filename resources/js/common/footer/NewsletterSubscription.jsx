@@ -1,8 +1,14 @@
 "use client";
 import React, { useState } from "react";
+import axios from 'axios';
+import { toast } from 'react-toastify';
+import { PrimaryBigButton } from "../PrimaryBigButton";
+import { MailIcon } from "../icons/MailIcon";
 
 export const NewsletterSubscription = () => {
     const [email, setEmail] = useState("");
+    const [errors, setErrors] = useState({});
+    const [submitting, setSubmitting] = useState(false);
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -10,12 +16,8 @@ export const NewsletterSubscription = () => {
         setErrors({});
 
         const data = new FormData();
-        Object.entries(formData).forEach(([key, value]) => {
-            if (value !== null) {
-                data.append(key, value);
-            }
-        });
-
+        data.append("email", email);
+        console.log(data);
         try {
             const response = await axios.post('/subscribe', data, {
                 headers: {
@@ -44,33 +46,35 @@ export const NewsletterSubscription = () => {
         }
     };
 
+    const errorText = (field) => errors[field]?.[0];
+
     return (
         <form
             onSubmit={handleSubmit}
-            className="flex relative gap-3 items-start self-stretch max-sm:flex-col max-sm:gap-3"
             role="form"
             aria-label="Newsletter subscription"
         >
-            <div className="flex relative gap-2 items-center self-stretch px-6 py-3 rounded-xl border border-sky-700 border-solid shadow-sm flex-[1_0_0]">
-                <input
-                    type="email"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    placeholder="your email address"
-                    className="relative text-base leading-6 text-gray-500 flex-[1_0_0] bg-transparent border-none outline-none placeholder-gray-500"
-                    required
-                    aria-label="Email address"
-                />
+            <div className="flex relative gap-3 items-start self-stretch max-sm:flex-row">
+                <div className="flex relative gap-2 items-center self-stretch px-6 py-3 rounded-xl border border-sky-700 border-solid shadow-sm flex-[1_0_0]">
+                    <input
+                        type="email"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        placeholder="your email address"
+                        className="relative text-base leading-6 text-gray-500 flex-[1_0_0] bg-transparent border-none outline-none placeholder-gray-500"
+                        aria-label="Email address"
+                    />
+                </div>
+
+                <div className="max-sm:hidden">
+                    <PrimaryBigButton title={submitting ? 'Submitting...' : 'Subscribe'} type="submit" />
+                </div>
+
+                <div className="md:hidden">
+                    <PrimaryBigButton title={<MailIcon height={20} width={20} viewBox="0 0 15 15" />} type="submit" />
+                </div>
             </div>
-            <button
-                type="submit"
-                className="flex relative gap-2 justify-center items-center self-stretch px-5 py-3 bg-sky-500 rounded-xl max-sm:w-full hover:bg-sky-600 focus:bg-sky-600 focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900 transition-colors"
-                aria-label="Subscribe to newsletter"
-            >
-                <span className="relative text-base font-semibold leading-5 text-white max-sm:w-full">
-                    Subscribe
-                </span>
-            </button>
+            {errorText('email') && <p className="text-red-500 text-sm">{errorText('email')}</p>}
         </form>
     );
 };

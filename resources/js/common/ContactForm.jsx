@@ -133,7 +133,7 @@ export default function ContactForm() {
                         <div className="w-full flex justify-start items-start gap-8">
                             {/* First Name */}
                             <div className="w-1/2 flex flex-col justify-start items-start gap-1.5">
-                                <label htmlFor="firstName" className="text-neutral-500 text-base font-medium">First Name *</label>
+                                <label htmlFor="firstName" className="text-neutral-500 text-base font-medium">First Name <span className="text-red-500">*</span></label>
                                 <div className={`h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center ${errorText('firstName') ? 'outline-red-500' : 'outline-gray-300'} w-full`}>
                                     <input
                                         name="firstName"
@@ -163,7 +163,7 @@ export default function ContactForm() {
 
                         <div className="w-full flex justify-start items-start gap-8">
                             <div className="w-1/2 flex flex-col justify-start items-start gap-1.5">
-                                <label htmlFor="email" className="text-neutral-500 text-base font-medium">Email *</label>
+                                <label htmlFor="email" className="text-neutral-500 text-base font-medium">Email <span className="text-red-500">*</span></label>
                                 <div className={`h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center ${errorText('email') ? 'outline-red-500' : 'outline-gray-300'} w-full`}>
                                     <input
                                         name="email"
@@ -177,7 +177,7 @@ export default function ContactForm() {
                             </div>
 
                             <div className="w-[48%] flex flex-col justify-start items-start gap-1.5">
-                                <label htmlFor="phone" className="text-neutral-500 text-base font-medium">Phone Number *</label>
+                                <label htmlFor="phone" className="text-neutral-500 text-base font-medium">Phone Number <span className="text-red-500">*</span></label>
                                 <div className={`w-full rounded-xl shadow outline outline-1 ${errorText('phone') ? 'outline-red-500' : 'outline-gray-300'} bg-white`}>
                                     <PhoneInput
                                         international

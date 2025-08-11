@@ -10,7 +10,7 @@ export const FooterBottom = () => {
             <p className="relative text-xs font-medium tracking-normal text-white">
                 ©{currentYear} {allRights}
             </p>
-            <div className="flex relative gap-6 items-start max-sm:flex-col max-sm:gap-3 max-sm:items-start" role="navigation" aria-label="Legal links">
+            <div className="flex relative gap-6 items-start max-sm:w-full max-sm:flex-row max-sm:justify-between max-sm:gap-3 max-sm:items-center" role="navigation" aria-label="Legal links">
                 <a
                     href="#"
                     className="relative text-xs font-medium tracking-normal text-white hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:underline transition-colors"

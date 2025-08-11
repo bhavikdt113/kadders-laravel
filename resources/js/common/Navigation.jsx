@@ -3,6 +3,8 @@ import * as React from "react";
 import { KaddersLogoWhite } from "./logo/KaddersLogoWhite";
 import { ChevronDown } from "./icons/ChevronDown";
 import { useArrayTranslation } from "../useArrayTranslation";
+import { HamburgerIcon } from "./icons/HamburgerIcon";
+import { MobileMenu } from "./MobileMenu";
 
 function Navigation() {
     const megaMenuData = useArrayTranslation("mega_menu");
@@ -10,6 +12,8 @@ function Navigation() {
 
     const [openMega, setOpenMega] = React.useState(false);
     const [activeCategoryIndex, setActiveCategoryIndex] = React.useState(0);
+    const [mobileOpen, setMobileOpen] = React.useState(false);
+
     const megaRef = React.useRef(null);
     const servicesButtonRef = React.useRef(null);
 
@@ -45,6 +49,19 @@ function Navigation() {
             setOpenMega(false);
         }
     };
+
+    React.useEffect(() => {
+        if (mobileOpen) {
+            document.body.style.overflow = "hidden";
+        } else {
+            document.body.style.overflow = "";
+        }
+
+        // Cleanup in case component unmounts while menu is open
+        return () => {
+            document.body.style.overflow = "";
+        };
+    }, [mobileOpen]);
 
     return (
         <header className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl">
@@ -190,16 +207,29 @@ function Navigation() {
 
             <a
                 href="#get-quote"
-                className="flex relative gap-2 justify-center items-center px-5 py-3 bg-sky-500 rounded-xl cursor-pointer max-sm:px-4 max-sm:py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-600 focus:ring-offset-2 hover:bg-sky-600 transition-colors"
+                className="flex max-sm:hidden relative gap-2 justify-center items-center px-5 py-3 bg-sky-500 rounded-xl cursor-pointer max-sm:px-4 max-sm:py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-600 focus:ring-offset-2 hover:bg-sky-600 transition-colors"
             >
                 <span className="relative text-base font-semibold leading-5 text-white max-sm:text-sm">
                     Get Quote
                 </span>
             </a>
 
-            <div className="block sm:hidden">
-                {/* mobile simplified toggle/menu could go here */}
+            <div className="block md:hidden flex items-center sticky top-0 z-50 bg-neutral-50 px-2 py-1">
+                <button
+                    onClick={() => setMobileOpen((prev) => !prev)}
+                    aria-label="Toggle mobile menu"
+                >
+                    <HamburgerIcon height={24} width={24} />
+                </button>
             </div>
+
+            {mobileOpen && (
+                <MobileMenu
+                    topLevelMenu={topLevelMenu}
+                    megaMenu={megaMenuData}
+                    onClose={() => setMobileOpen(false)}
+                />
+            )}
         </header>
     );
 }
