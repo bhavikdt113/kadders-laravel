@@ -22,7 +22,12 @@ jobs:
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
+            if ! command -v node &> /dev/null; then
+              sudo dnf update -y
+              sudo dnf install -y nodejs npm
+            fi
             cd /var/www/html
+            git config --global --add safe.directory /var/www/html
             git pull origin staging
             npm ci
             npm run build
