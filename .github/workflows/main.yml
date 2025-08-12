@@ -1,4 +1,4 @@
-name: Deploy to staging EC2 and CloudFront
+name: Deploy to EC2 and CloudFront
 
 on:
   push:
@@ -14,20 +14,6 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      # 1. SSH into EC2 and run build
-      - name: Deploy to EC2
-        uses: appleboy/ssh-action@v1.0.3
-        with:
-          host: ${{ secrets.EC2_HOST }}
-          username: ${{ secrets.EC2_USER }}
-          key: ${{ secrets.EC2_SSH_KEY }}
-          script: |
-            cd /var/www/html
-            git pull origin staging
-            npm ci
-            npm run build
-
-      # 2. Upload build folder to S3
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
@@ -35,11 +21,29 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: ${{ secrets.AWS_REGION }}
 
-      - name: Sync build folder to S3
+      - name: Zip source code
         run: |
-          aws s3 sync /path/to/your/project/build s3://${{ secrets.S3_BUCKET }} --delete
+          zip -r app.zip . -x "*.git*"
 
-      # 3. Invalidate CloudFront cache
+      - name: Upload zip to S3
+        run: |
+          aws s3 cp app.zip s3://${{ secrets.STAGING_ARTIFACT_BUCKET }}/app.zip
+
+      - name: Run deploy commands on EC2 via SSM
+        run: |
+          aws ssm send-command \
+            --targets "Key=instanceIds,Values=${{ secrets.EC2_INSTANCE_ID }}" \
+            --comment "Deploy staging build" \
+            --document-name "AWS-RunShellScript" \
+            --parameters 'commands=[
+              "aws s3 cp s3://${{ secrets.STAGING_ARTIFACT_BUCKET }}/app.zip /tmp/app.zip",
+              "rm -rf ${{ secrets.STAGING_PROJECT_PATH }}/*",
+              "unzip /tmp/app.zip -d ${{ secrets.STAGING_PROJECT_PATH }}",
+              "cd ${{ secrets.STAGING_PROJECT_PATH }} && npm ci && npm run build",
+              "aws s3 sync ${{ secrets.STAGING_PROJECT_PATH }}/public/build s3://${{ secrets.S3_BUCKET }}/build --delete"
+              "aws s3 sync ${{ secrets.STAGING_PROJECT_PATH }}/public/assets s3://${{ secrets.S3_BUCKET }}/assets --delete"
+            ]'
+
       - name: Invalidate CloudFront cache
         run: |
           aws cloudfront create-invalidation \
