@@ -23,7 +23,7 @@ jobs:
 
       - name: Sync files to EC2
         run: |
-          rsync -avz --delete --exclude='.git' --exclude='node_modules' --chmod=Du=rwx,Dg=rx,Fu=rw,Fg=r ./ ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/var/www/html
+          rsync -avz --delete --exclude='.git' --exclude='node_modules' --no-perms ./ ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/var/www/html
 
       - name: Deploy on EC2
         run: |
