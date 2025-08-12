@@ -14,6 +14,20 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      # 1. SSH into EC2 and run build
+      - name: Deploy to EC2
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USER }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          script: |
+            cd /var/www/html
+            git pull origin staging
+            npm ci
+            npm run build
+
+      # 2. Upload build folder to S3
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
@@ -21,68 +35,13 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region: ${{ secrets.AWS_REGION }}
 
-      # Step 1 — Find project path on EC2
-      - name: Discover project path
-        id: discover_path
+      - name: Sync build folder to S3
         run: |
-          echo "Finding project path..."
-          COMMAND_ID=$(aws ssm send-command \
-            --targets "Key=tag:Name,Values=${{ secrets.STAGING_EC2_INSTANCE_TAG }}" \
-            --comment "Find project path" \
-            --document-name "AWS-RunShellScript" \
-            --parameters 'commands=["find / -type d -name public 2>/dev/null | head -n 1"]' \
-            --query "Command.CommandId" \
-            --output text)
+          aws s3 sync /var/www/html/public/build s3://${{ secrets.S3_BUCKET }}/build --delete
 
-          echo "Command ID: $COMMAND_ID"
-          sleep 5 # wait for command to finish
-
-          PROJECT_PATH=$(aws ssm list-command-invocations \
-            --command-id "$COMMAND_ID" \
-            --details \
-            --query "CommandInvocations[].CommandPlugins[].Output" \
-            --output text | sed 's|/public||')
-
-          echo "Detected project path: $PROJECT_PATH"
-          echo "PROJECT_PATH=$PROJECT_PATH" >> $GITHUB_ENV
-
-      # Step 2 — Zip and upload to S3
-      - name: Zip source code
-        run: zip -r app.zip . -x "*.git*"
-
-      - name: Upload zip to S3
-        run: aws s3 cp app.zip s3://${{ secrets.STAGING_ARTIFACT_BUCKET }}/app.zip
-
-      # Step 3 — Deploy using detected path
-      - name: Deploy to EC2 via SSM
-        run: |
-          COMMAND_ID=$(aws ssm send-command \
-            --targets "Key=tag:Name,Values=${{ secrets.STAGING_EC2_INSTANCE_TAG }}" \
-            --comment "Deploy staging build" \
-            --document-name "AWS-RunShellScript" \
-            --parameters 'commands=[
-              "echo Using project path: $PROJECT_PATH",
-              "aws s3 cp s3://${{ secrets.STAGING_ARTIFACT_BUCKET }}/app.zip /tmp/app.zip",
-              "rm -rf $PROJECT_PATH/*",
-              "cd $PROJECT_PATH",
-              "unzip /tmp/app.zip -d $PROJECT_PATH",
-              "composer install && php artisan migrate && npm install && npm run build && php artisan optimize:clear",
-              "aws s3 sync $PROJECT_PATH/public/build s3://${{ secrets.S3_BUCKET }}/build --delete",
-              "aws s3 sync $PROJECT_PATH/public/assets s3://${{ secrets.S3_BUCKET }}/assets --delete"
-            ]' \
-            --query "Command.CommandId" \
-            --output text)
-
-          echo "Deploy Command ID: $COMMAND_ID"
-          sleep 10
-          aws ssm list-command-invocations \
-            --command-id "$COMMAND_ID" \
-            --details \
-            --query "CommandInvocations[].CommandPlugins[].Output" \
-            --output text
-
-      # Step 4 — Invalidate CloudFront
+      # 3. Invalidate CloudFront cache
       - name: Invalidate CloudFront cache
-        run: aws cloudfront create-invalidation \
-          --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} \
-          --paths "/*"
+        run: |
+          aws cloudfront create-invalidation \
+            --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} \
+            --paths "/*"
