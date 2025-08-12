@@ -1,4 +1,4 @@
-name: Deploy Laravel Docker to EC2
+ name: Deploy to EC2 on staging push
 
 on:
   push:
@@ -12,35 +12,23 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v3
 
-      - name: Build Docker image and save tarball in /tmp
+      - name: Setup SSH key
         run: |
-          cd /tmp
-          docker build -t laravel_app:latest $GITHUB_WORKSPACE
-          docker save laravel_app:latest -o laravel_app.tar
-          ls -l laravel_app.tar
+          mkdir -p ~/.ssh
+          echo "${{ secrets.EC2_SSH_KEY }}" > ~/.ssh/id_rsa
+          chmod 600 ~/.ssh/id_rsa
+          ssh-keyscan -H ${{ secrets.EC2_HOST }} >> ~/.ssh/known_hosts
 
-      - name: Copy tarball and docker-compose.yml to EC2
-        uses: appleboy/scp-action@v0.1.7
-        with:
-          host: ${{ secrets.EC2_HOST }}
-          username: ${{ secrets.EC2_USER }}
-          key: ${{ secrets.EC2_SSH_KEY }}
-          port: 22
-          source: |
-            /tmp/laravel_app.tar
-            docker-compose.yml
-          target: ~/app
+      - name: Sync files to EC2
+        run: |
+          rsync -avz --delete --exclude='.git' ./ ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/var/www/html
 
-      - name: Deploy on EC2 via SSH
-        uses: appleboy/ssh-action@v1.0.3
-        with:
-          host: ${{ secrets.EC2_HOST }}
-          username: ${{ secrets.EC2_USER }}
-          key: ${{ secrets.EC2_SSH_KEY }}
-          port: 22
-          script: |
-            cd ~/app
-            docker load -i laravel_app.tar
-            docker compose up -d --remove-orphans
+      - name: Deploy on EC2
+        run: |
+          ssh -i ~/.ssh/id_rsa ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }} << EOF
+            cd /var/www/html
+            docker-compose down
+            docker-compose up -d --build
+          EOF
