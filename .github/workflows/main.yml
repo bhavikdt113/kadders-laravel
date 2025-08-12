@@ -40,7 +40,7 @@ jobs:
               "rm -rf ${{ secrets.STAGING_PROJECT_PATH }}/*",
               "unzip /tmp/app.zip -d ${{ secrets.STAGING_PROJECT_PATH }}",
               "cd ${{ secrets.STAGING_PROJECT_PATH }} && npm ci && npm run build",
-              "aws s3 sync ${{ secrets.STAGING_PROJECT_PATH }}/public/build s3://${{ secrets.S3_BUCKET }}/build --delete"
+              "aws s3 sync ${{ secrets.STAGING_PROJECT_PATH }}/public/build s3://${{ secrets.S3_BUCKET }}/build --delete",
               "aws s3 sync ${{ secrets.STAGING_PROJECT_PATH }}/public/assets s3://${{ secrets.S3_BUCKET }}/assets --delete"
             ]'
 
