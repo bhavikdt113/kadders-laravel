@@ -64,8 +64,9 @@ jobs:
               "echo Using project path: $PROJECT_PATH",
               "aws s3 cp s3://${{ secrets.STAGING_ARTIFACT_BUCKET }}/app.zip /tmp/app.zip",
               "rm -rf $PROJECT_PATH/*",
+              "cd $PROJECT_PATH",
               "unzip /tmp/app.zip -d $PROJECT_PATH",
-              "cd $PROJECT_PATH && composer install && php artisan migrate && npm install && npm run build && php artisan optimize:clear",
+              "composer install && php artisan migrate && npm install && npm run build && php artisan optimize:clear",
               "aws s3 sync $PROJECT_PATH/public/build s3://${{ secrets.S3_BUCKET }}/build --delete",
               "aws s3 sync $PROJECT_PATH/public/assets s3://${{ secrets.S3_BUCKET }}/assets --delete"
             ]' \
