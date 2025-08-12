@@ -1,4 +1,4 @@
- name: Deploy to EC2 on staging push
+name: Deploy to EC2 on staging push
 
 on:
   push:
