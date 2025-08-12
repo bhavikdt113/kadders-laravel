@@ -27,6 +27,7 @@ jobs:
               sudo dnf install -y nodejs npm
             fi
             cd /var/www/html
+            sudo chown -R $USER:$USER /var/www/html
             git config --global --add safe.directory /var/www/html
             git pull origin staging
             npm ci
