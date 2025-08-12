@@ -36,6 +36,7 @@ jobs:
             --comment "Deploy staging build" \
             --document-name "AWS-RunShellScript" \
             --parameters 'commands=[
+              "pwd",
               "aws s3 cp s3://${{ secrets.STAGING_ARTIFACT_BUCKET }}/app.zip /tmp/app.zip",
               "rm -rf ${{ secrets.STAGING_PROJECT_PATH }}/*",
               "unzip /tmp/app.zip -d ${{ secrets.STAGING_PROJECT_PATH }}",
