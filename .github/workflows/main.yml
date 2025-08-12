@@ -1,4 +1,4 @@
-name: Deploy Laravel App via Docker Compose
+name: Deploy Laravel Docker to EC2
 
 on:
   push:
@@ -14,27 +14,31 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Build Laravel Docker image
-        run: docker build -t laravel_app:latest .
+      - name: Build Docker image in /tmp and save tarball
+        run: |
+          cd /tmp
+          docker build -t laravel_app:latest $GITHUB_WORKSPACE
+          docker save laravel_app:latest -o laravel_app.tar
 
-      - name: Save Laravel image as tarball
-        run: docker save laravel_app:latest -o laravel_app.tar
-
-      - name: Copy files to EC2
+      - name: Copy tarball and docker-compose to EC2
         uses: appleboy/scp-action@v0.1.7
         with:
           host: ${{ secrets.EC2_HOST }}
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_SSH_KEY }}
-          source: "laravel_app.tar,docker-compose.yml"
-          target: "~/app"
+          port: 22
+          source: |
+            /tmp/laravel_app.tar
+            docker-compose.yml
+          target: ~/app
 
-      - name: Deploy on EC2
+      - name: Deploy on EC2 via SSH
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.EC2_HOST }}
           username: ${{ secrets.EC2_USER }}
           key: ${{ secrets.EC2_SSH_KEY }}
+          port: 22
           script: |
             cd ~/app
             docker load -i laravel_app.tar
