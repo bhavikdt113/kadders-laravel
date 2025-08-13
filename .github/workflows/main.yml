@@ -29,10 +29,104 @@ jobs:
 
       - name: Deploy on EC2
         run: |
-          ssh -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }} << EOF
-            rm -rf /var/www/html/*
-            tar xzf /tmp/app.tar.gz -C /var/www/html
+          ssh -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }} << 'EOF'
+            set -e
+
+            # Use sudo to clean /var/www/html with permission fix
+            sudo rm -rf /var/www/html/* || true
+
+            # Extract new code with sudo
+            sudo tar xzf /tmp/app.tar.gz -C /var/www/html
+
+            # Write .env file (overwrite or create)
+            sudo tee /var/www/html/.env > /dev/null << ENVFILE
+            APP_NAME=Laravel
+            APP_ENV=staging
+            APP_KEY=base64:Gl0Uz8rE8sgs46URsbr2zKGc15eXSYch/N8E1PLdlDc=
+            APP_DEBUG=true
+            APP_URL=http://13.203.246.85
+            
+            APP_LOCALE=en
+            APP_FALLBACK_LOCALE=en
+            APP_FAKER_LOCALE=en_US
+            
+            APP_MAINTENANCE_DRIVER=file
+            PHP_CLI_SERVER_WORKERS=4
+            BCRYPT_ROUNDS=12
+            
+            LOG_CHANNEL=stack
+            LOG_STACK=daily
+            LOG_DEPRECATIONS_CHANNEL=null
+            LOG_LEVEL=debug
+            
+            DB_CONNECTION=mysql
+            DB_HOST=127.0.0.1
+            DB_PORT=3306
+            DB_DATABASE=kadders
+            DB_USERNAME=root
+            DB_PASSWORD=root
+            
+            FILESYSTEM_DRIVER=local
+            
+            SESSION_DRIVER=database
+            SESSION_LIFETIME=120
+            SESSION_ENCRYPT=false
+            SESSION_PATH=/
+            SESSION_DOMAIN=null
+            # LARAVEL_BYPASS_ENV_CHECK=1
+            
+            BROADCAST_CONNECTION=log
+            FILESYSTEM_DISK=local
+            QUEUE_CONNECTION=database
+            
+            CACHE_STORE=database
+            # CACHE_PREFIX=
+            
+            MEMCACHED_HOST=127.0.0.1
+            
+            REDIS_CLIENT=phpredis
+            REDIS_HOST=127.0.0.1
+            REDIS_PASSWORD=null
+            REDIS_PORT=6379
+            
+            MAIL_MAILER=log
+            MAIL_SCHEME=null
+            MAIL_HOST=127.0.0.1
+            MAIL_PORT=2525
+            MAIL_USERNAME=null
+            MAIL_PASSWORD=null
+            MAIL_FROM_ADDRESS="hello@example.com"
+            MAIL_FROM_NAME="\${APP_NAME}"
+            
+            AWS_ACCESS_KEY_ID=
+            AWS_SECRET_ACCESS_KEY=
+            AWS_DEFAULT_REGION=us-east-1
+            AWS_BUCKET=
+            AWS_USE_PATH_STYLE_ENDPOINT=false
+            
+            VITE_APP_NAME="\${APP_NAME}"
+            
+            VITE_PUBLIC_BUILDER_KEY=b29e2e4df52d492aa09df9be3d9f124d
+            ENVFILE
+
+            # Fix permissions for Laravel folders
+            sudo chown -R ec2-user:ec2-user /var/www/html
+            sudo chmod -R 775 /var/www/html/storage /var/www/html/bootstrap/cache
+
             cd /var/www/html
-            docker-compose down || true
-            docker-compose up -d --build
+
+            # Run composer and npm commands with sudo (adjust if your user has rights)
+            sudo composer install --no-interaction --prefer-dist --optimize-autoloader
+            sudo npm install
+            sudo npm run build
+
+            # Run docker-compose with sudo and full path (adjust path if needed)
+            if command -v docker-compose >/dev/null 2>&1; then
+              sudo docker-compose down || true
+              sudo docker-compose up -d --build
+            else
+              # Try docker compose v2 plugin
+              sudo docker compose down || true
+              sudo docker compose up -d --build
+            fi
           EOF
