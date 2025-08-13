@@ -88,7 +88,7 @@ jobs:
               AWS_USE_PATH_STYLE_ENDPOINT=false
               VITE_APP_NAME="${APP_NAME}"
               VITE_PUBLIC_BUILDER_KEY=b29e2e4df52d492aa09df9be3d9f124d
-            ENVFILE
+            'ENVFILE'
 
             sudo chown -R $USER:$USER /var/www/html
             sudo chmod -R 775 /var/www/html/storage /var/www/html/bootstrap/cache
