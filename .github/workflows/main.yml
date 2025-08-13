@@ -23,7 +23,7 @@ jobs:
 
       - name: Sync files to EC2
         run: |
-          rsync -avz --copy-links --delete --exclude='.git' --exclude='node_modules' ./ ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/var/www/html
+          rsync -avz --copy-links --delete --exclude='.git' --exclude='node_modules' ./ ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/var/www/html --verbose --progress || true
 
       - name: Deploy on EC2
         run: |
