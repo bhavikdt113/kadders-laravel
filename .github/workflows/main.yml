@@ -1,9 +1,14 @@
-name: Deploy to EC2 on staging push
+name: Deploy Laravel to EC2
 
 on:
   push:
     branches:
-      - staging
+      - staging  # change to your main branch
+
+env:
+  ECR_REGISTRY: 466124671057.dkr.ecr.ap-south-1.amazonaws.com
+  ECR_REPOSITORY: kadders-staging-app
+  IMAGE_TAG: ${{ github.sha }}
 
 jobs:
   deploy:
@@ -11,24 +16,32 @@ jobs:
     environment: staging_secret_env
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
+    - name: Checkout code
+      uses: actions/checkout@v3
 
-      - name: Setup SSH key
-        run: |
-          mkdir -p ~/.ssh
-          echo "${{ secrets.EC2_SSH_KEY }}" > ~/.ssh/id_rsa
-          chmod 600 ~/.ssh/id_rsa
-          ssh-keyscan -H ${{ secrets.EC2_HOST }} >> ~/.ssh/known_hosts
+    - name: Configure AWS credentials
+      uses: aws-actions/configure-aws-credentials@v2
+      with:
+        aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+        aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        aws-region: ap-south-1
 
-      - name: Sync files to EC2
-        run: |
-          rsync -avz --copy-links --delete --exclude='.git' --exclude='node_modules' ./ ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }}:/var/www/html --verbose --progress || true
+    - name: Login to Amazon ECR
+      id: login-ecr
+      uses: aws-actions/amazon-ecr-login@v1
 
-      - name: Deploy on EC2
-        run: |
-          ssh -i ~/.ssh/id_rsa ${{ secrets.EC2_USER }}@${{ secrets.EC2_HOST }} << EOF
-            cd /var/www/html
-            docker-compose down
-            docker-compose up -d --build
-          EOF
+    - name: Build, tag, and push Docker image to ECR
+      run: |
+        docker build -t $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG .
+        docker push $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
+
+    - name: Deploy on EC2
+      env:
+        ECR_IMAGE: $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG
+      run: |
+        ssh -o StrictHostKeyChecking=no -i ${{ secrets.EC2_SSH_KEY }} ec2-user@13.203.246.85 << 'EOF'
+          docker pull $ECR_IMAGE
+          docker stop laravel-app || true
+          docker rm laravel-app || true
+          docker run -d --name laravel-app -p 80:80 $ECR_IMAGE
+        EOF
