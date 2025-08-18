@@ -29,7 +29,7 @@ class SubscribeRequest extends FormRequest
     {
         return [
             "email" => "email:rfc,dns",
-            // 'recaptcha_token' => ['required', new ReCaptcha]
+            'recaptcha_token' => ['required', new ReCaptcha]
         ];
     }
 }

@@ -17,14 +17,13 @@ export const NewsletterSubscription = () => {
         setSubmitting(true);
         setErrors({});
 
-        // if (!executeRecaptcha) {
-        //     toast.error('reCAPTCHA not ready, please try again.');
-        //     setSubmitting(false);
-        //     return;
-        // }
+        if (!executeRecaptcha) {
+            toast.error('reCAPTCHA not ready, please try again.');
+            setSubmitting(false);
+            return;
+        }
 
-        // const recaptchaToken = await executeRecaptcha('subscription_form_submit');
-        const recaptchaToken = "344324242332432424";
+        const recaptchaToken = await executeRecaptcha('subscription_form_submit');
         const data = new FormData();
         data.append("email", email);
         data.append('recaptcha_token', recaptchaToken);
