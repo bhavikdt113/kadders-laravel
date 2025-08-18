@@ -33,7 +33,7 @@ class ContactSubmitRequest extends FormRequest
             'phone' => 'required',
             'accepted' => 'required|in:true',
             'document' => 'file|max:5120',
-            'g-recaptcha-response' => ['required', new ReCaptcha]
+            'recaptcha_token' => ['required', new ReCaptcha]
         ];
     }
 
