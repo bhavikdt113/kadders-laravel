@@ -51,7 +51,8 @@ class ApiController extends Controller
     public function allServices(): JsonResponse
     {
         $services = $this->service->allServices();
-        return response()->json(['data' => $services, 'message' => 'success']);
+        /** @disregard */
+        return response()->success("success.", 200, $services);
     }
 
     /**
@@ -62,7 +63,8 @@ class ApiController extends Controller
     public function allBudgets(): JsonResponse
     {
         $budgets = $this->budget->allBudgets();
-        return response()->json(['data' => $budgets, 'message' => 'success']);
+        /** @disregard */
+        return response()->success("success.", 200, $budgets);
     }
 
     /**
@@ -84,12 +86,15 @@ class ApiController extends Controller
 
             $contactDetails = $this->cdetails->contactSubmit($contactData);
             if ($contactDetails) {
-                return response()->json(['message' => 'success', 'status' => 200]);
+                /** @disregard */
+                return response()->success("Thanks for submitting details.");
             }
 
-            return response()->json(['message' => 'failed', 'status' => 500]);
+            /** @disregard */
+            return response()->error("Contact submitting failed, Please try again later.");
         } catch (Exception $ex) {
-            return response()->json(['message' => $ex->getMessage(), 'status' => 500]);
+            /** @disregard */
+            return response()->error($ex->getMessage(), 500);
         }
     }
 
@@ -106,12 +111,15 @@ class ApiController extends Controller
             $contactData = $request->all();
             $contactDetails = $this->subscribe->subscribe($contactData);
             if ($contactDetails) {
-                return response()->json(['message' => 'success', 'status' => 200]);
+                /** @disregard */
+                return response()->success("Thanks for email subscription.");
             }
 
-            return response()->json(['message' => 'failed', 'status' => 500]);
+            /** @disregard */
+            return response()->error("Email subscription failed, Please try again later.");
         } catch (Exception $ex) {
-            return response()->json(['message' => $ex->getMessage(), 'status' => 500]);
+            /** @disregard */
+            return response()->error($ex->getMessage(), 500);
         }
     }
 }
