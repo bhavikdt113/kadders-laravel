@@ -7,8 +7,11 @@ import { PrimaryBigButton } from "./PrimaryBigButton";
 import 'react-phone-number-input/style.css';
 import PhoneInput from 'react-phone-number-input';
 import { parsePhoneNumber } from 'libphonenumber-js';
+import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 
 export default function ContactForm() {
+    const { executeRecaptcha } = useGoogleReCaptcha();
+
     const [formData, setFormData] = useState({
         firstName: '',
         lastName: '',
@@ -56,11 +59,9 @@ export default function ContactForm() {
         fetchBudgets();
     }, []);
 
-
     const [errors, setErrors] = useState({});
     const [submitting, setSubmitting] = useState(false);
     const fileInputRef = useRef(null);
-
 
     const handleChange = (e) => {
         const { name, value, type, checked, files } = e.target;
@@ -75,14 +76,23 @@ export default function ContactForm() {
         setSubmitting(true);
         setErrors({});
 
-        const data = new FormData();
-        Object.entries(formData).forEach(([key, value]) => {
-            if (value !== null) {
-                data.append(key, value);
-            }
-        });
+        if (!executeRecaptcha) {
+            toast.error('reCAPTCHA not ready, please try again.');
+            setSubmitting(false);
+            return;
+        }
 
         try {
+            const recaptchaToken = await executeRecaptcha('contact_form_submit');
+
+            const data = new FormData();
+            Object.entries(formData).forEach(([key, value]) => {
+                if (value !== null) {
+                    data.append(key, value);
+                }
+            });
+            data.append('recaptcha_token', recaptchaToken); // 🔑 send to backend
+
             const response = await axios.post('/api/contact-us', data, {
                 headers: {
                     'Content-Type': 'multipart/form-data',

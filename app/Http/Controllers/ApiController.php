@@ -10,7 +10,6 @@ use App\Services\ContactDetailsServices;
 use App\Services\ServicesServices;
 use App\Services\SubscriberServices;
 use Exception;
-use Illuminate\Contracts\View\View;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Support\Facades\Storage;
 
