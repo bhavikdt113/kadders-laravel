@@ -16,6 +16,10 @@
     }
 }
 
+.marquee-area:hover .marquee-inner {
+    animation-play-state: paused;
+}
+
 .animate-dash {
     background-image: repeating-linear-gradient(to right,
             #3b82f6 0px,
