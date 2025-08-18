@@ -1,6 +1,13 @@
 import BadgeDark from "../../../../common/badges/BadgeDark";
 import { DottedLine } from "../../../../common/DottedLine";
+import { CarIcon } from "../../../../common/icons/CarIcon";
+import { EdtechIcon } from "../../../../common/icons/EdtechIcon";
+import { EstateIcon } from "../../../../common/icons/EstateIcon";
+import { FinanceIcon } from "../../../../common/icons/FinanceIcon";
+import { FoodIcon } from "../../../../common/icons/FoodIcon";
+import { HeartIcon } from "../../../../common/icons/HeartIcon";
 import { IndustriesIcon } from "../../../../common/icons/IndustriesIcon";
+import { LawIcon } from "../../../../common/icons/LawIcon";
 import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 export const IndustriesSection = () => {
@@ -15,29 +22,29 @@ export const IndustriesSection = () => {
         },
         {
             title: "Healthcare & Life Sciences",
-            icon: <IndustriesIcon />,
+            icon: <HeartIcon height={32} width={32} />,
         },
         {
             title: "Finance & Banking",
-            icon: <IndustriesIcon />,
+            icon: <FinanceIcon height={32} width={32} />,
         },
         {
-            title: "Retail",
+            title: "E-commerce & Retail ",
             icon: <IndustriesIcon />,
         },
     ];
     const industriesSecondRow = [
         {
-            title: "Education",
-            icon: <IndustriesIcon />,
+            title: "EdTech & Online Learning",
+            icon: <EdtechIcon height={32} width={32} />,
         },
         {
-            title: "Travel",
-            icon: <IndustriesIcon />,
+            title: "Travel & Hospitality",
+            icon: <CarIcon height={32} width={32} />,
         },
         {
-            title: "Entertainment",
-            icon: <IndustriesIcon />,
+            title: "Food & Beverage",
+            icon: <FoodIcon height={32} width={32} />,
         },
         {
             title: "Transportation",
@@ -45,7 +52,7 @@ export const IndustriesSection = () => {
         },
         {
             title: "Real Estate",
-            icon: <IndustriesIcon />,
+            icon: <EstateIcon height={32} width={32} />,
         },
     ];
     const industriesThirdRow = [
@@ -58,8 +65,8 @@ export const IndustriesSection = () => {
             icon: <IndustriesIcon />,
         },
         {
-            title: "Legal",
-            icon: <IndustriesIcon />,
+            title: "Legal & Compliance",
+            icon: <LawIcon hheight={32} width={32} />,
         },
         {
             title: "Agriculture",
@@ -78,7 +85,7 @@ export const IndustriesSection = () => {
                     <div className="self-stretch justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
                 </div>
             </div>
-            <div className="w-[95%] h-96 max-h-96 relative flex flex-col justify-center items-start gap-24 overflow-hidden">
+            <div className="w-[95%] h-96 max-h-96 relative flex flex-col justify-center items-start gap-24 overflow-hidden marquee-area">
                 <div className="self-stretch h-5 relative flex flex-col justify-start items-start">
                     <div className="self-stretch p-3 flex flex-col justify-start items-start gap-2.5">
                         <DottedLine />
@@ -86,7 +93,7 @@ export const IndustriesSection = () => {
                     <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center marquee-right">
                         <div className="marquee-inner">
                             {industriesFirstRow.map((industry, index) => (
-                                <div className="px-10 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
+                                <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
                                     {industry.icon}
                                     <div className="justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-snug">{industry.title}</div>
                                 </div>
@@ -102,7 +109,7 @@ export const IndustriesSection = () => {
                         <div className="marquee-inner">
                             {industriesSecondRow.map((industry, index) => (
                                 <div>
-                                    <div className="px-10 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
+                                    <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
                                         {industry.icon}
                                         <div className="justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-snug">{industry.title}</div>
                                     </div>
@@ -118,7 +125,7 @@ export const IndustriesSection = () => {
                     <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center marquee-right">
                         <div className="marquee-inner">
                             {industriesThirdRow.map((industry, index) => (
-                                <div className="px-10 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
+                                <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
                                     {industry.icon}
                                     <div className="justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-snug">{industry.title}</div>
                                 </div>

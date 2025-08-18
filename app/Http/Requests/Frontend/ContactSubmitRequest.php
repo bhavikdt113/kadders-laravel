@@ -2,6 +2,7 @@
 
 namespace App\Http\Requests\Frontend;
 
+use App\Rules\ReCaptcha;
 use Illuminate\Foundation\Http\FormRequest;
 
 /**
@@ -32,6 +33,7 @@ class ContactSubmitRequest extends FormRequest
             'phone' => 'required',
             'accepted' => 'required|in:true',
             'document' => 'file|max:5120',
+            'g-recaptcha-response' => ['required', new ReCaptcha]
         ];
     }
 

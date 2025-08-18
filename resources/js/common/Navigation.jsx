@@ -103,7 +103,7 @@ function Navigation() {
                                 <span className="text-base font-semibold text-neutral-900">
                                     {item.title}
                                 </span>
-                                <ChevronDown className="rotate-0" height="16" width="16" />
+                                <ChevronDown className="rotate-0" height="16" width="16" viewBox="0 0 16 17" />
                             </button>
 
                             {/* Mega panel */}

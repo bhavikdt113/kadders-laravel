@@ -19,7 +19,7 @@ export const NewsletterSubscription = () => {
         data.append("email", email);
         console.log(data);
         try {
-            const response = await axios.post('/subscribe', data, {
+            const response = await axios.post('/api/subscribe', data, {
                 headers: {
                     'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
                 },

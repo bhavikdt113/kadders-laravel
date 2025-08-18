@@ -24,13 +24,15 @@ export default function ContactForm() {
 
     const [companyServices, setCompanyServices] = useState([]);
     const [budgets, setBudgets] = useState([]);
+    axios.defaults.withCredentials = true;
 
     useEffect(() => {
         const csrfToken = document.querySelector('meta[name="csrf-token"]').getAttribute('content');
 
         const fetchServices = async () => {
             try {
-                const response = await axios.get('/services', {
+                await axios.get("/sanctum/csrf-cookie");
+                const response = await axios.get('/api/services', {
                     headers: { 'X-CSRF-TOKEN': csrfToken },
                 });
                 setCompanyServices(response.data.data);
@@ -41,7 +43,7 @@ export default function ContactForm() {
 
         const fetchBudgets = async () => {
             try {
-                const response = await axios.get('/budgets', {
+                const response = await axios.get('/api/budgets', {
                     headers: { 'X-CSRF-TOKEN': csrfToken },
                 });
                 setBudgets(response.data.data);
@@ -81,7 +83,7 @@ export default function ContactForm() {
         });
 
         try {
-            const response = await axios.post('/contact-us', data, {
+            const response = await axios.post('/api/contact-us', data, {
                 headers: {
                     'Content-Type': 'multipart/form-data',
                     'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').getAttribute('content'),
