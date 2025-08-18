@@ -91,7 +91,7 @@ export default function ContactForm() {
                     data.append(key, value);
                 }
             });
-            data.append('recaptcha_token', recaptchaToken); // 🔑 send to backend
+            data.append('recaptcha_token', recaptchaToken);
 
             const response = await axios.post('/api/contact-us', data, {
                 headers: {
@@ -240,6 +240,7 @@ export default function ContactForm() {
                                     <ChevronDown
                                         height={20}
                                         width={20}
+                                        viewBox='0 0 14 20'
                                         className="absolute top-1/2 right-3 transform -translate-y-1/2 pointer-events-none"
                                     />
                                 </div>
@@ -265,6 +266,7 @@ export default function ContactForm() {
                                     <ChevronDown
                                         height={20}
                                         width={20}
+                                        viewBox='0 0 14 20'
                                         className="absolute top-1/2 right-3 transform -translate-y-1/2 pointer-events-none"
                                     />
                                 </div>

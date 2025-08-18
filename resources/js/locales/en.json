@@ -449,7 +449,7 @@
     "youtube_link": "https://www.youtube.com/@Kadders_Tech",
     "mega_menu": [
         {
-            "title": "Development Services",
+            "title": "Development",
             "key": "development",
             "groups": [
                 {
@@ -476,7 +476,7 @@
             ]
         },
         {
-            "title": "Design Services",
+            "title": "Design",
             "key": "design",
             "groups": [
                 {
@@ -525,7 +525,7 @@
             ]
         },
         {
-            "title": "Marketing Services",
+            "title": "Marketing",
             "key": "marketing",
             "groups": [
                 {

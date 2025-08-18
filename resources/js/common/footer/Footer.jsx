@@ -8,6 +8,7 @@ import { LinkedInIcon } from '../icons/LinkedInIcon';
 import { InstaIcon } from '../icons/InstaIcon';
 import { useArrayTranslation } from '../../useArrayTranslation';
 import { YouTubeIcon } from '../icons/YouTubeIcon';
+import { GoogleReCaptchaProvider } from 'react-google-recaptcha-v3';
 
 export const Footer = () => {
     const companyLinks = useArrayTranslation("company_links");
@@ -30,7 +31,9 @@ export const Footer = () => {
                             {logoText}
                         </p>
                     </div>
-                    <NewsletterSubscription />
+                    <GoogleReCaptchaProvider reCaptchaKey={document.querySelector('meta[name="recaptcha-key"]').getAttribute('content')}>
+                        <NewsletterSubscription />
+                    </GoogleReCaptchaProvider>
                 </section>
 
                 <div className="flex relative gap-6 items-start flex-[1_0_0] max-sm:flex-col max-sm:gap-3 max-sm:items-start">
