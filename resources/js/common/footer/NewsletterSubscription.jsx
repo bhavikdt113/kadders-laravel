@@ -4,20 +4,30 @@ import axios from 'axios';
 import { toast } from 'react-toastify';
 import { PrimaryBigButton } from "../PrimaryBigButton";
 import { MailIcon } from "../icons/MailIcon";
+import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 
 export const NewsletterSubscription = () => {
     const [email, setEmail] = useState("");
     const [errors, setErrors] = useState({});
     const [submitting, setSubmitting] = useState(false);
+    const { executeRecaptcha } = useGoogleReCaptcha();
 
     const handleSubmit = async (e) => {
         e.preventDefault();
         setSubmitting(true);
         setErrors({});
 
+        // if (!executeRecaptcha) {
+        //     toast.error('reCAPTCHA not ready, please try again.');
+        //     setSubmitting(false);
+        //     return;
+        // }
+
+        const recaptchaToken = await executeRecaptcha('subscription_form_submit');
         const data = new FormData();
         data.append("email", email);
-        console.log(data);
+        data.append('recaptcha_token', recaptchaToken);
+
         try {
             const response = await axios.post('/api/subscribe', data, {
                 headers: {

@@ -2,6 +2,7 @@
 
 namespace App\Http\Requests\Frontend;
 
+use App\Rules\ReCaptcha;
 use Illuminate\Foundation\Http\FormRequest;
 
 /**
@@ -28,6 +29,7 @@ class SubscribeRequest extends FormRequest
     {
         return [
             "email" => "email:rfc,dns",
+            'recaptcha_token' => ['required', new ReCaptcha]
         ];
     }
 }

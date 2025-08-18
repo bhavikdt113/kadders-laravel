@@ -25,11 +25,12 @@ class ApiResponseServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        Response::macro('success', function ($data = null, $message = 'Success', $status = 200) {
+        Response::macro('success', function ($message = 'Success', $status = 200, $data = null) {
             return Response::json([
                 'success' => true,
                 'message' => $message,
                 'data' => $data,
+                'status' => $status,
             ], $status);
         });
 
@@ -38,6 +39,7 @@ class ApiResponseServiceProvider extends ServiceProvider
                 'success' => false,
                 'message' => $message,
                 'errors' => $errors,
+                'status' => $status,
             ], $status);
         });
     }
