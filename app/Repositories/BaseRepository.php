@@ -47,6 +47,17 @@ class BaseRepository
     }
 
     /**
+     * @param $field
+     * @param $value
+     *
+     * @return Model
+     */
+    public function findBy($field, $value): ?Model
+    {
+        return $this->model->where($field, $value)->first();
+    }
+
+    /**
      * @return Model
      */
     public function get(): ?Collection

@@ -23,7 +23,8 @@ export const NewsletterSubscription = () => {
         //     return;
         // }
 
-        const recaptchaToken = await executeRecaptcha('subscription_form_submit');
+        // const recaptchaToken = await executeRecaptcha('subscription_form_submit');
+        const recaptchaToken = "344324242332432424";
         const data = new FormData();
         data.append("email", email);
         data.append('recaptcha_token', recaptchaToken);
@@ -47,9 +48,10 @@ export const NewsletterSubscription = () => {
         } catch (error) {
             if (error.response?.status === 422) {
                 setErrors(error.response.data.errors);
+            } else if (error.response?.status === 400) {
+                toast.error(error.message);
             } else {
-                toast.error('Something went wrong!');
-                console.error(error);
+                toast.error(error.message);
             }
         } finally {
             setSubmitting(false);

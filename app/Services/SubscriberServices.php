@@ -30,10 +30,16 @@ class SubscriberServices extends BaseService
      *
      * @param array $subscribeData
      *
-     * @return bool
+     * @return string
      */
-    public function subscribe(array $subscribeData): bool
+    public function subscribe(array $subscribeData): string
     {
+        $email = $subscribeData['email'];
+        $checkEmail = $this->subscribe->findBy('email_address', $email);
+        if (!empty($checkEmail)) {
+            return 'ALREADY_SUBSCRIBED';
+        }
+
         $submitData = [
             'email_address' => $subscribeData['email'],
             'ip_address' => self::ipAddress(),
@@ -43,9 +49,9 @@ class SubscriberServices extends BaseService
 
         $subscribe = $this->subscribe->create($submitData);
         if ($subscribe) {
-            return true;
+            return 'EMAIL_SUBSCRIBED';
         }
 
-        return false;
+        return 'FAILED';
     }
 }
