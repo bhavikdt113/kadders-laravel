@@ -1,3 +1,4 @@
+import { GoogleReCaptchaProvider } from "react-google-recaptcha-v3";
 import { BadgeTransparent } from "../../../common/badges/BadgeTransparent";
 import ContactForm from "../../../common/ContactForm";
 import { useArrayTranslation } from "../../../useArrayTranslation";
@@ -23,7 +24,9 @@ export const ContactUsSection = () => {
                 </div>
 
                 <div className="z-11">
-                    <ContactForm />
+                    <GoogleReCaptchaProvider reCaptchaKey={document.querySelector('meta[name="recaptcha-key"]').getAttribute('content')}>
+                        <ContactForm />
+                    </GoogleReCaptchaProvider>
                 </div>
             </div>
         </div>
