@@ -7,6 +7,7 @@ import "./i18n"; // i18n init
 import HeaderComponent from "./layouts/HeaderComponent";
 import AppComponent from "./layouts/AppComponent";
 import FooterComponent from "./layouts/FooterComponent";
+import ShopifyServiceComponent from "./layouts/ShopifyServiceComponent";
 import Login from "./backend/auth/Login";
 
 // Mount helper
@@ -28,8 +29,12 @@ const rootElement = document.getElementById("app");
 const loginElement = document.getElementById("signin");
 const footerElement = document.getElementById("footer");
 
+// Services
+const ShopifyServiceElement = document.getElementById("services-shopify");
+
 // Mount components
 mountIfExists(headerElement, HeaderComponent);
 mountIfExists(rootElement, AppComponent);
 mountIfExists(loginElement, Login);
 mountIfExists(footerElement, FooterComponent);
+mountIfExists(ShopifyServiceElement, ShopifyServiceComponent);

@@ -399,7 +399,7 @@
         {
             "country": "UAE",
             "flagSrc": "/assets/images/uae_map.svg",
-            "address": "19th Floor, Burj Khalifa, Dubai, UAE",
+            "address": "51474-001, IFZA Business Park, DDP, Dubai, United Arab Emirates",
             "phone": "+971 50 123 4567"
         }
     ],
@@ -457,7 +457,7 @@
                     "items": [
                         {
                             "title": "Shopify Development",
-                            "url": "#"
+                            "url": "/services/shopify"
                         },
                         {
                             "title": "WordPress Development",
@@ -570,5 +570,6 @@
             "title": "About Us",
             "url": "#about-us"
         }
-    ]
+    ],
+    "why_shopify": "Why Shopify"
 }
