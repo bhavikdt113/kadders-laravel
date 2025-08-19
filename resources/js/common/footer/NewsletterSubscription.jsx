@@ -17,11 +17,11 @@ export const NewsletterSubscription = () => {
         setSubmitting(true);
         setErrors({});
 
-        // if (!executeRecaptcha) {
-        //     toast.error('reCAPTCHA not ready, please try again.');
-        //     setSubmitting(false);
-        //     return;
-        // }
+        if (!executeRecaptcha) {
+            toast.error('reCAPTCHA not ready, please try again.');
+            setSubmitting(false);
+            return;
+        }
 
         const recaptchaToken = await executeRecaptcha('subscription_form_submit');
         const data = new FormData();
@@ -47,9 +47,10 @@ export const NewsletterSubscription = () => {
         } catch (error) {
             if (error.response?.status === 422) {
                 setErrors(error.response.data.errors);
+            } else if (error.response?.status === 400) {
+                toast.error(error.message);
             } else {
-                toast.error('Something went wrong!');
-                console.error(error);
+                toast.error(error.message);
             }
         } finally {
             setSubmitting(false);

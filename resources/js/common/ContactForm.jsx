@@ -123,9 +123,10 @@ export default function ContactForm() {
         } catch (error) {
             if (error.response?.status === 422) {
                 setErrors(error.response.data.errors);
+            } else if (error.response?.status === 400) {
+                toast.error(error.message);
             } else {
-                toast.error('Something went wrong!');
-                console.error(error);
+                toast.error(error.message);
             }
         } finally {
             setSubmitting(false);

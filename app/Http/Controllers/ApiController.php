@@ -5,6 +5,8 @@ namespace App\Http\Controllers;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Frontend\ContactSubmitRequest;
 use App\Http\Requests\Frontend\SubscribeRequest;
+use App\Jobs\SendContactMailJob;
+use App\Jobs\SendSubscribedMailJob;
 use App\Services\BudgetServices;
 use App\Services\ContactDetailsServices;
 use App\Services\ServicesServices;
@@ -86,6 +88,7 @@ class ApiController extends Controller
 
             $contactDetails = $this->cdetails->contactSubmit($contactData);
             if ($contactDetails) {
+                dispatch(new SendContactMailJob($contactData));
                 /** @disregard */
                 return response()->success("Thanks for submitting details.");
             }
@@ -110,7 +113,13 @@ class ApiController extends Controller
         try {
             $contactData = $request->all();
             $contactDetails = $this->subscribe->subscribe($contactData);
-            if ($contactDetails) {
+            if ($contactDetails == 'ALREADY_SUBSCRIBED') {
+                /** @disregard */
+                return response()->success("Email already subscribed.");
+            }
+
+            if ($contactDetails == 'EMAIL_SUBSCRIBED') {
+                dispatch(new SendSubscribedMailJob($contactData['email']));
                 /** @disregard */
                 return response()->success("Thanks for email subscription.");
             }
