@@ -5,6 +5,10 @@ files:
     destination: /var/www/html
 
 hooks:
+  BlockTraffic:
+    timeout: 300
+    runas: ec2-user
+
   BeforeInstall:
     - location: scripts/clean.sh
       timeout: 300

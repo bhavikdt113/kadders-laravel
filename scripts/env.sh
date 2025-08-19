@@ -1,6 +1,8 @@
 #!/bin/bash
 set -e
 
+sudo chown -R ec2-user:ec2-user /var/www/html
+
 APP_DIR="/var/www/html"
 ENV_FILE="$APP_DIR/.env"
 
