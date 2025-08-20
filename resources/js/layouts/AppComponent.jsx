@@ -9,7 +9,7 @@ import { TechnologiesSection } from "../frontend/components/homepage/technologie
 import WhyChooseUs from "../frontend/components/homepage/why/WhyChooseUs";
 import { BlogsSection } from "../frontend/components/homepage/blogs/BlogsSection";
 import StickyNavigation from "../common/StickyNavigation";
-import FaqSection from "../frontend/components/homepage/faq/FaqSection";
+import FaqSection from "../common/FaqSection";
 
 export default function AppComponent() {
     return (
@@ -40,7 +40,7 @@ export default function AppComponent() {
                 <JourneySection />
             </div>
             <div className="max-sm:px-2 md:p-8">
-                <FaqSection />
+                <FaqSection faqPage="homepage" />
             </div>
             <div className="max-sm:px-2 md:p-8">
                 <BlogsSection />

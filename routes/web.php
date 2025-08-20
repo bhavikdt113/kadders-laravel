@@ -13,6 +13,7 @@ Route::get('/health', function () {
 Route::get('/', [AppController::class, 'landing'])->name('landing');
 Route::prefix("/services")->group(function () {
     Route::get('/shopify', [ServicesController::class, 'shopify'])->name('services-shopify');
+    Route::get('/wordpress', [ServicesController::class, 'wordpress'])->name('services-wordpress');
 });
 
 Route::prefix("/admin")->group(function () {

@@ -2,16 +2,16 @@ import { useEffect, useRef, useState } from "react";
 import { MiddleLine } from "./MiddleLine";
 import { useArrayTranslation } from "../../../../../useArrayTranslation";
 import BadgeWhite from "../../../../../common/badges/BadgeWhite";
+import { SecondaryButton } from "../../../../../common/SecondaryButton";
 
 const CARD_SPEEDS = [0.3, 0.6, 0.9, 1.2, 1.5];
 const STICKY_TOP = 32; // px
 
 export const ProcessSection = () => {
-    const processes = useArrayTranslation("processes");
-    const badgeTitle = useArrayTranslation("processes_badge");
-    const heading = useArrayTranslation("processes_heading");
-    const description = useArrayTranslation("processes_desc");
-
+    const processes = useArrayTranslation("shopify_processes");
+    const badgeTitle = useArrayTranslation("shopify_processes_badge");
+    const heading = useArrayTranslation("shopify_processes_heading");
+    const description = useArrayTranslation("shopify_processes_desc");
 
     const sectionRef = useRef(null);
     const leftRef = useRef(null);
@@ -107,6 +107,7 @@ export const ProcessSection = () => {
                     <div className="self-stretch text-neutral-900 text-5xl font-medium leading-[57.60px]">{heading}</div>
                 </div>
                 <div className="self-stretch text-neutral-500 text-xl font-normal leading-7">{description}</div>
+                <SecondaryButton title="Contact Us" href="#" />
             </div>
 
             <MiddleLine lineRef={lineRef} activeIconIndex={activeIconIndex} />

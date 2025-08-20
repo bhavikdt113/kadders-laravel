@@ -13,12 +13,22 @@ use Illuminate\Contracts\View\View;
 class ServicesController extends Controller
 {
     /**
-     * landing
+     * shopify
      *
      * @return View
      */
     public function shopify(): View
     {
         return view('services.shopify');
+    }
+
+    /**
+     * wordpress
+     *
+     * @return View
+     */
+    public function wordpress(): View
+    {
+        return view('services.wordpress');
     }
 }

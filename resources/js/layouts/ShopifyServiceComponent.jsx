@@ -1,7 +1,7 @@
 import StickyNavigation from "../common/StickyNavigation";
 import ShopifyBestServices from "../frontend/components/services/shopify/best-services/ShopifyBestServices";
 import BlogsSection from "../frontend/components/services/shopify/blogs/BlogsSection";
-import FaqSection from "../frontend/components/services/shopify/faq/FaqSection";
+import FaqSection from "../common/FaqSection";
 import JourneySection from "../frontend/components/services/shopify/journey/JourneySection";
 import WhyKaddersSection from "../frontend/components/services/shopify/kadders/WhyKaddersSection";
 import { ProcessSection } from "../frontend/components/services/shopify/process/ProcessSection";
@@ -30,7 +30,7 @@ export default function ShopifyServiceComponent() {
                 <BlogsSection />
             </div>
             <div className="max-sm:px-2 md:p-8">
-                <FaqSection />
+                <FaqSection faqPage="shopify" />
             </div>
         </div>
     )

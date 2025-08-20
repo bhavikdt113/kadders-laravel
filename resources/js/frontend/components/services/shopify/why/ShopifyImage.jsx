@@ -1,7 +1,7 @@
 function ShopifyImage() {
     return (
-        <div className="flex flex-col gap-2 w-[30%]">
-            <div className="flex items-center justify-center relative top-[-150px]">
+        <div className="flex flex-col gap-2 w-[40%]">
+            <div className="flex items-center justify-center relative top-[-12rem] z-9">
                 <div data-svg-wrapper>
                     <svg width="126" height="126" viewBox="0 0 126 126" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <g filter="url(#filter0_dd_1172_13171)">
@@ -38,7 +38,7 @@ function ShopifyImage() {
                 </div>
             </div>
 
-            <div className="flex items-center justify-center">
+            <div className="flex items-center justify-center relative top-[-11rem] left-[-10.5rem] z-1">
                 <div className="flex flex-row relative">
                     <div class="absolute top-0 left-0">
                         <svg width="168" height="385" viewBox="0 0 168 385" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -57,21 +57,23 @@ function ShopifyImage() {
                             </defs>
                         </svg>
                     </div>
+
+                    <div class="absolute top-35 left-[-60px]">
+                        <div className="w-32 h-10 px-4 py-2.5 origin-top-left bg-white rounded-xl shadow-[0px_0px_0px_1.8913029432296753px_rgba(0,0,0,0.08)] flex justify-center items-center gap-2.5 overflow-hidden">
+                            <div className="justify-end text-neutral-900 text-base font-semibold font-['Mona_Sans'] leading-snug tracking-tight">👩🏻‍💼 Support</div>
+                        </div>
+                    </div>
                 </div>
 
-                {/* <div className="w-28 h-10 px-4 py-2.5 origin-top-left -rotate-90 bg-white rounded-xl shadow-[0px_0px_0px_1.8913029432296753px_rgba(0,0,0,0.08)] flex justify-center items-center gap-2.5 overflow-hidden">
-                <div className="justify-end text-neutral-900 text-base font-semibold font-['Mona_Sans'] leading-snug tracking-tight">👩🏻‍💼 Support</div>
-            </div> */}
-
                 <div className="flex flex-row relative">
-                    <div class="absolute top-0 left-42">
-                        <svg width="5" height="384" viewBox="0 0 5 384" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M2.49878 0.278687L2.49876 383.481" stroke="#F7F7F7" stroke-width="4.64658" />
+                    <div class="absolute top-[-40px] left-42">
+                        <svg width="5" height="450" viewBox="0 0 5 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2.49878 0.278687L2.49876 450" stroke="#F7F7F7" stroke-width="4.64658" />
                         </svg>
                     </div>
 
-                    <div class="absolute top-0 left-42">
-                        <svg width="3" height="148" viewBox="0 0 3 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <div class="absolute top-[-50px] left-42">
+                        <svg width="3" height="188" viewBox="0 0 3 148" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M1.43457 0.137817L1.43456 147.667" stroke="url(#paint0_linear_1172_13193)" stroke-width="2.32329" stroke-dasharray="6.97 6.97" />
                             <defs>
                                 <linearGradient id="paint0_linear_1172_13193" x1="0.93457" y1="0.137817" x2="0.934564" y2="147.667" gradientUnits="userSpaceOnUse">
@@ -80,6 +82,12 @@ function ShopifyImage() {
                                 </linearGradient>
                             </defs>
                         </svg>
+                    </div>
+
+                    <div class="absolute top-53 left-23">
+                        <div className="w-40 h-10 px-4 py-2.5 origin-top-left bg-white rounded-xl shadow-[0px_0px_0px_1.8913029432296753px_rgba(0,0,0,0.08)] flex justify-center items-center gap-2.5 overflow-hidden">
+                            <div className="justify-end text-neutral-900 text-base font-semibold font-['Mona_Sans'] leading-snug tracking-tight">🧑🏻‍💻 Development</div>
+                        </div>
                     </div>
                 </div>
 
@@ -101,20 +109,17 @@ function ShopifyImage() {
                             </defs>
                         </svg>
                     </div>
+
+                    <div class="absolute top-35 left-72">
+                        <div className="w-27 h-10 px-4 py-2.5 origin-top-left bg-white rounded-xl shadow-[0px_0px_0px_1.8913029432296753px_rgba(0,0,0,0.08)] flex justify-center items-center gap-2.5 overflow-hidden">
+                            <div className="justify-end text-neutral-900 text-base font-semibold font-['Mona_Sans'] leading-snug tracking-tight">🖋️ Design</div>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-
-
-            {/* <div className="w-36 h-10 px-4 py-2.5 origin-top-left -rotate-90 bg-white rounded-xl shadow-[0px_0px_0px_1.8913029432296753px_rgba(0,0,0,0.08)] flex justify-center items-center gap-2.5 overflow-hidden">
-                <div className="justify-end text-neutral-900 text-base font-semibold font-['Mona_Sans'] leading-snug tracking-tight">🧑🏻‍💻 Development</div>
-            </div>
-            <div className="h-10 px-4 py-2.5 origin-top-left -rotate-90 bg-white rounded-xl shadow-[0px_0px_0px_1.8913029432296753px_rgba(0,0,0,0.08)] flex justify-center items-center gap-2.5 overflow-hidden">
-                <div className="justify-end text-neutral-900 text-base font-semibold font-['Mona_Sans'] leading-snug tracking-tight">🖋️ Design</div>
-            </div> */}
-
             {/* last  */}
-            <div className="flex items-center justify-center bottom-0">
+            <div className="flex items-center justify-center top-55 relative">
                 <svg width="127" height="128" viewBox="0 0 127 128" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g filter="url(#filter0_dd_1172_13180)">
                         <g clip-path="url(#clip0_1172_13180)">

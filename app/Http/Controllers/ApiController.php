@@ -4,11 +4,13 @@ namespace App\Http\Controllers;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Frontend\ContactSubmitRequest;
+use App\Http\Requests\Frontend\FreeQuoteRequest;
 use App\Http\Requests\Frontend\SubscribeRequest;
 use App\Jobs\SendContactMailJob;
 use App\Jobs\SendSubscribedMailJob;
 use App\Services\BudgetServices;
 use App\Services\ContactDetailsServices;
+use App\Services\QuotesServices;
 use App\Services\ServicesServices;
 use App\Services\SubscriberServices;
 use Exception;
@@ -26,6 +28,7 @@ class ApiController extends Controller
     protected SubscriberServices $subscribe;
     protected ServicesServices $service;
     protected BudgetServices $budget;
+    protected QuotesServices $quotes;
 
     /**
      * Method __construct
@@ -34,15 +37,17 @@ class ApiController extends Controller
      * @param BudgetServices $budget
      * @param ServicesServices $service
      * @param SubscriberServices $subscribe
+     * @param QuotesServices $quotes
      *
      * @return void
      */
-    public function __construct(ContactDetailsServices $cdetails, BudgetServices $budget, ServicesServices $service, SubscriberServices $subscribe)
+    public function __construct(ContactDetailsServices $cdetails, BudgetServices $budget, ServicesServices $service, SubscriberServices $subscribe, QuotesServices $quotes)
     {
         $this->subscribe = $subscribe;
         $this->cdetails = $cdetails;
         $this->service = $service;
         $this->budget = $budget;
+        $this->quotes = $quotes;
     }
 
     /**
@@ -126,6 +131,33 @@ class ApiController extends Controller
 
             /** @disregard */
             return response()->error("Email subscription failed, Please try again later.");
+        } catch (Exception $ex) {
+            /** @disregard */
+            return response()->error($ex->getMessage(), 500);
+        }
+    }
+
+    /**
+     * Method freeQuoteSubmit
+     *
+     * @param FreeQuoteRequest $request
+     *
+     * @return JsonResponse
+     */
+    public function freeQuoteSubmit(FreeQuoteRequest $request): JsonResponse
+    {
+        try {
+            $quoteData = $request->all();
+            $contactDetails = $this->quotes->freeQuoteSubmit($quoteData);
+
+            if ($contactDetails) {
+                dispatch(new SendContactMailJob($quoteData));
+                /** @disregard */
+                return response()->success("Thanks for submitting details.");
+            }
+
+            /** @disregard */
+            return response()->error("Contact submitting failed, Please try again later.");
         } catch (Exception $ex) {
             /** @disregard */
             return response()->error($ex->getMessage(), 500);

@@ -1,21 +1,24 @@
 import { PrimaryBigButton } from "../../../../../common/PrimaryBigButton";
+import { SecondaryButton } from "../../../../../common/SecondaryButton";
 import { useArrayTranslation } from "../../../../../useArrayTranslation";
 
 function JourneySection() {
-    const heading = useArrayTranslation("vision_heading");
-    const description = useArrayTranslation("vision_desc");
+    const heading = useArrayTranslation("shopify_vision_heading");
+    const description = useArrayTranslation("shopify_vision_desc");
 
     return (
         <div className="py-20">
             <div className="self-stretch w-full h-[490px] p-10 md:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
 
                 <img
-                    src="/assets/images/journey.jpg"
+                    src="/assets/images/shopify-layer.jpg"
                     alt="Background"
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
 
-                <div className="flex-1 md:pr-[600px] inline-flex flex-col justify-start items-start gap-6">
+                <div className="w-full h-[500px] absolute left-0 top-0 bg-gradient-to-b from-teal-950/0 to-teal-950 backdrop-blur-[5px]" />
+
+                <div className="w-full md:pr-[160px] inline-flex flex-col justify-start items-start gap-6 z-9">
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
                         <div className="self-stretch flex flex-col justify-start items-center gap-5">
                             <div className="self-stretch flex flex-col justify-start items-start gap-2">
@@ -33,7 +36,18 @@ function JourneySection() {
                         </div>
                     </div>
 
-                    <PrimaryBigButton title="Start Your Journey" href="#" />
+                    <div className="flex flex-row gap-6">
+                        <PrimaryBigButton title="Start Your Journey" href="#" />
+                        <SecondaryButton title="Get Your Custom Quote" href="#" />
+                    </div>
+                </div>
+
+                <div className="top-0 justify-end w-full">
+                    <img
+                        src="/assets/images/shopify-bag.png"
+                        alt="Background"
+                        className="inset-0 w-full h-full object-cover rounded-[32px] z-9 relative top-[-10rem] left-[14rem]"
+                    />
                 </div>
             </div>
         </div>

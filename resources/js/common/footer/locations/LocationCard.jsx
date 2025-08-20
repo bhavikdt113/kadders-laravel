@@ -1,8 +1,12 @@
+import { MailIcon } from "../../icons/MailIcon";
+import { PhoneIcon } from "../../icons/PhoneIcon";
+
 const LocationCard = ({
     country,
     flagSrc,
     address,
     phone,
+    salesEmail,
     isLast = false
 }) => {
     return (
@@ -28,17 +32,24 @@ const LocationCard = ({
                 {country}
             </h2>
 
-            <address className="self-stretch mt-4 text-base leading-6 text-center text-white not-italic">
-                {address}
-            </address>
-
-            <a
-                href={`tel:${phone.replace(/\s+/g, '')}`}
-                className="mt-4 text-base font-medium text-center text-sky-500 hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-900 rounded transition-colors"
-                aria-label={`Call ${country} office at ${phone}`}
-            >
-                {phone}
-            </a>
+            <div className="self-stretch h-15 md:h-10 px-5 py-3 bg-slate-900 flex flex-col md:flex-col justify-between items-center">
+                <a
+                    href={`tel:${phone.replace(/\s+/g, '')}`}
+                    className="mt-4 text-base font-medium text-center text-sky-500 hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-900 rounded transition-colors"
+                    aria-label={`Call ${country} office at ${phone}`}
+                >
+                    <div className="flex justify-start items-center gap-2">
+                        <PhoneIcon className="size-4 relative overflow-hidden" height="16" width="16" />
+                        {phone}
+                    </div>
+                </a>
+                <a href={`mailto:${salesEmail}`}>
+                    <div className="flex justify-end items-center gap-2">
+                        <MailIcon className="relative" height="16" width="16" />
+                        <div className="justify-start text-white text-xs font-medium font-['Inter']">{salesEmail}</div>
+                    </div>
+                </a>
+            </div>
         </div>
     );
 };

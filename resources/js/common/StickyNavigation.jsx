@@ -77,7 +77,7 @@ const StickyNavigation = () => {
                 }`}
         >
             <div className="p-5 bg-white rounded-[20px] shadow-[0px_0px_0px_7px_rgba(0,0,0,0.08)] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.25)] flex justify-start items-center gap-4 overflow-hidden">
-                <a href="#">
+                <a href="/">
                     <SmallLogo height={20} width={20} />
                 </a>
 
