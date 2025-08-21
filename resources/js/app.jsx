@@ -8,8 +8,19 @@ import HeaderComponent from "./layouts/HeaderComponent";
 import AppComponent from "./layouts/AppComponent";
 import FooterComponent from "./layouts/FooterComponent";
 import Login from "./backend/auth/Login";
+
+import ShopifyHeaderComponent from "./layouts/ShopifyHeaderComponent";
 import ShopifyServiceComponent from "./layouts/ShopifyServiceComponent";
+
+import WordpressHeaderComponent from "./layouts/WordpressHeaderComponent";
 import WordpressServiceComponent from "./layouts/WordpressServiceComponent";
+
+import WoocommerceHeaderComponent from "./layouts/WoocommerceHeaderComponent";
+import WoocommerceServiceComponent from "./layouts/WoocommerceServiceComponent";
+
+import PrivacyHeaderComponent from "./layouts/PrivacyHeaderComponent";
+import PrivacyServiceComponent from "./layouts/PrivacyServiceComponent";
+import TermsServiceComponent from "./layouts/TermsServiceComponent";
 
 // Mount helper
 const mountIfExists = (el, Component) => {
@@ -31,13 +42,30 @@ const loginElement = document.getElementById("signin");
 const footerElement = document.getElementById("footer");
 
 // Services
+const ShopifyHeaderElement = document.getElementById("shopify-header");
 const ShopifyServiceElement = document.getElementById("services-shopify");
+const WordpressHeaderElement = document.getElementById("wordpress-header");
 const WordpressServiceElement = document.getElementById("services-wordpress");
+const WoocommerceHeaderElement = document.getElementById("woocommerce-header");
+const WoocommerceServiceElement = document.getElementById("services-woocommerce");
+
+const PrivacyHeaderElement = document.getElementById("privacy-header");
+const PrivacyServiceElement = document.getElementById("privacy");
+const TermsServiceElement = document.getElementById("terms");
 
 // Mount components
 mountIfExists(headerElement, HeaderComponent);
 mountIfExists(rootElement, AppComponent);
 mountIfExists(loginElement, Login);
 mountIfExists(footerElement, FooterComponent);
+
+mountIfExists(ShopifyHeaderElement, ShopifyHeaderComponent);
 mountIfExists(ShopifyServiceElement, ShopifyServiceComponent);
+mountIfExists(WordpressHeaderElement, WordpressHeaderComponent);
 mountIfExists(WordpressServiceElement, WordpressServiceComponent);
+mountIfExists(WoocommerceHeaderElement, WoocommerceHeaderComponent);
+mountIfExists(WoocommerceServiceElement, WoocommerceServiceComponent);
+
+mountIfExists(PrivacyHeaderElement, PrivacyHeaderComponent);
+mountIfExists(PrivacyServiceElement, PrivacyServiceComponent);
+mountIfExists(TermsServiceElement, TermsServiceComponent);

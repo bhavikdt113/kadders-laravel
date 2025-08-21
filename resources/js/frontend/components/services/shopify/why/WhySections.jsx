@@ -4,7 +4,7 @@ import ShopifyImage from "./ShopifyImage";
 function WhySections() {
     return (
         <section
-            className="flex flex-col justify-center self-stretch px-20 py-52 bg-white max-md:px-5 max-md:py-24"
+            className="flex flex-col justify-center self-stretch px-20 py-40 bg-white max-md:px-5 max-md:py-24"
             aria-labelledby="shopify-success-heading"
             role="main"
         >

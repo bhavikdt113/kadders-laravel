@@ -12,7 +12,7 @@ const Accordion = ({ className, items }) => {
             {items.map((item, index) => (
                 <div
                     key={index}
-                    className="border-b border-sky-900 py-4 cursor-pointer"
+                    className={`${item.isLast ? "" : "border-b border-sky-900" } py-4 cursor-pointer`}
                     onClick={() => toggleAccordion(index)}
                 >
                     {/* Header */}

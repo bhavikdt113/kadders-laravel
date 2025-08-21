@@ -11,7 +11,7 @@ function JourneySection() {
             <div className="self-stretch w-full h-[490px] p-10 md:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
 
                 <img
-                    src="/assets/images/shopify-layer.jpg"
+                    src="/assets/images/wordpress-layer.jpg"
                     alt="Background"
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
@@ -44,9 +44,9 @@ function JourneySection() {
 
                 <div className="top-0 justify-end w-full">
                     <img
-                        src="/assets/images/shopify-bag.png"
+                        src="/assets/images/wordpress-logo-vector.png"
                         alt="Background"
-                        className="inset-0 w-full h-full object-cover rounded-[32px] z-9 relative top-[-10rem] left-[14rem]"
+                        className="inset-0 w-[60%] h-full object-cover rounded-[32px] z-9 relative top-0 left-[25rem]"
                     />
                 </div>
             </div>

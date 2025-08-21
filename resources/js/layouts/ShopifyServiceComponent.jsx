@@ -6,6 +6,7 @@ import JourneySection from "../frontend/components/services/shopify/journey/Jour
 import WhyKaddersSection from "../frontend/components/services/shopify/kadders/WhyKaddersSection";
 import { ProcessSection } from "../frontend/components/services/shopify/process/ProcessSection";
 import WhySections from "../frontend/components/services/shopify/why/WhySections";
+import Navigation from "../common/Navigation";
 
 export default function ShopifyServiceComponent() {
     return (

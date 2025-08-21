@@ -31,4 +31,14 @@ class ServicesController extends Controller
     {
         return view('services.wordpress');
     }
+
+    /**
+     * woocommerce
+     *
+     * @return View
+     */
+    public function woocommerce(): View
+    {
+        return view('services.woocommerce');
+    }
 }

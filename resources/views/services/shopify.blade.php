@@ -15,7 +15,7 @@
 </head>
 
 <body>
-    <header id="header"></header>
+    <header id="shopify-header"></header>
     <div id="services-shopify"></div>
     <footer id="footer"></footer>
 </body>

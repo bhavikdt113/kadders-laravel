@@ -2,41 +2,11 @@ import { useState } from "react";
 import Accordion from "../../../../../common/Accordion";
 import QuoteForm from "../../../../../common/QuoteForm";
 import { GoogleReCaptchaProvider } from "react-google-recaptcha-v3";
+import { useArrayTranslation } from "../../../../../useArrayTranslation";
 
 function WhyKaddersSection() {
     const [openIndex, setOpenIndex] = useState(0); // first accordion open by default
-
-    const items = [
-        {
-            title: "Conversion-Driven Design",
-            content:
-                "Our Shopify stores are absolutely stunning and highly effective in sales. Each and every detail, from the arrangement to the buttons, is made to improve the shopping experience and increase conversions, thus making the store a comfortable place for customers."
-        },
-        {
-            title: "Personalized Shopify Solutions",
-            content:
-                "We understand that every business has its identity, so we offer tailored Shopify solutions. Whether starting a new store or expanding, we create unique features and experiences that reflect your vision, ensuring your store stands out and provides a personalized shopping experience."
-        },
-        {
-            title: "Speed & SEO Optimization",
-            content:
-                "We focus on performance and display in every store we develop. We improve Shopify stores' load speed, navigation, and implement SEO best practices, leading to better search results, lower bounce rates, and increased organic traffic."
-        },
-        {
-            title: "Mobile-First Experience",
-            content:
-                "With mobile traffic ruling eCommerce, we're mobile first. Our Shopify stores are mobile ready and responsive across all devices with intuitive navigation and fast load speeds to browse and shop with ease."
-        },
-        {
-            title: "Integration-Ready Development",
-            content:
-                "Your Shopify store plays nicely with powerful tools. We provide flexibility for apps, APIs, CRMs, and services, future-proofing your store with scalable, integration-ready code."
-        }
-    ];
-
-    const toggleAccordion = (index) => {
-        setOpenIndex(index === openIndex ? null : index); // toggle open/close
-    };
+    const items = useArrayTranslation("shopify_kadders_accordion");
 
     return (
         <div className="self-stretch p-20 bg-slate-900 rounded-[32px] inline-flex flex-col justify-start items-start gap-20 w-full">
