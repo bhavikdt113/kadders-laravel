@@ -19,7 +19,7 @@ class ServicesController extends Controller
      */
     public function shopify(): View
     {
-        return view('services.shopify');
+        return view('frontend.services.shopify');
     }
 
     /**
@@ -29,7 +29,7 @@ class ServicesController extends Controller
      */
     public function wordpress(): View
     {
-        return view('services.wordpress');
+        return view('frontend.services.wordpress');
     }
 
     /**
@@ -39,6 +39,6 @@ class ServicesController extends Controller
      */
     public function woocommerce(): View
     {
-        return view('services.woocommerce');
+        return view('frontend.services.woocommerce');
     }
 }

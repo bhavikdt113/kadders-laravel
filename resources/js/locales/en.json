@@ -628,7 +628,7 @@
         },
         {
             "title": "Technologies",
-            "url": "#technologies"
+            "url": "/technologies"
         },
         {
             "title": "Blog",
@@ -1104,6 +1104,43 @@
             "title": "We're With You After Launch",
             "content": "Your WooCommerce store's journey doesn't end on launch day. We provide continuous support, performance monitoring, and regular updates to keep your store secure, fast, and ahead of the competition. We help you adapt to market changes, roll out new features, and maximize ROI over the long term.",
             "isLast": true
+        }
+    ],
+    "techsections": [
+        {
+            "title": "Frontend Development",
+            "desc": "Our frontend expertise ensures that your applications are fast, responsive, and user-friendly. We work with modern frameworks and libraries like React.js, Angular, Vue.js, and Next.js, along with core web technologies such as HTML5, CSS3, and JavaScript. This allows us to build intuitive interfaces, smooth interactions, and visually engaging experiences that enhance user satisfaction and brand credibility.",
+            "tech": "frontend"
+        },
+        {
+            "title": "Backend Development",
+            "desc": "A strong backend powers every successful digital product. At Kadders, we specialize in robust frameworks and languages such as Node.js, Python, PHP, Java, .NET, Laravel, and Express.js. Our backend development focuses on security, scalability, and efficiency, ensuring that your application can handle complex logic, integrations, and heavy traffic with ease.",
+            "tech": "backend"
+        },
+        {
+            "title": "Mobile App Development",
+            "desc": "We design and build mobile applications that deliver seamless performance across devices. Whether it's Flutter and React Native for cross-platform solutions or Swift and Kotlin for native iOS and Android apps, we focus on speed, usability, and reliability. The result is mobile apps that connect with users, strengthen engagement, and grow your business.",
+            "tech": "backend"
+        },
+        {
+            "title": "E-commerce Platforms",
+            "desc": "Your online store should be fast, secure, and conversion-driven. Our team works with leading e-commerce platforms such as WooCommerce, Shopify, Magento, and OpenCart to create tailored solutions. From smooth product browsing to secure checkout, we ensure your store delivers an exceptional shopping experience while supporting growth and scalability.",
+            "tech": "ecomm"
+        },
+        {
+            "title": "CMS & Web Platforms",
+            "desc": "Content management is at the heart of every modern website. With platforms like WordPress, Drupal, Joomla, and Headless CMS solutions, we build flexible, customizable websites that are easy to update and scale. Whether you need a corporate website, a publishing platform, or a dynamic web portal, our CMS expertise ensures long-term value.",
+            "tech": "cms"
+        },
+        {
+            "title": "Databases",
+            "desc": "Reliable databases are key to storing, managing, and retrieving information efficiently. We work with both relational and non-relational databases, including MySQL, PostgreSQL, MongoDB, Firebase, and Oracle. Our database solutions are optimized for performance, scalability, and security, ensuring that your applications run smoothly at any scale.",
+            "tech": "dbms"
+        },
+        {
+            "title": "Cloud & DevOps",
+            "desc": "Modern businesses rely on agility and scalability. Our Cloud and DevOps services leverage AWS, Google Cloud, Microsoft Azure, Docker, Kubernetes, and CI/CD pipelines to streamline deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
+            "tech": "cloud"
         }
     ]
 }

@@ -21,6 +21,7 @@ import WoocommerceServiceComponent from "./layouts/WoocommerceServiceComponent";
 import PrivacyHeaderComponent from "./layouts/PrivacyHeaderComponent";
 import PrivacyServiceComponent from "./layouts/PrivacyServiceComponent";
 import TermsServiceComponent from "./layouts/TermsServiceComponent";
+import TechnologiesComponent from "./layouts/TechnologiesComponent";
 
 // Mount helper
 const mountIfExists = (el, Component) => {
@@ -52,6 +53,7 @@ const WoocommerceServiceElement = document.getElementById("services-woocommerce"
 const PrivacyHeaderElement = document.getElementById("privacy-header");
 const PrivacyServiceElement = document.getElementById("privacy");
 const TermsServiceElement = document.getElementById("terms");
+const TechnologiesElement = document.getElementById("technologies");
 
 // Mount components
 mountIfExists(headerElement, HeaderComponent);
@@ -69,3 +71,4 @@ mountIfExists(WoocommerceServiceElement, WoocommerceServiceComponent);
 mountIfExists(PrivacyHeaderElement, PrivacyHeaderComponent);
 mountIfExists(PrivacyServiceElement, PrivacyServiceComponent);
 mountIfExists(TermsServiceElement, TermsServiceComponent);
+mountIfExists(TechnologiesElement, TechnologiesComponent);
