@@ -1,13 +1,20 @@
+import Marquee from "react-fast-marquee";
 import BadgeDark from "../../../../common/badges/BadgeDark";
 import { DottedLine } from "../../../../common/DottedLine";
 import { CarIcon } from "../../../../common/icons/CarIcon";
+import { EcommIcon } from "../../../../common/icons/EcommIcon";
 import { EdtechIcon } from "../../../../common/icons/EdtechIcon";
 import { EstateIcon } from "../../../../common/icons/EstateIcon";
 import { FinanceIcon } from "../../../../common/icons/FinanceIcon";
 import { FoodIcon } from "../../../../common/icons/FoodIcon";
+import { HeartHandIcon } from "../../../../common/icons/HeartHandIcon";
 import { HeartIcon } from "../../../../common/icons/HeartIcon";
 import { IndustriesIcon } from "../../../../common/icons/IndustriesIcon";
-import { LawIcon } from "../../../../common/icons/LawIcon";
+import { LegalIcon } from "../../../../common/icons/LegalIcon";
+import { LogisticsIcon } from "../../../../common/icons/LogisticsIcon";
+import { ManufacturingIcon } from "../../../../common/icons/ManufacturingIcon";
+import { PlaneIcon } from "../../../../common/icons/PlaneIcon";
+import { SaasIcon } from "../../../../common/icons/SaasIcon";
 import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 export const IndustriesSection = () => {
@@ -17,8 +24,8 @@ export const IndustriesSection = () => {
 
     const industriesFirstRow = [
         {
-            title: "Manufacturing",
-            icon: <IndustriesIcon />,
+            title: "E-commerce & Retail",
+            icon: <EcommIcon height={32} width={32} />,
         },
         {
             title: "Healthcare & Life Sciences",
@@ -29,48 +36,52 @@ export const IndustriesSection = () => {
             icon: <FinanceIcon height={32} width={32} />,
         },
         {
-            title: "E-commerce & Retail ",
-            icon: <IndustriesIcon />,
+            title: "EdTech & Online Learning",
+            icon: <EdtechIcon height={32} width={32} />,
         },
     ];
     const industriesSecondRow = [
         {
-            title: "EdTech & Online Learning",
-            icon: <EdtechIcon height={32} width={32} />,
+            title: "Legal & Compliance",
+            icon: <LegalIcon height={32} width={32} />,
         },
         {
             title: "Travel & Hospitality",
-            icon: <CarIcon height={32} width={32} />,
+            icon: <PlaneIcon height={32} width={32} />,
         },
         {
             title: "Food & Beverage",
             icon: <FoodIcon height={32} width={32} />,
         },
         {
-            title: "Transportation",
-            icon: <IndustriesIcon />,
+            title: "Real Estate & Property Tech",
+            icon: <EstateIcon height={32} width={32} />,
         },
         {
-            title: "Real Estate",
-            icon: <EstateIcon height={32} width={32} />,
+            title: "Logistics & Supply Chain",
+            icon: <LogisticsIcon height={32} width={32} />,
         },
     ];
     const industriesThirdRow = [
         {
-            title: "Government & Public Sector",
-            icon: <IndustriesIcon />,
+            title: "Manufacturing & Industrial",
+            icon: <ManufacturingIcon height={32} width={32} />,
         },
         {
-            title: "Telecommunications",
-            icon: <IndustriesIcon />,
+            title: "SaaS & Software Products",
+            icon: <SaasIcon height={32} width={32} />,
         },
         {
-            title: "Legal & Compliance",
-            icon: <LawIcon hheight={32} width={32} />,
+            title: "Automotive & Mobility",
+            icon: <CarIcon height={32} width={32} />,
         },
         {
-            title: "Agriculture",
-            icon: <IndustriesIcon />,
+            title: "Nonprofits & NGOs",
+            icon: <HeartHandIcon height={32} width={32} />,
+        },
+        {
+            title: "Fashion & Lifestyle",
+            icon: <LegalIcon height={32} width={32} />,
         },
     ];
 
@@ -90,52 +101,52 @@ export const IndustriesSection = () => {
                     <div className="self-stretch p-3 flex flex-col justify-start items-start gap-2.5">
                         <DottedLine />
                     </div>
-                    <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center marquee-right">
-                        <div className="marquee-inner">
+                    <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center">
+                        <Marquee pauseOnHover="true" direction="right" speed={40}>
                             {industriesFirstRow.map((industry, index) => (
-                                <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
+                                <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3 mr-30">
                                     {industry.icon}
                                     <div className="justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-snug">{industry.title}</div>
                                 </div>
                             ))}
-                        </div>
+                        </Marquee>
                     </div>
                 </div>
                 <div className="self-stretch h-5 relative flex flex-col justify-start items-start">
                     <div className="self-stretch p-3 flex flex-col justify-start items-start gap-2.5">
                         <DottedLine />
                     </div>
-                    <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center marquee-left">
-                        <div className="marquee-inner">
+                    <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center">
+                        <Marquee pauseOnHover="true" direction="left" speed={30} className="inline-flex gap-50">
                             {industriesSecondRow.map((industry, index) => (
                                 <div>
-                                    <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
+                                    <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3 mr-30">
                                         {industry.icon}
                                         <div className="justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-snug">{industry.title}</div>
                                     </div>
                                 </div>
                             ))}
-                        </div>
+                        </Marquee>
                     </div>
                 </div>
                 <div className="self-stretch h-5 relative flex flex-col justify-start items-start">
                     <div className="self-stretch p-3 flex flex-col justify-start items-start gap-2.5">
                         <DottedLine />
                     </div>
-                    <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center marquee-right">
-                        <div className="marquee-inner">
+                    <div className="w-full left-[10px] top-[-21px] absolute inline-flex justify-start items-center">
+                        <Marquee pauseOnHover="true" direction="right" speed={50} className="inline-flex gap-50">
                             {industriesThirdRow.map((industry, index) => (
-                                <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3">
+                                <div className="px-5 py-4 bg-sky-950 rounded-2xl flex justify-start items-center gap-3 mr-30">
                                     {industry.icon}
                                     <div className="justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-snug">{industry.title}</div>
                                 </div>
                             ))}
-                        </div>
+                        </Marquee>
                     </div>
                 </div>
             </div>
-            <div className="w-60 h-96 left-30 top-[42%] absolute bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden" />
-            <div className="w-48 h-96 right-[-4%] top-[92%] absolute origin-top-left -rotate-180 bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden" />
+            <div className="w-60 h-96 left-30 top-[20rem] absolute bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden z-1" />
+            <div className="w-48 h-96 right-[-5rem] top-[45rem] absolute origin-top-left -rotate-180 bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden z-1" />
         </div >
     )
 };

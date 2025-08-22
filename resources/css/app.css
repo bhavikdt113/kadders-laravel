@@ -50,66 +50,22 @@
 
 .custom-scrollbar::-webkit-scrollbar {
     height: 4px;
-    /* Thinner scrollbar */
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
     background: #cbd5e1;
-    /* Slate-300 track color */
     border-radius: 9999px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
     background-color: #0ea5e9;
-    /* Sky-500 thumb color */
     border-radius: 9999px;
     border: 1px solid #cbd5e1;
-    /* Match border with track for a line look */
 }
 
 .custom-scrollbar {
     scrollbar-width: thin;
     scrollbar-color: #0ea5e9 #cbd5e1;
-    /* Thumb | Track for Firefox */
-}
-
-@keyframes slide-left {
-    0% {
-        transform: translateX(100%);
-    }
-
-    100% {
-        transform: translateX(-95%);
-    }
-}
-
-@keyframes slide-right {
-    0% {
-        transform: translateX(-100%);
-    }
-
-    100% {
-        transform: translateX(120%);
-    }
-}
-
-.marquee-inner {
-    display: inline-flex;
-    gap: 100px;
-    will-change: transform;
-}
-
-.marquee-left .marquee-inner {
-    animation: slide-left 80s linear infinite;
-}
-
-.marquee-right .marquee-inner {
-    animation: slide-right 80s linear infinite;
-}
-
-.marquee-left:hover {
-    cursor: pointer;
-    animation-play-state: paused;
 }
 
 .dotted-line-separator {
