@@ -1,0 +1,66 @@
+export const DottedRow = () => {
+    return (
+        <div className="self-stretch inline-flex justify-start items-center gap-8">
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+            <div className="size-2 bg-zinc-300 rounded-full" />
+        </div>
+    )
+}

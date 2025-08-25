@@ -1,0 +1,24 @@
+version: 0.0
+os: linux
+files:
+  - source: /
+    destination: /var/www/html
+
+hooks:
+  BeforeInstall:
+    - location: scripts/clean.sh
+      timeout: 300
+      runas: ec2-user
+
+  AfterInstall:
+    - location: scripts/dependencies.sh
+      timeout: 600
+      runas: ec2-user
+
+  ApplicationStart:
+    - location: scripts/env.sh
+      timeout: 300
+      runas: ec2-user
+    - location: scripts/laravel.sh
+      timeout: 600
+      runas: ec2-user

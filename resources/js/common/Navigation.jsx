@@ -64,7 +64,7 @@ function Navigation() {
     }, [mobileOpen]);
 
     return (
-        <header className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl">
+        <header className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl z-10">
             <div className="flex relative flex-col gap-3.5 items-start">
                 <a href="/" aria-label="Kadders">
                     <KaddersLogoWhite height="30" width="150" viewBox="0 0 210 30" />
@@ -144,7 +144,7 @@ function Navigation() {
                                     </div>
 
                                     {/* Middle sub-items */}
-                                    <div className="flex-1 p-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+                                    <div className="flex-1 p-6 grid grid-cols-1 gap-8">
                                         {megaMenuData[activeCategoryIndex].groups.map(
                                             (group, gi) => (
                                                 <div key={gi}>
