@@ -309,10 +309,10 @@
     ],
     "vision_heading": "Where Vision Meets Structure",
     "vision_desc": "Engineering Growth, One Step at a Time",
-    "faq_badge": "FAQ's",
-    "faq_heading": "Common Inquiries",
-    "faq_desc": "Curious about our digital services? Check out our FAQ page or reach out to us for tailored support and details.",
-    "faqs": [
+    "homepage_faq_badge": "FAQ's",
+    "homepage_faq_heading": "Common Inquiries",
+    "homepage_faq_desc": "Curious about our digital services? Check out our FAQ page or reach out to us for tailored support and details.",
+    "homepage_faqs": [
         {
             "question": "What services does Kadders offer?",
             "answer": "We offer end-to-end digital solutions including UI/UX design, web and mobile development, branding, and Figma-to-code services (HTML, WordPress, Shopify, etc.)."
@@ -380,27 +380,99 @@
             "image": "/assets/images/blog-3.jpg"
         }
     ],
+    "shopify_blogs": [
+        {
+            "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+            "author": "Vihaan Chaudhry",
+            "publishedDate": "12 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-1.jpg"
+        },
+        {
+            "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
+            "author": "Ishita Batra",
+            "publishedDate": "15 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-2.jpg"
+        },
+        {
+            "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
+            "author": "Dev Kapoor",
+            "publishedDate": "24 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-3.jpg"
+        }
+    ],
+    "wordpress_blogs": [
+        {
+            "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+            "author": "Vihaan Chaudhry",
+            "publishedDate": "12 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-1.jpg"
+        },
+        {
+            "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
+            "author": "Ishita Batra",
+            "publishedDate": "15 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-2.jpg"
+        },
+        {
+            "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
+            "author": "Dev Kapoor",
+            "publishedDate": "24 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-3.jpg"
+        }
+    ],
+    "woocommerce_blogs": [
+        {
+            "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+            "author": "Vihaan Chaudhry",
+            "publishedDate": "12 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-1.jpg"
+        },
+        {
+            "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
+            "author": "Ishita Batra",
+            "publishedDate": "15 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-2.jpg"
+        },
+        {
+            "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
+            "author": "Dev Kapoor",
+            "publishedDate": "24 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-3.jpg"
+        }
+    ],
     "contact_badge": "Contact Us",
     "contact_heading": "Let's begin with a conversation",
     "contact_desc": "Fill out the form below or schedule the meeting, at your convenience.",
     "locations": [
         {
             "country": "USA",
-            "flagSrc": "/assets/images/us_map.svg",
+            "flagSrc": "/assets/images/us-map.svg",
             "address": "5900 Balcones Drive, Suite 100, Austin, TX, 78731",
-            "phone": "+1 512 254 9606"
+            "phone": "+1 512 254 9606",
+            "salesEmail": "info@kadders.com"
         },
         {
             "country": "India",
-            "flagSrc": "/assets/images/india_map.svg",
+            "flagSrc": "/assets/images/india-map.svg",
             "address": "4th Floor, Shree Square, near GTPL House, Off Sindhu Bhavan Marg, Bodakdev, Ahmedabad, Gujarat 380059",
-            "phone": "+91 63582 63795"
+            "phone": "+91 63582 63795",
+            "salesEmail": "info@kadders.com"
         },
         {
             "country": "UAE",
-            "flagSrc": "/assets/images/uae_map.svg",
-            "address": "19th Floor, Burj Khalifa, Dubai, UAE",
-            "phone": "+971 50 123 4567"
+            "flagSrc": "/assets/images/uae-map.svg",
+            "address": "51474-001, IFZA Business Park, DDP, Dubai, United Arab Emirates",
+            "phone": "+1 512 254 9606",
+            "salesEmail": "info@kadders.com"
         }
     ],
     "company_links": [
@@ -457,15 +529,15 @@
                     "items": [
                         {
                             "title": "Shopify Development",
-                            "url": "#"
+                            "url": "/services/shopify"
                         },
                         {
                             "title": "WordPress Development",
-                            "url": "#"
+                            "url": "/services/wordpress"
                         },
                         {
                             "title": "WooCommerce Development",
-                            "url": "#"
+                            "url": "/services/woocommerce"
                         },
                         {
                             "title": "Custom PHP Development",
@@ -552,23 +624,528 @@
         {
             "title": "Services",
             "hasMega": true,
-            "megaKey": "services"
+            "megaKey": "services",
+            "hasChilds": true
         },
         {
             "title": "Technologies",
-            "url": "#technologies"
+            "url": "/technologies",
+            "hasChilds": false
         },
         {
             "title": "Blog",
-            "url": "#blog"
+            "url": "#blog",
+            "hasChilds": false
         },
         {
             "title": "Contact Us",
-            "url": "#contact-us"
+            "url": "#contact-us",
+            "hasChilds": false
         },
         {
             "title": "About Us",
-            "url": "#about-us"
+            "url": "#about-us",
+            "hasChilds": false
+        }
+    ],
+    "why_shopify": "Why Shopify",
+    "why_wordpress": "Why Wordpress",
+    "why_woocommerce": "Why Woocommerce",
+    "shopify_processes_badge": "Our Process",
+    "shopify_processes_heading": "Our Streamlined Approach to Building Your Shopify Store",
+    "shopify_processes_desc": "A clear and organized approach to your website's layout can lead to successful results for your e-commerce business.",
+    "shopify_processes": [
+        {
+            "title": "Discover & Define",
+            "desc": "Successful products begin with well-defined objectives that guide the development process. By clearly outlining goals and expectations, we set the foundation for a product that truly meets user needs.",
+            "bigNum": "1"
+        },
+        {
+            "title": "Design & Prototype",
+            "desc": "Transforming your innovative concepts into engaging and user-friendly designs is our passion. We believe that great design not only captivates users but also enhances their overall experience.",
+            "bigNum": "2"
+        },
+        {
+            "title": "Develop",
+            "desc": "We develop robust and maintainable code by utilizing the latest frameworks and technologies available. Our team is dedicated to ensuring that the code we create is not only efficient but also easy to update and scale.",
+            "bigNum": "3"
+        },
+        {
+            "title": "Test & Deploy",
+            "desc": "Our dependable launches are supported by thorough testing processes and ongoing assistance. We prioritize quality and reliability to ensure that your product performs flawlessly in the real world.",
+            "bigNum": "4"
+        },
+        {
+            "title": "Support & Scale",
+            "desc": "Our primary focus lies in analytics, performance tuning, and strategic planning for future enhancements. We are dedicated to ensuring that our systems operate at optimal functionality, allowing for seamless user experiences and efficient operations.",
+            "bigNum": "5"
+        }
+    ],
+    "wordpress_processes_badge": "Our Process",
+    "wordpress_processes_heading": "Our Streamlined Approach to WordPress Development",
+    "wordpress_processes_desc": "A clean and organized process that transforms your ideas into scalable, secure, and high-performing WordPress websites.",
+    "wordpress_processes": [
+        {
+            "title": "Discover & Define",
+            "desc": "Every fantastic WordPress project kicks off with a solid roadmap. We collaborate closely with you to grasp your goals, challenges, and audience — setting the stage for a purposeful and scalable website.",
+            "bigNum": "1"
+        },
+        {
+            "title": "Design & Prototype",
+            "desc": "We create custom UI/UX designs that not only resonate with your brand but also ensure intuitive navigation and engagement. Each prototype we deliver is all about usability, speed, and flexibility. ",
+            "bigNum": "2"
+        },
+        {
+            "title": "Develop",
+            "desc": "With clean code, best practices, and a scalable architecture, we build your custom WordPress site — from themes and plugins to advanced functionalities. Our development approach is modular, secure, and fully responsive.",
+            "bigNum": "3"
+        },
+        {
+            "title": "Test & Deploy",
+            "desc": "Before we hit the launch button, your website undergoes thorough testing — across various browsers, devices, and screen sizes. We also fine-tune for performance, SEO, and accessibility to make sure nothing holds your site back.",
+            "bigNum": "4"
+        },
+        {
+            "title": "Launch & Support",
+            "desc": "We don't just hand over the keys and vanish. Kadders offers ongoing support, maintenance, and enhancements to keep your site running smoothly. From security updates to new features — we've got your back.",
+            "bigNum": "5"
+        }
+    ],
+    "woocommerce_processes_badge": "Our Process",
+    "woocommerce_processes_heading": "Elevate Your Business with Our Dynamic WooCommerce Solutions!",
+    "woocommerce_processes_desc": "A clear and efficient process that turns your eCommerce vision into a high-performing, scalable, and customer-friendly WooCommerce store.",
+    "woocommerce_processes": [
+        {
+            "title": "Discover & Define",
+            "desc": "A great WooCommerce store starts with understanding your business. We help identify your products, audience, competition, and goals to design a store built for conversions and success.",
+            "bigNum": "1"
+        },
+        {
+            "title": "Design & Prototype",
+            "desc": "We create custom storefront designs that match your brand for a smooth shopping experience. Each prototype emphasizes usability and a checkout flow that boosts purchases.",
+            "bigNum": "2"
+        },
+        {
+            "title": "Develop",
+            "desc": "We build your store using clean code and WooCommerce's features. From custom themes to plugins and advanced eCommerce options, we ensure it's modular, secure, and scalable.",
+            "bigNum": "3"
+        },
+        {
+            "title": "Test & Optimize",
+            "desc": "Before launch, we rigorously test your WooCommerce store on various devices and browsers. We optimize speed, SEO, and ensure payment gateways and shipping modules work flawlessly for a smooth shopping experience.",
+            "bigNum": "4"
+        },
+        {
+            "title": "Launch & Support",
+            "desc": "We don't just launch your store and disappear. Kadders offers ongoing support and updates to keep your WooCommerce site secure and competitive. We help your store grow over time.",
+            "bigNum": "5"
+        }
+    ],
+    "shopify_services_left": [
+        {
+            "title": "Bespoke Shopify Store Design",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Our bespoke Shopify store design service is all about creating a unique online shopping experience that truly reflects your brand. Instead of relying on generic templates, we design every store from the ground up - making sure it looks professional, matches your brand identity, and speaks directly to your target audience.",
+                "We focus on clean layouts, smooth navigation, and mobile-friendly designs so your customers can shop easily on any device. Each store is built with scalability in mind, meaning it can grow as your business grows. With a perfect balance of design and functionality, we make sure your Shopify store not only looks great but also helps you convert visitors into loyal customers."
+            ]
+        },
+        {
+            "title": "Shopify Store Setup",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "At Kadders, our Shopify store setup services help you launch a professional and fully functional eCommerce store. We configure products, categories, payments, and integrations — so you can go live fast and focus on growing your business."
+            ]
+        },
+        {
+            "title": "Shopify App Integration",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "Shopify's App Store offers a wide range of powerful tools to boost your eCommerce store's functionality. We help you choose and integrate the right apps — from marketing automation to analytics — ensuring a seamless experience for your customers."
+            ]
+        },
+        {
+            "title": "Shopify Theme Customization",
+            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "full": [
+                "We customize Shopify pre-built themes to match your brand and business goals. Our team ensures your Shopify store not only looks unique but also functions seamlessly with added custom features tailored to your specific requirements."
+            ]
+        }
+    ],
+    "shopify_services_right": [
+        {
+            "title": "Platform Migration",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "At Kadders, we provide secure and hassle-free Shopify migration services with zero data loss and no downtime. Our experienced Shopify migration experts ensure a smooth transfer of all your important store data — including product categories, customer details, orders, website content, discount codes, and CMS pages — from your old platform to Shopify.",
+                "Whether you're moving from WooCommerce, Magento, BigCommerce, or any other platform, we make the Shopify store migration process fast, safe, and seamless."
+            ]
+        },
+        {
+            "title": "Shopify SEO Optimization",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Our Shopify SEO optimization service ensures your store is search-engine friendly with technical SEO, on-page improvements, keyword targeting, and speed optimization — so more customers find you organically."
+            ]
+        },
+        {
+            "title": "Shopify Maintenance and Technical Support",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "From bug fixes and theme updates to new feature implementation, our Shopify maintenance and technical support keeps your store performing at its best — so you can focus on running your business."
+            ]
+        }
+    ],
+    "wordpress_services_left": [
+        {
+            "title": "WordPress Installation and Configuration Services",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "We offer hassle-free WordPress installation and configuration to get your website up and running quickly. With our deep technical expertise, we handle everything from setting up the latest WordPress version, configuring the right themes and plugins, to ensuring your site is secure and optimized for performance.",
+                "Our experienced WordPress developers make the entire process smooth and error-free, so you can focus on growing your business instead of dealing with technical setup."
+            ]
+        },
+        {
+            "title": "WordPress Responsive Design",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "As a trusted provider of WordPress development services, we build websites that look great and work smoothly across all devices. Our team focuses on creating responsive WordPress websites that deliver a seamless user experience on desktops, tablets, and mobile phones. From layout to loading speed, every element is carefully optimized to ensure strong website performance, mobile responsiveness, and better SEO results."
+            ]
+        },
+        {
+            "title": "Theme development and Customization",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "We offer WordPress theme development and customization services to help you create a unique, professional, and responsive website. Whether you need a theme built from scratch or want to customize an existing one, our expert WordPress developers ensure your site matches your brand, loads fast, and works smoothly on all devices. We also optimize themes for SEO, speed, and user experience to help your website rank better and engage visitors."
+            ]
+        },
+        {
+            "title": "WordPress Plugin development & customization",
+            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "full": [
+                "We offer WordPress plugin development and customization services to help you add new features and improve your website's performance. Whether you need a custom WordPress plugin built from scratch or want to modify an existing one, our experts ensure it works smoothly, matches your business needs, and is fully optimized for speed, SEO, and security."
+            ]
+        }
+    ],
+    "wordpress_services_right": [
+        {
+            "title": "API Integration",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Our expert WordPress developers help you integrate powerful APIs to connect your website with external platforms and apps. We offer seamless WordPress API integration, including mobile app integration, WooCommerce API setup, and WordPress multisite management.",
+                "Whether you want to sync data, connect third-party tools, or expand your site's functionality, we can turn your WordPress website into a fully connected, dynamic platform that meets your business needs."
+            ]
+        },
+        {
+            "title": "Support and Maintenance",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Our WordPress support and maintenance services keep your website secure, up-to-date, and running smoothly. We handle everything from regular WordPress updates, plugin management, and security monitoring to speed optimization and backup solutions.",
+                "Whether it's a blog, business site, or WooCommerce store, we make sure your WordPress website stays fast, safe, and error-free — so you can focus on your business while we take care of the tech."
+            ]
+        },
+        {
+            "title": "WordPress SEO Optimization",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "We offer WordPress SEO optimization services to help your website rank higher on search engines like Google. Our team improves your site's speed, mobile-friendliness, and keyword targeting to increase traffic and visibility. We also optimize meta tags, headings, images, and use SEO-friendly plugins to boost performance. Whether it's a blog, business site, or online store, we make sure your WordPress website is fully optimized for better search engine rankings and user experience."
+            ]
+        }
+    ],
+    "woocommerce_services_left": [
+        {
+            "title": "WooCommerce Store Setup & Configuration",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Get your online store up and running with our complete WooCommerce setup services. From installing WooCommerce on WordPress to configuring payment gateways, shipping options, and tax settings, Kadders ensures your eCommerce store is ready to sell from day one. Our team creates a smooth, user-friendly shopping experience that's fully optimized for mobile, SEO, and performance."
+            ]
+        },
+        {
+            "title": "Custom WooCommerce Theme Development",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Stand out from competitors with a tailor-made WooCommerce theme designed for your brand. We create responsive, conversion-focused, and SEO-friendly designs that not only look stunning but also enhance user experience. Whether you want a minimal, modern, or niche-specific WooCommerce design, Kadders delivers themes that drive engagement and sales."
+            ]
+        },
+        {
+            "title": "WooCommerce Plugin Development & Integration",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "Expand your store's functionality with custom WooCommerce plugin development and seamless integration. From advanced product filters to subscription management systems, our WooCommerce experts build scalable solutions that work perfectly with your store's existing setup."
+            ]
+        },
+        {
+            "title": "WooCommerce Migration Services",
+            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "full": [
+                "Switching platforms? We provide hassle-free WooCommerce migration services from Shopify, Magento, OpenCart, or any other platform — without data loss. Your products, customers, orders, and SEO rankings stay intact, ensuring a smooth transition with zero downtime."
+            ]
+        }
+    ],
+    "woocommerce_services_right": [
+        {
+            "title": "WooCommerce SEO Optimization",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Boost your search rankings and attract more customers with our WooCommerce SEO optimization services. We optimize product pages, site structure, and speed while implementing the best SEO practices for WooCommerce. From keyword targeting to schema markup, we make sure your store ranks higher and sells more."
+            ]
+        },
+        {
+            "title": "WooCommerce Maintenance & Support",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Keep your store running at peak performance with our ongoing WooCommerce maintenance and support services. We handle updates, bug fixes, security patches, and performance monitoring, so you can focus on growing your business while we keep everything running smoothly."
+            ]
+        },
+        {
+            "title": "WooCommerce Performance Optimization",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "Slow stores lose customers. Our WooCommerce performance optimization service improves site speed, reduces load times, and enhances overall store responsiveness. We use caching, image optimization, and advanced coding techniques to ensure your WooCommerce store delivers a lightning-fast shopping experience."
+            ]
+        }
+    ],
+    "shopify_vision_heading": "Let's Build Your Shopify Success Story.",
+    "shopify_vision_desc": "Engineering Growth, One Step at a Time",
+    "wordpress_vision_heading": "Power Your Brand with WordPress That Converts.",
+    "wordpress_vision_desc": "From Speed to SEO — We Handle It All.",
+    "woocommerce_vision_heading": "Ready to Launch Your WooCommerce Store?",
+    "woocommerce_vision_desc": "Let's build a store that's uniquely yours.",
+    "shopify_faq_badge": "FAQ's",
+    "shopify_faq_heading": "Your Shopify Questions, Our Straight Answers",
+    "shopify_faq_desc": "Get clarity on pricing, timelines, migration, and ongoing support for your Shopify store.",
+    "shopify_faqs": [
+        {
+            "question": "What makes Kadders different from other Shopify development agencies?",
+            "answer": "At Kadders, we go beyond just development. Our Shopify-certified experts combine clean code, UX-first design, and marketing know-how to build high-performing online stores. We handle everything from strategy and design to launch and growth, ensuring your store is fast, user-friendly, and built to scale."
+        },
+        {
+            "question": "Can you help customize my existing Shopify theme?",
+            "answer": "Yes! Whether you need design tweaks, new features, or performance improvements, we can customize your existing Shopify theme to perfectly match your brand and business goals."
+        },
+        {
+            "question": "Do you offer Shopify store migration services?",
+            "answer": "Absolutely. We handle safe, seamless migrations from platforms like WooCommerce, Magento, or Squarespace to Shopify ensuring your data, products, and SEO rankings remain intact."
+        },
+        {
+            "question": "Can you help customize my existing Shopify theme?",
+            "answer": "Yes! Whether you need design tweaks, new features, or performance improvements, we can customize your existing Shopify theme to perfectly match your brand and business goals."
+        },
+        {
+            "question": "How long does it take to build a Shopify store?",
+            "answer": "It depends on the scope and complexity of your store. A basic store can be ready in as little as 2 - 3 weeks, while more complex, custom-built stores may take 6 - 8 weeks."
+        },
+        {
+            "question": "Will my Shopify store be mobile-friendly and fast?",
+            "answer": "Yes. We design with a mobile-first approach and use speed optimization techniques to make sure your store loads quickly and works smoothly on all devices."
+        },
+        {
+            "question": "Can you integrate third-party apps and payment gateways?",
+            "answer": "We provide post-launch support that covers troubleshooting, updates, security monitoring, and feature enhancements so your store continues to perform at its best."
+        },
+        {
+            "question": "Is Shopify SEO-friendly, and do you optimize for SEO?",
+            "answer": "Shopify is SEO-friendly by default, but we take it further. We implement on-page SEO best practices, optimize product pages, and ensure fast site performance to help you rank higher in search results."
+        }
+    ],
+    "wordpress_faq_badge": "FAQ's",
+    "wordpress_faq_heading": "Your WordPress Questions, Our Straight Answers",
+    "wordpress_faq_desc": "Get clarity on pricing, timelines, migration, and ongoing support for your Shopify store.",
+    "wordpress_faqs": [
+        {
+            "question": "What WordPress development services does Kadders offer?",
+            "answer": "From custom theme design to complex plugin development, speed optimization, and API integrations, we provide complete WordPress solutions tailored to your business needs."
+        },
+        {
+            "question": "Can you create a fully custom WordPress theme from scratch?",
+            "answer": "Yes! We design and code 100% custom themes, ensuring your website is unique, high-performing, and easy to manage."
+        },
+        {
+            "question": "Do you develop custom WordPress plugins?",
+            "answer": "Absolutely. We can build custom plugins to add unique functionality that's not available in off-the-shelf solutions."
+        },
+        {
+            "question": "How do you ensure my WordPress site is secure?",
+            "answer": "We follow strict security best practices, install trusted security tools, and configure firewalls, backups, and monitoring systems."
+        },
+        {
+            "question": "Can you speed up my existing WordPress website?",
+            "answer": "Yes. We specialize in performance optimization — from caching and image compression to code cleanup and server tweaks."
+        },
+        {
+            "question": "Do you provide multilingual WordPress websites?",
+            "answer": "Yes. We can set up and configure multilingual functionality so you can reach audiences in multiple languages."
+        },
+        {
+            "question": "Can you integrate WordPress with my CRM or other tools?",
+            "answer": "Definitely. We can connect your WordPress site with CRMs, email marketing platforms, payment systems, and other business tools."
+        },
+        {
+            "question": "Do you offer ongoing WordPress maintenance?",
+            "answer": "Yes. Our maintenance plans cover updates, backups, monitoring, and quick fixes so you can focus on your business."
+        },
+        {
+            "question": "Can you migrate my website from another platform to WordPress?",
+            "answer": "We provide seamless migrations from platforms like Wix, Squarespace, Drupal, and more — with zero data loss."
+        }
+    ],
+    "woocommerce_faq_badge": "FAQ's",
+    "woocommerce_faq_heading": "WooCommerce Answers Made Easy!",
+    "woocommerce_faq_desc": "Get clarity on pricing, timelines, migration, and ongoing support for your WooCommerce store.",
+    "woocommerce_faqs": [
+        {
+            "question": "What WooCommerce development services does Kadders offer?",
+            "answer": "From custom WooCommerce theme design to complex plugin development, store speed optimization, and API integrations, we provide complete WooCommerce solutions tailored to your products, customers, and business goals."
+        },
+        {
+            "question": "Can you create a fully custom WooCommerce store from scratch?",
+            "answer": "Absolutely! We design and develop 100% custom WooCommerce stores that are fast, responsive, and unique to your brand—making sure your customers enjoy a smooth and memorable shopping experience."
+        },
+        {
+            "question": "Do you develop custom WooCommerce plugins?",
+            "answer": "Yes. We can create custom WooCommerce plugins to add advanced features and functionalities that aren't available in off-the-shelf solutions, helping your store stand out from competitors."
+        },
+        {
+            "question": "How do you ensure my WooCommerce store is secure?",
+            "answer": "We follow industry-leading security best practices, install trusted security tools, set up firewalls, backups, and real-time monitoring systems—so your store stays safe and your customers' data is protected."
+        },
+        {
+            "question": "Can you speed up my existing WooCommerce store?",
+            "answer": "Yes. We specialize in WooCommerce performance optimization, from caching and image compression to database cleanup and server-side tweaks, ensuring lightning-fast load times that improve conversions."
+        },
+        {
+            "question": "Do you provide multilingual WooCommerce stores?",
+            "answer": "Definitely. We can configure multilingual capabilities so your WooCommerce store can reach customers in multiple languages and expand into global markets with ease."
+        },
+        {
+            "question": "Can you integrate WooCommerce with my CRM or other tools?",
+            "answer": "Yes. We can connect WooCommerce to CRMs, payment gateways, shipping providers, marketing automation tools, and more—so everything works seamlessly together."
+        },
+        {
+            "question": "Do you offer ongoing WooCommerce maintenance?",
+            "answer": "We do. Our WooCommerce maintenance plans include updates, backups, security monitoring, and quick fixes, so your store runs smoothly while you focus on growing your business."
+        },
+        {
+            "question": "Can you migrate my store from another platform to WooCommerce?",
+            "answer": "Yes. We handle smooth migrations from platforms like Shopify, Wix, Magento, or Squarespace to WooCommerce—with zero downtime and no data loss."
+        }
+    ],
+    "shopify_kadders_accordion": [
+        {
+            "title": "Conversion-Driven Design",
+            "content": "Our Shopify stores are absolutely stunning and highly effective in sales. Each and every detail, from the arrangement to the buttons, is made to improve the shopping experience and increase conversions, thus making the store a comfortable place for customers.",
+            "isLast": false
+        },
+        {
+            "title": "Personalized Shopify Solutions",
+            "content": "We understand that every business has its identity, so we offer tailored Shopify solutions. Whether starting a new store or expanding, we create unique features and experiences that reflect your vision, ensuring your store stands out and provides a personalized shopping experience.",
+            "isLast": false
+        },
+        {
+            "title": "Speed & SEO Optimization",
+            "content": "We focus on performance and display in every store we develop. We improve Shopify stores' load speed, navigation, and implement SEO best practices, leading to better search results, lower bounce rates, and increased organic traffic.",
+            "isLast": false
+        },
+        {
+            "title": "Mobile-First Experience",
+            "content": "With mobile traffic ruling eCommerce, we're mobile first. Our Shopify stores are mobile ready and responsive across all devices with intuitive navigation and fast load speeds to browse and shop with ease.",
+            "isLast": false
+        },
+        {
+            "title": "Integration-Ready Development",
+            "content": "Your Shopify store plays nicely with powerful tools. We provide flexibility for apps, APIs, CRMs, and services, future-proofing your store with scalable, integration-ready code.",
+            "isLast": true
+        }
+    ],
+    "wordpress_kadders_accordion": [
+        {
+            "title": "Flexible & Fully Customizable Design",
+            "content": "With WordPress, you have complete control over how your site looks and feels — and we take full advantage of that. From the layout to the typography, we create fully responsive, pixel-perfect themes that are tailored specifically to your brand and business objectives. Forget about templates — we focus on crafting unique experiences just for you.",
+            "isLast": false
+        },
+        {
+            "title": "Custom WordPress Development",
+            "content": "We don't just stop at basic setups. Our team specializes in building custom themes, developing unique plugins, and configuring WordPress to meet your specific business requirements. Whether you need a corporate site, a portfolio, or a complex content management system, we customize every project to align perfectly with your vision.",
+            "isLast": false
+        },
+        {
+            "title": "Performance & Technical SEO Optimization",
+            "content": "Speed and searchability are essential for every site we create. We optimize WordPress at the code level to ensure fast loading times, clean markup, mobile performance, and SEO readiness — all to help your site get indexed quickly and rank higher in search results.",
+            "isLast": false
+        },
+        {
+            "title": "Responsive & Mobile-Optimized Experience",
+            "content": "Your visitors come from all sorts of devices, and we ensure that your WordPress site runs smoothly on all of them. We implement responsive grids, user-friendly mobile navigation, and quick loading times on mobile-first devices to provide a seamless experience for every user.",
+            "isLast": false
+        },
+        {
+            "title": "Integration-Ready & Scalable Architecture",
+            "content": "Looking to connect CRM tools, third-party APIs, payment gateways, or marketing automation? We design WordPress sites that are ready for growth — easily integrable, scalable, and future-proof, no matter how your business evolves.",
+            "isLast": true
+        }
+    ],
+    "woocommerce_kadders_accordion": [
+        {
+            "title": "More Than Just WooCommerce Development",
+            "content": "At Kadders, we don't just set up your WooCommerce store — we engineer an eCommerce experience that's fast, secure, and conversion-focused. Our team combines deep technical know-how with creative design skills to ensure your store not only works flawlessly but also resonates with your brand identity. From custom themes to complex integrations, every feature is built for performance, scalability, and ease of management.",
+            "isLast": false
+        },
+        {
+            "title": "What Makes Us Different",
+            "content": "While many agencies offer WooCommerce development, Kadders brings a product-first mindset. We focus on your business goals, ensuring every design and functionality choice supports growth and efficiency. Our developers are WooCommerce specialists who understand the nuances of speed optimization, SEO-friendly architecture, and intuitive UI design. You'll get a partner who communicates clearly, delivers on time, and supports you well beyond launch.",
+            "isLast": false
+        },
+        {
+            "title": "Custom Solutions, Zero Templates",
+            "content": "Your store is unique — your WooCommerce build should be too. At Kadders, we don't rely on cookie-cutter templates; we craft each project to fit your specific product catalog, customer journey, and brand story. Whether you need multi-vendor capabilities, subscription systems, or advanced analytics, we make sure every detail is aligned with your business objectives.",
+            "isLast": false
+        },
+        {
+            "title": "Connecting Your Store to the Tools You Love",
+            "content": "We integrate your WooCommerce store with payment gateways, CRM systems, inventory tools, and marketing platforms to create a seamless backend that works as hard as your frontend. From syncing with accounting software to setting up automation workflows, we ensure your store operates efficiently without tech headaches.",
+            "isLast": false
+        },
+        {
+            "title": "We're With You After Launch",
+            "content": "Your WooCommerce store's journey doesn't end on launch day. We provide continuous support, performance monitoring, and regular updates to keep your store secure, fast, and ahead of the competition. We help you adapt to market changes, roll out new features, and maximize ROI over the long term.",
+            "isLast": true
+        }
+    ],
+    "techsections": [
+        {
+            "title": "Frontend Development",
+            "desc": "Our frontend expertise ensures that your applications are fast, responsive, and user-friendly. We work with modern frameworks and libraries like React.js, Angular, Vue.js, and Next.js, along with core web technologies such as HTML5, CSS3, and JavaScript. This allows us to build intuitive interfaces, smooth interactions, and visually engaging experiences that enhance user satisfaction and brand credibility.",
+            "tech": "frontend"
+        },
+        {
+            "title": "Backend Development",
+            "desc": "A strong backend powers every successful digital product. At Kadders, we specialize in robust frameworks and languages such as Node.js, Python, PHP, Java, .NET, Laravel, and Express.js. Our backend development focuses on security, scalability, and efficiency, ensuring that your application can handle complex logic, integrations, and heavy traffic with ease.",
+            "tech": "backend"
+        },
+        {
+            "title": "Mobile App Development",
+            "desc": "We design and build mobile applications that deliver seamless performance across devices. Whether it's Flutter and React Native for cross-platform solutions or Swift and Kotlin for native iOS and Android apps, we focus on speed, usability, and reliability. The result is mobile apps that connect with users, strengthen engagement, and grow your business.",
+            "tech": "backend"
+        },
+        {
+            "title": "E-commerce Platforms",
+            "desc": "Your online store should be fast, secure, and conversion-driven. Our team works with leading e-commerce platforms such as WooCommerce, Shopify, Magento, and OpenCart to create tailored solutions. From smooth product browsing to secure checkout, we ensure your store delivers an exceptional shopping experience while supporting growth and scalability.",
+            "tech": "ecomm"
+        },
+        {
+            "title": "CMS & Web Platforms",
+            "desc": "Content management is at the heart of every modern website. With platforms like WordPress, Drupal, Joomla, and Headless CMS solutions, we build flexible, customizable websites that are easy to update and scale. Whether you need a corporate website, a publishing platform, or a dynamic web portal, our CMS expertise ensures long-term value.",
+            "tech": "cms"
+        },
+        {
+            "title": "Databases",
+            "desc": "Reliable databases are key to storing, managing, and retrieving information efficiently. We work with both relational and non-relational databases, including MySQL, PostgreSQL, MongoDB, Firebase, and Oracle. Our database solutions are optimized for performance, scalability, and security, ensuring that your applications run smoothly at any scale.",
+            "tech": "dbms"
+        },
+        {
+            "title": "Cloud & DevOps",
+            "desc": "Modern businesses rely on agility and scalability. Our Cloud and DevOps services leverage AWS, Google Cloud, Microsoft Azure, Docker, Kubernetes, and CI/CD pipelines to streamline deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
+            "tech": "cloud"
         }
     ]
 }

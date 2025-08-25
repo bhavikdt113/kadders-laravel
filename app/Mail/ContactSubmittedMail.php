@@ -32,7 +32,7 @@ class ContactSubmittedMail extends Mailable
     public function build()
     {
         return $this->subject('Thanks for contacting us')
-            ->view('emails.contact_submitted')
+            ->view('frontend.emails.contact_submitted')
             ->with('data', $this->contactData);
     }
 }

@@ -1,14 +1,14 @@
 import React, { useRef, useState, useEffect } from "react";
-import { MinusIcon } from "../../../../common/icons/MinusIcon";
-import { PlusIcon } from "../../../../common/icons/PlusIcon";
-import BadgeWhite from "../../../../common/badges/BadgeWhite";
-import { useArrayTranslation } from "../../../../useArrayTranslation";
+import { MinusIcon } from "./icons/MinusIcon";
+import { PlusIcon } from "./icons/PlusIcon";
+import BadgeWhite from "./badges/BadgeWhite";
+import { useArrayTranslation } from "../useArrayTranslation";
 
-export const FaqSection = () => {
-    const faqs = useArrayTranslation("faqs");
-    const badgeTitle = useArrayTranslation("faq_badge");
-    const heading = useArrayTranslation("faq_heading");
-    const description = useArrayTranslation("faq_desc");
+export const FaqSection = ({ faqPage }) => {
+    const faqs = useArrayTranslation(`${faqPage}_faqs`);
+    const badgeTitle = useArrayTranslation(`${faqPage}_faq_badge`);
+    const heading = useArrayTranslation(`${faqPage}_faq_heading`);
+    const description = useArrayTranslation(`${faqPage}_faq_desc`);
 
     const [activeIndex, setActiveIndex] = useState(0);
     const contentRefs = useRef([]);

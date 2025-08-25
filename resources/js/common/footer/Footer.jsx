@@ -2,13 +2,13 @@ import { KaddersDarkLogo } from '../logo/KaddersDarkLogo';
 import { NewsletterSubscription } from './NewsletterSubscription';
 import { FooterNavColumn } from './FooterNavColumn';
 import { FooterBottom } from './FooterBottom';
-import { FacebookIcon } from '../icons/FacebookIcon';
-import { TwitterIcon } from '../icons/TwitterIcon';
-import { LinkedInIcon } from '../icons/LinkedInIcon';
-import { InstaIcon } from '../icons/InstaIcon';
 import { useArrayTranslation } from '../../useArrayTranslation';
-import { YouTubeIcon } from '../icons/YouTubeIcon';
 import { GoogleReCaptchaProvider } from 'react-google-recaptcha-v3';
+import { InstaColorIcon } from '../icons/InstaColorIcon';
+import { FacebookColorIcon } from '../icons/FacebookColorIcon';
+import { YouTubeColorIcon } from '../icons/YouTubeColorIcon';
+import { TwitterColorIcon } from '../icons/TwitterColorIcon';
+import { LinkedInColorIcon } from '../icons/LinkedInColorIcon';
 
 export const Footer = () => {
     const companyLinks = useArrayTranslation("company_links");
@@ -43,19 +43,19 @@ export const Footer = () => {
                         <div className="self-stretch justify-start text-sky-500 text-xs font-medium font-['Mona_Sans'] uppercase leading-none tracking-wide">Social</div>
                         <div className="self-stretch h-5 inline-flex justify-between items-center gap-6">
                             <a href={instaLink} target="_blank" title="Instagram">
-                                <InstaIcon height="20" width="21" />
+                                <InstaColorIcon height="20" width="21" />
                             </a>
                             <a href={fbLink} target="_blank" title="Facebook">
-                                <FacebookIcon height="20" width="21" />
+                                <FacebookColorIcon height="20" width="21" />
                             </a>
                             <a href={youtubeLink} target="_blank" title="YouTube">
-                                <YouTubeIcon height="20" width="21" />
+                                <YouTubeColorIcon height="20" width="30" />
                             </a>
                             <a href={exLink} target="_blank" title="Twitter">
-                                <TwitterIcon height="20" width="21" />
+                                <TwitterColorIcon height="20" width="21" />
                             </a>
                             <a href={linkedinLink} target="_blank" title="LinkedIn">
-                                <LinkedInIcon height="20" width="21" />
+                                <LinkedInColorIcon height="20" width="21" />
                             </a>
                         </div>
                     </div>

@@ -21,4 +21,34 @@ class AppController extends Controller
     {
         return view('landing');
     }
+
+    /**
+     * technologies
+     *
+     * @return View
+     */
+    public function technologies(): View
+    {
+        return view('frontend.technologies');
+    }
+
+    /**
+     * privacyPolicy
+     *
+     * @return View
+     */
+    public function privacyPolicy(): View
+    {
+        return view('frontend.privacy_policy');
+    }
+
+    /**
+     * terms
+     *
+     * @return View
+     */
+    public function terms(): View
+    {
+        return view('frontend.terms');
+    }
 }

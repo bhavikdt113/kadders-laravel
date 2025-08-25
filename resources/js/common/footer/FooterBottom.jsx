@@ -12,13 +12,13 @@ export const FooterBottom = () => {
             </p>
             <div className="flex relative gap-6 items-start max-sm:w-full max-sm:flex-row max-sm:justify-between max-sm:gap-3 max-sm:items-center" role="navigation" aria-label="Legal links">
                 <a
-                    href="#"
+                    href="/privacy-policy"
                     className="relative text-xs font-medium tracking-normal text-white hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:underline transition-colors"
                 >
                     Privacy Policy
                 </a>
                 <a
-                    href="#"
+                    href="/terms"
                     className="relative text-xs font-medium tracking-normal text-white hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:underline transition-colors"
                 >
                     Term of Use

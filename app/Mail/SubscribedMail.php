@@ -26,7 +26,7 @@ class SubscribedMail extends Mailable
     public function build()
     {
         return $this->subject('Thanks for subscribing')
-            ->view('emails.subscribed')
+            ->view('frontend.emails.subscribed')
             ->with('email', $this->email);
     }
 }

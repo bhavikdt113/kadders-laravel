@@ -9,4 +9,5 @@ Route::middleware(['throttle:60,1'])->group(function () {
 
     Route::post('/contact-us', [ApiController::class, 'contactSubmit'])->name('contact-submit');
     Route::post('/subscribe', [ApiController::class, 'subscribe'])->name('subscribe');
+    Route::post('/free-quote', [ApiController::class, 'freeQuoteSubmit'])->name('free-quote');
 });

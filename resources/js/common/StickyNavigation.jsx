@@ -2,37 +2,12 @@ import React, { useEffect, useRef, useState, useCallback } from "react";
 import { ArrowUpCenter } from "./icons/ArrowUpCenter";
 import { SmallLogo } from "./logo/SmallLogo";
 import { PrimaryButton } from "./PrimaryButton";
+import { useArrayTranslation } from "../useArrayTranslation";
 
 const StickyNavigation = () => {
     const [isHeaderVisible, setIsHeaderVisible] = useState(true);
     const [isFooterVisible, setIsFooterVisible] = useState(false);
-    const menuItems = [
-        {
-            title: "Services",
-            href: "#",
-            hasChilds: true,
-        },
-        {
-            title: "Technologies",
-            href: "#",
-            hasChilds: false,
-        },
-        {
-            title: "Blog",
-            href: "#",
-            hasChilds: false,
-        },
-        {
-            title: "Contact Us",
-            href: "#",
-            hasChilds: false,
-        },
-        {
-            title: "About Us",
-            href: "#",
-            hasChilds: false,
-        },
-    ];
+    const menuItems = useArrayTranslation("top_level_menu");
 
     useEffect(() => {
         const header = document.querySelector("header");
@@ -77,7 +52,7 @@ const StickyNavigation = () => {
                 }`}
         >
             <div className="p-5 bg-white rounded-[20px] shadow-[0px_0px_0px_7px_rgba(0,0,0,0.08)] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.25)] flex justify-start items-center gap-4 overflow-hidden">
-                <a href="#">
+                <a href="/">
                     <SmallLogo height={20} width={20} />
                 </a>
 
@@ -85,7 +60,7 @@ const StickyNavigation = () => {
                     {menuItems.map((menu, idx) => (
                         <a
                             key={idx}
-                            href={menu.href}
+                            href={menu.url}
                             onClick={
                                 menu.hasChilds
                                     ? (e) => {

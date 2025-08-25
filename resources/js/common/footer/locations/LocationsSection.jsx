@@ -17,6 +17,7 @@ const LocationsSection = () => {
                     flagSrc={location.flagSrc}
                     address={location.address}
                     phone={location.phone}
+                    salesEmail={location.salesEmail}
                     isLast={index === locations.length - 1}
                 />
             ))}
