@@ -22,6 +22,7 @@ import PrivacyHeaderComponent from "./layouts/PrivacyHeaderComponent";
 import PrivacyServiceComponent from "./layouts/PrivacyServiceComponent";
 import TermsServiceComponent from "./layouts/TermsServiceComponent";
 import TechnologiesComponent from "./layouts/TechnologiesComponent";
+import NotFoundComponent from "./layouts/NotFoundComponent";
 
 // Mount helper
 const mountIfExists = (el, Component) => {
@@ -54,6 +55,7 @@ const PrivacyHeaderElement = document.getElementById("privacy-header");
 const PrivacyServiceElement = document.getElementById("privacy");
 const TermsServiceElement = document.getElementById("terms");
 const TechnologiesElement = document.getElementById("technologies");
+const NotFoundElement = document.getElementById("notfound");
 
 // Mount components
 mountIfExists(headerElement, HeaderComponent);
@@ -72,3 +74,4 @@ mountIfExists(PrivacyHeaderElement, PrivacyHeaderComponent);
 mountIfExists(PrivacyServiceElement, PrivacyServiceComponent);
 mountIfExists(TermsServiceElement, TermsServiceComponent);
 mountIfExists(TechnologiesElement, TechnologiesComponent);
+mountIfExists(NotFoundElement, NotFoundComponent);

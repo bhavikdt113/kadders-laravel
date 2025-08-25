@@ -624,23 +624,28 @@
         {
             "title": "Services",
             "hasMega": true,
-            "megaKey": "services"
+            "megaKey": "services",
+            "hasChilds": true
         },
         {
             "title": "Technologies",
-            "url": "/technologies"
+            "url": "/technologies",
+            "hasChilds": false
         },
         {
             "title": "Blog",
-            "url": "#blog"
+            "url": "#blog",
+            "hasChilds": false
         },
         {
             "title": "Contact Us",
-            "url": "#contact-us"
+            "url": "#contact-us",
+            "hasChilds": false
         },
         {
             "title": "About Us",
-            "url": "#about-us"
+            "url": "#about-us",
+            "hasChilds": false
         }
     ],
     "why_shopify": "Why Shopify",

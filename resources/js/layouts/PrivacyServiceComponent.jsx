@@ -1,144 +1,189 @@
+import BadgeWhite from "../common/badges/BadgeWhite";
+import H1Tag from "../common/H1Tag";
+import H2Tag from "../common/H2Tag";
+import OrderedList from "../common/OrderedList";
+import PTag from "../common/PTag";
 import StickyNavigation from "../common/StickyNavigation";
+import TitleTag from "../common/TitleTag";
 
 export default function PrivacyServiceComponent() {
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
 
-            <div>
-                <div className="w-full self-stretch px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
-                    <div className="self-stretch flex flex-col justify-start items-center gap-4">
-                        <div className="size- px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
-                            <div className="text-center justify-start text-neutral-500 text-sm font-semibold font-['Mona_Sans'] uppercase leading-tight tracking-widest">Privacy and Policy</div>
+            <div className="w-full self-stretch px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+                <div className="self-stretch flex flex-col justify-start items-center gap-4">
+                    <BadgeWhite badgeTitle="Privacy Policy" />
+                    <TitleTag title="Kadders Privacy Policy" />
+                </div>
+            </div>
+
+            <div className="w-full self-stretch px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+                <div className="self-stretch px-62 flex flex-col justify-start items-center gap-4">
+                    <div className="self-stretch justify-end text-neutral-400 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Last Updated: 11/08/2025</div>
+
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Information We Collect" orderNumber={1} />
+
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <H2Tag title="Personal Information" orderNumber={1} />
+                            <PTag title="We may collect personal information such as:" />
+
+                            <OrderedList items={[
+                                "Name",
+                                "Contact information (email address, phone number, mailing address)",
+                                "IP address",
+                                "Product and service selections",
+                                "Other information identifying you"
+                            ]} />
+
+                            <PTag title="By providing your mobile number on our website, you agree to receive communications by text messages and voice calls regarding your inquiry." />
+                            <OrderedList items={[
+                                "You may opt out by replying STOP",
+                                "You may request more information by replying HELP",
+                                "Message frequency may vary; message and data rates may apply",
+                                "We do not sell, share, or distribute your mobile number to third parties",
+                                "Your mobile number will be used solely for customer support and service-related communications",
+                                "Text messaging originator opt-in data and consent will never be shared with third parties"
+                            ]} />
+
+                            <PTag title="We may collect personal information at various points, including but not limited to:" />
+                            <OrderedList items={[
+                                "When you communicate with us as a customer or prospective customer",
+                                "When you visit our website or use our platform",
+                                "When you register as an end-user of our products or services",
+                                "When you submit forms such as “Contact Us” or “Let's Talk” or “Get a quote” to get in touch with our experts"
+                            ]} />
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <H2Tag title="Non-Personal Information" orderNumber={2} />
+                            <PTag title="We may collect non-personal information such as:" />
+
+                            <OrderedList items={[
+                                "Browser type",
+                                "Device type",
+                                "Technical details like operating system and internet service provider",
+                                "Website usage data (via tools such as Google Analytics)"
+                            ]} />
+
+                            <PTag title="This information helps us analyze trends and improve our services." />
+                        </div>
+                    </div>
+
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Cookies" orderNumber={2} />
+
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <H2Tag title="What Are Cookies?" orderNumber={1} />
+
+                            <PTag title="Cookies are small text files stored on your device to perform various functions, such as remembering your preferences and enhancing your browsing experience." />
                         </div>
 
-                        <div>
-                            <div className="container mx-auto px-4 py-8">
-                                <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <H2Tag title="How We Use Cookies" orderNumber={2} />
 
-                                <p className="mb-4">
-                                    This privacy policy sets out how our website uses and protects any information that you give us when you use
-                                    this
-                                    website.
-                                </p>
+                            <PTag title="We use cookies to:" />
 
-                                <h2 className="text-2xl font-bold mb-2">Information We Collect</h2>
+                            <OrderedList items={[
+                                "Personalize your",
+                                "Experience",
+                                "Understand website usage",
+                                "Improve content and offerings"
+                            ]} />
 
-                                <p className="mb-4">
-                                    We may collect the following information:
-                                </p>
+                            <PTag title="We do not collect personally identifiable information through cookies. Some cookies are managed by third-party services, including Google Analytics, LinkedIn, X, Facebook, Hubspot, hrefs, and Microsoft Clarity, to help us understand how visitors interact with our site." />
 
-                                <ul className="list-disc list-inside mb-4">
-                                    <li>Your name and contact information</li>
-                                    <li>Demographic information</li>
-                                    <li>Other information relevant to customer surveys and/or offers</li>
+                            <PTag title="Types of cookies we may use:" />
+
+                            <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
+                                <ul className="self-stretch justify-end text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight pl-5">
+                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Required Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Necessary for site functionality</span></li>
+                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Analytics Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Track traffic sources and user behavior</span></li>
+                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Performance Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Monitor speed, responsiveness, and technical issues</span></li>
+                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Targeting Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Enable personalized advertising (opt-out available)</span></li>
                                 </ul>
+                            </div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <H2Tag title="Managing Cookies" orderNumber={3} />
 
-                                <h2 className="text-2xl font-bold mb-2">How We Use the Information</h2>
+                            <PTag title="You can manage your cookie preferences through the 'Manage Cookie Preference' option via the cookie icon on our site. You may also configure your browser to block or accept cookies. However, disabling cookies may limit certain features." />
+                        </div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Disclosing Your Information" orderNumber={3} />
+                        <PTag title="We do not disclose your personal information to third parties except in the following circumstances:" />
 
-                                <p className="mb-4">
-                                    We require this information to understand your needs and provide you with a better service, and in
-                                    particular
-                                    for
-                                    the following reasons:
-                                </p>
+                        <OrderedList items={[
+                            "If required by law or legal process",
+                            "To prevent or reduce fraud risks",
+                            "In connection with the sale, transfer, or reorganization of our business (with safeguards in place)",
+                            "With trusted business partners, affiliates, and advertisers in aggregate form that does not personally identify you"
+                        ]} />
+                    </div>
 
-                                <ul className="list-disc list-inside mb-4">
-                                    <li>Internal record keeping</li>
-                                    <li>Improving our products and services</li>
-                                    <li>Sending promotional emails about new products, special offers, or other information which we think you
-                                        may
-                                        find
-                                        interesting</li>
-                                    <li>From time to time, we may also use your information to contact you for market research purposes. We may
-                                        contact
-                                        you by email, phone, or mail. We may use the information to customize the website according to your
-                                        interests.</li>
-                                </ul>
+                    <PTag title="We do not sell, trade, or rent personal information to others." />
 
-                                <h2 className="text-2xl font-bold mb-2">Security</h2>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Security" orderNumber={4} />
+                        <PTag title="We use reasonable administrative, technical, and physical safeguards to protect your information from unauthorized access, use, loss, or destruction. Data is stored on secure servers managed by Kadders or its authorized service providers." />
 
-                                <p className="mb-4">
-                                    We are committed to ensuring that your information is secure. In order to prevent unauthorized access or
-                                    disclosure,
-                                    we have put in place suitable physical, electronic, and managerial procedures to safeguard and secure the
-                                    information we collect online.
-                                </p>
+                        <PTag title="However, please note that unencrypted data transmitted over the internet may be intercepted by third parties. Use discretion when sharing sensitive information online." />
+                    </div>
 
-                                <h2 className="text-2xl font-bold mb-2">Cookies</h2>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Links to Third-Party Websites" orderNumber={5} />
+                        <PTag title="Our website may contain links to third-party sites. Kadders is not responsible for their privacy practices, content, or policies" />
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Access to Your Personal Information" orderNumber={6} />
 
-                                <p className="mb-4">
-                                    A cookie is a small file that asks permission to be placed on your computer's hard drive. Once you agree,
-                                    the
-                                    file
-                                    is added, and the cookie helps analyze web traffic or lets you know when you visit a particular site.
-                                    Cookies
-                                    allow
-                                    web applications to respond to you as an individual. The web application can tailor its operations to your
-                                    needs,
-                                    likes, and dislikes by gathering and remembering information about your preferences.
-                                </p>
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
+                                <div className="self-stretch justify-end">
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">You may request access, updates, or deletion of your personal information by contacting us at </span>
+                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">. We will make reasonable efforts to delete such data, though complete or immediate removal cannot be guaranteed.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Authenticity of Information" orderNumber={7} />
+                        <PTag title="You are responsible for the accuracy and authenticity of the information you provide. Kadders is not liable for false or misleading information submitted by you." />
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Children's Privacy" orderNumber={8} />
+                        <PTag title="Our services are intended for business and professional users. We do not knowingly collect personal information from children under the age of 13." />
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Grievance Redressal" orderNumber={9} />
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
+                                <div className="self-stretch justify-end">
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">For concerns or grievances regarding personal information, contact us at </span>
+                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">. We will address issues promptly.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Changes to This Privacy Policy" orderNumber={10} />
+                        <PTag title="Kadders reserves the right to update this Privacy Policy at any time without prior notice. Changes will be reflected with an updated “Last Updated” date. Continued use of our website after changes signifies your acceptance of the updated terms." />
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Contact Us" orderNumber={11} />
 
-                                <p className="mb-4">
-                                    Overall, cookies help us provide you with a better website by enabling us to monitor which pages you find
-                                    useful
-                                    and which you do not. A cookie in no way gives us access to your computer or any information about you,
-                                    other
-                                    than
-                                    the data you choose to share with us.
-                                </p>
-
-                                <h2 className="text-2xl font-bold mb-2">Links to Other Websites</h2>
-
-                                <p className="mb-4">
-                                    Our website may contain links to other websites of interest. However, once you have used these links to
-                                    leave
-                                    our
-                                    site, you should note that we do not have any control over that other website. Therefore, we cannot be
-                                    responsible
-                                    for the protection and privacy of any information which you provide whilst visiting such sites and such
-                                    sites
-                                    are
-                                    not governed by this privacy statement. You should exercise caution and look at the privacy statement
-                                    applicable
-                                    to
-                                    the website in question.
-                                </p>
-
-                                <h2 className="text-2xl font-bold mb-2">Controlling Your Personal Information</h2>
-
-                                <p className="mb-4">
-                                    You may choose to restrict the collection or use of your personal information in the following ways:
-                                </p>
-
-                                <ul className="list-disc list-inside mb-4">
-                                    <li>If you have previously agreed to us using your personal information for direct marketing purposes, you
-                                        may
-                                        change your mind at any time by writing to or emailing us at [email protected]</li>
-                                    <li>We will not sell, distribute, or lease your personal information to third parties unless we have your
-                                        permission
-                                        or are required by law to do so. We may use your personal information to send you promotional
-                                        information
-                                        about
-                                        third parties which we think you may find interesting if you tell us that you wish this to happen.</li>
-                                    <li>You may request details of personal information which we hold about you. If you would like a copy of the
-                                        information held on you, please write to [Your Company Name, Address, City, State, Zip Code] or email
-                                        [email protected]</li>
-                                    <li>If you believe that any information we are holding on you is incorrect or incomplete, please write to or
-                                        email
-                                        us as soon as possible at the above address. We will promptly correct any information found to be
-                                        incorrect.
-                                    </li>
-                                </ul>
-
-                                <p className="mb-4">
-                                    This privacy policy is subject to change without notice.
-                                </p>
+                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
+                            <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
+                                <div className="self-stretch justify-end text-neutral-950 text-xl font-normal font-['Mona_Sans'] leading-7">Kadders</div>
+                                <div className="self-stretch justify-end"><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 (512) 200-8418 <br /></span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">hello@kadders.com</span></div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div >
+        </div>
     )
 }
