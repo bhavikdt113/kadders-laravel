@@ -6,12 +6,14 @@ import JourneySection from "../frontend/components/services/shopify/journey/Jour
 import WhyKaddersSection from "../frontend/components/services/shopify/kadders/WhyKaddersSection";
 import { ProcessSection } from "../frontend/components/services/shopify/process/ProcessSection";
 import WhySections from "../frontend/components/services/shopify/why/WhySections";
-import Navigation from "../common/Navigation";
+import StickyMobileNavigation from "../common/StickyMobileNavigation";
 
 export default function ShopifyServiceComponent() {
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
+            <StickyMobileNavigation />
+
             <div>
                 <WhySections />
             </div>

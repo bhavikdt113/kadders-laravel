@@ -51,4 +51,14 @@ class AppController extends Controller
     {
         return view('frontend.terms');
     }
+
+    /**
+     * terms
+     *
+     * @return View
+     */
+    public function pricing(): View
+    {
+        return view('frontend.engagement-models');
+    }
 }

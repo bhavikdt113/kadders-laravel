@@ -250,7 +250,7 @@
                 "Budget control is top priority"
             ],
             "isRecommended": false,
-            "href": "#"
+            "href": "/pricing"
         },
         {
             "title": "Time & Material",
@@ -262,7 +262,7 @@
                 "Budget control is top priority"
             ],
             "isRecommended": true,
-            "href": "#"
+            "href": "/pricing"
         },
         {
             "title": "Dedicated Team Model",
@@ -274,7 +274,7 @@
                 "Budget control is top priority"
             ],
             "isRecommended": false,
-            "href": "#"
+            "href": "/pricing"
         }
     ],
     "processes_badge": "Our Process",

@@ -10,11 +10,14 @@ import WhyChooseUs from "../frontend/components/homepage/why/WhyChooseUs";
 import { BlogsSection } from "../frontend/components/homepage/blogs/BlogsSection";
 import StickyNavigation from "../common/StickyNavigation";
 import FaqSection from "../common/FaqSection";
+import StickyMobileNavigation from "../common/StickyMobileNavigation";
 
 export default function AppComponent() {
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
+            <StickyMobileNavigation />
+
             <div>
                 <AboutSection />
             </div>
