@@ -21,7 +21,7 @@ export const FooterBottom = () => {
                     href="/terms"
                     className="relative text-xs font-medium tracking-normal text-white hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:underline transition-colors"
                 >
-                    Term of Use
+                    Terms of Use
                 </a>
             </div>
         </section>
