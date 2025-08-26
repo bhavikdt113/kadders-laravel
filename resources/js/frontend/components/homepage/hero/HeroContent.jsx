@@ -1,5 +1,6 @@
 "use client";
 import { BadgeTransparent } from "../../../../common/badges/BadgeTransparent";
+import { PrimaryBigButton } from "../../../../common/PrimaryBigButton";
 import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 function HeroContent({ title, description }) {
@@ -17,11 +18,8 @@ function HeroContent({ title, description }) {
                 </div>
                 <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-[30px] max-sm:text-md max-sm:leading-[22px]">{description}</div>
             </div>
-            <a href="#">
-                <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-size="btn_lg" data-state="Default" data-veriant="Default" className="px-8 py-5 bg-sky-500 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] inline-flex justify-center items-center gap-2 overflow-hidden">
-                    <div className="justify-start text-white text-lg font-semibold font-['Mona_Sans'] leading-snug">{contactUsToday}</div>
-                </div>
-            </a>
+
+            <PrimaryBigButton href="#" title="Contact Us Today" />
         </div>
     );
 }

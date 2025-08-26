@@ -5,7 +5,7 @@ function ShopifyContentSection() {
     const badgeTitle = useArrayTranslation("why_shopify");
 
     return (
-        <div className="flex flex-col flex-1 shrink justify-center self-stretch pr-20 my-auto basis-0 min-w-60 max-md:max-w-[80%]">
+        <div className="w-full flex flex-col flex-1 shrink justify-center self-stretch md:pr-20 my-auto basis-0 min-w-60 md:max-w-[80%]">
             <div className="flex flex-col w-full md:max-w-[80%]">
                 <div className="flex relative flex-col gap-2 items-start self-stretch pr-14 flex-[1_0_0] max-md:pr-0">
                     <BadgeWhite badgeTitle={badgeTitle} />
@@ -15,7 +15,7 @@ function ShopifyContentSection() {
                 </h1>
             </div>
 
-            <div className="mt-6 text-2xl leading-8 text-neutral-500">
+            <div className="mt-6 text-lg md:text-2xl leading-8 text-neutral-500">
                 <p>
                     We don't just design Shopify stores — we create high-converting,
                     scalable eCommerce experiences that light up that long-term growth

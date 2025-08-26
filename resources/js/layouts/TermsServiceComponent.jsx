@@ -1,8 +1,8 @@
 import BadgeWhite from "../common/badges/BadgeWhite";
 import H1Tag from "../common/H1Tag";
-import H2Tag from "../common/H2Tag";
 import OrderedList from "../common/OrderedList";
 import PTag from "../common/PTag";
+import StickyMobileNavigation from "../common/StickyMobileNavigation";
 import StickyNavigation from "../common/StickyNavigation";
 import TitleTag from "../common/TitleTag";
 
@@ -10,175 +10,130 @@ export default function TermsServiceComponent() {
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
+            <StickyMobileNavigation />
 
-            <div className="w-full self-stretch px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+            <div className="w-full px-10 md:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
                 <div className="self-stretch flex flex-col justify-start items-center gap-4">
                     <BadgeWhite badgeTitle="Terms Of Service" />
                     <TitleTag title="Kadders Terms Of Service" />
                 </div>
             </div>
 
-            <div className="w-full self-stretch px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
-                <div className="self-stretch px-62 flex flex-col justify-start items-center gap-4">
+            <div className="w-full md:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+                <div className="px-10 md:px-62 flex flex-col justify-start items-center gap-4">
                     <div className="self-stretch justify-end text-neutral-400 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Last Updated: 11/08/2025</div>
 
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Information We Collect" orderNumber={1} />
+                        <H1Tag title="Acceptance of Terms" orderNumber={1} />
 
-                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
-                            <H2Tag title="Personal Information" orderNumber={1} />
-                            <PTag title="We may collect personal information such as:" />
-
-                            <OrderedList items={[
-                                "Name",
-                                "Contact information (email address, phone number, mailing address)",
-                                "IP address",
-                                "Product and service selections",
-                                "Other information identifying you"
-                            ]} />
-
-                            <PTag title="By providing your mobile number on our website, you agree to receive communications by text messages and voice calls regarding your inquiry." />
-                            <OrderedList items={[
-                                "You may opt out by replying STOP",
-                                "You may request more information by replying HELP",
-                                "Message frequency may vary; message and data rates may apply",
-                                "We do not sell, share, or distribute your mobile number to third parties",
-                                "Your mobile number will be used solely for customer support and service-related communications",
-                                "Text messaging originator opt-in data and consent will never be shared with third parties"
-                            ]} />
-
-                            <PTag title="We may collect personal information at various points, including but not limited to:" />
-                            <OrderedList items={[
-                                "When you communicate with us as a customer or prospective customer",
-                                "When you visit our website or use our platform",
-                                "When you register as an end-user of our products or services",
-                                "When you submit forms such as “Contact Us” or “Let's Talk” or “Get a quote” to get in touch with our experts"
-                            ]} />
-                        </div>
-                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
-                            <H2Tag title="Non-Personal Information" orderNumber={2} />
-                            <PTag title="We may collect non-personal information such as:" />
-
-                            <OrderedList items={[
-                                "Browser type",
-                                "Device type",
-                                "Technical details like operating system and internet service provider",
-                                "Website usage data (via tools such as Google Analytics)"
-                            ]} />
-
-                            <PTag title="This information helps us analyze trends and improve our services." />
-                        </div>
+                        <PTag title="By accessing or using Kadders' website and services, you agree to be bound by these Terms of Service (“Terms”). If you do not agree, please do not use our services. You confirm that you are at least 18 years old or have the legal authority to enter into this agreement on behalf of a business entity." />
                     </div>
 
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Cookies" orderNumber={2} />
-
-                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
-                            <H2Tag title="What Are Cookies?" orderNumber={1} />
-
-                            <PTag title="Cookies are small text files stored on your device to perform various functions, such as remembering your preferences and enhancing your browsing experience." />
-                        </div>
-
-                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
-                            <H2Tag title="How We Use Cookies" orderNumber={2} />
-
-                            <PTag title="We use cookies to:" />
-
-                            <OrderedList items={[
-                                "Personalize your",
-                                "Experience",
-                                "Understand website usage",
-                                "Improve content and offerings"
-                            ]} />
-
-                            <PTag title="We do not collect personally identifiable information through cookies. Some cookies are managed by third-party services, including Google Analytics, LinkedIn, X, Facebook, Hubspot, hrefs, and Microsoft Clarity, to help us understand how visitors interact with our site." />
-
-                            <PTag title="Types of cookies we may use:" />
-
-                            <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
-                                <ul className="self-stretch justify-end text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight pl-5">
-                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Required Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Necessary for site functionality</span></li>
-                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Analytics Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Track traffic sources and user behavior</span></li>
-                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Performance Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Monitor speed, responsiveness, and technical issues</span></li>
-                                    <li className="list-disc"><span class="text-zinc-900 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Targeting Cookies</span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight"> - Enable personalized advertising (opt-out available)</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
-                            <H2Tag title="Managing Cookies" orderNumber={3} />
-
-                            <PTag title="You can manage your cookie preferences through the 'Manage Cookie Preference' option via the cookie icon on our site. You may also configure your browser to block or accept cookies. However, disabling cookies may limit certain features." />
-                        </div>
-                    </div>
-                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Disclosing Your Information" orderNumber={3} />
-                        <PTag title="We do not disclose your personal information to third parties except in the following circumstances:" />
-
+                        <H1Tag title="Services Provided" orderNumber={2} />
+                        <PTag title="Kadders offers professional services in:" />
                         <OrderedList items={[
-                            "If required by law or legal process",
-                            "To prevent or reduce fraud risks",
-                            "In connection with the sale, transfer, or reorganization of our business (with safeguards in place)",
-                            "With trusted business partners, affiliates, and advertisers in aggregate form that does not personally identify you"
+                            "Web design and development",
+                            "SEO and digital marketing",
+                            "Branding and design services"
+                        ]} />
+                        <PTag title="The exact scope of services for a project will be defined in a written proposal or agreement between you and Kadders." />
+                    </div>
+
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Project Scope and Payments" orderNumber={3} />
+                        <OrderedList items={[
+                            "A detailed project scope, deliverables, and fees will be outlined in a written agreement before work begins.",
+                            "A deposit may be required prior to the start of a project.",
+                            "Payments are due according to the agreed schedule. Late payments may result in suspension of work and could incur additional charges.",
+                            "All invoices must be settled within the time frame stated on the invoice."
                         ]} />
                     </div>
 
-                    <PTag title="We do not sell, trade, or rent personal information to others." />
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Client Responsibilities" orderNumber={4} />
+                        <PTag title="To ensure timely delivery of services, you agree to:" />
+
+                        <OrderedList items={[
+                            "Provide accurate and complete information, materials, and approvals as required.",
+                            "Secure any necessary rights, licenses, or permissions for content you supply.",
+                            "Use Kadders' services only for lawful purposes.",
+                            "Not engage in activities such as reverse engineering, misuse of services, or distribution of harmful or illegal content."
+                        ]} />
+                    </div>
 
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Security" orderNumber={4} />
-                        <PTag title="We use reasonable administrative, technical, and physical safeguards to protect your information from unauthorized access, use, loss, or destruction. Data is stored on secure servers managed by Kadders or its authorized service providers." />
+                        <H1Tag title="Intellectual Property" orderNumber={5} />
 
-                        <PTag title="However, please note that unencrypted data transmitted over the internet may be intercepted by third parties. Use discretion when sharing sensitive information online." />
+                        <OrderedList items={[
+                            "Kadders retains ownership of all intellectual property created during the course of a project unless otherwise agreed in writing.",
+                            "Upon full payment, you are granted a non-exclusive license to use the final deliverables for their intended purpose.",
+                            "You retain ownership of all materials you provide to Kadders.",
+                            "You agree to indemnify Kadders from any claims related to content you supply."
+                        ]} />
                     </div>
 
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Links to Third-Party Websites" orderNumber={5} />
-                        <PTag title="Our website may contain links to third-party sites. Kadders is not responsible for their privacy practices, content, or policies" />
+                        <H1Tag title="Confidentiality" orderNumber={6} />
+                        <PTag title="Both parties agree to maintain the confidentiality of proprietary or non-public information shared during the course of the project. Such information may only be used to fulfill project obligations or as required by law." />
                     </div>
-                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Access to Your Personal Information" orderNumber={6} />
 
-                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
-                            <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
-                                <div className="self-stretch justify-end">
-                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">You may request access, updates, or deletion of your personal information by contacting us at </span>
-                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
-                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">. We will make reasonable efforts to delete such data, though complete or immediate removal cannot be guaranteed.</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Authenticity of Information" orderNumber={7} />
-                        <PTag title="You are responsible for the accuracy and authenticity of the information you provide. Kadders is not liable for false or misleading information submitted by you." />
+                        <H1Tag title="Warranties and Disclaimers" orderNumber={7} />
+                        <OrderedList items={[
+                            'Services are provided “as is” and “as available.”',
+                            "Kadders makes no guarantees of specific results, including but not limited to search engine rankings or traffic growth.",
+                            "No warranties are given regarding merchantability, fitness for a particular purpose, or non-infringement."
+                        ]} />
                     </div>
+
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Children's Privacy" orderNumber={8} />
-                        <PTag title="Our services are intended for business and professional users. We do not knowingly collect personal information from children under the age of 13." />
+                        <H1Tag title="Limitation of Liability" orderNumber={8} />
+                        <PTag title="To the fullest extent permitted by law:" />
+
+                        <OrderedList items={[
+                            "Kadders is not liable for indirect, incidental, or consequential damages, including loss of profits or business interruption.",
+                            "In no event will Kadders' total liability exceed the fees paid by you for the specific service giving rise to the claim."
+                        ]} />
                     </div>
+
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Grievance Redressal" orderNumber={9} />
-                        <div className="self-stretch flex flex-col justify-start items-start gap-3">
-                            <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
-                                <div className="self-stretch justify-end">
-                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">For concerns or grievances regarding personal information, contact us at </span>
-                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
-                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">. We will address issues promptly.</span>
-                                </div>
-                            </div>
-                        </div>
+                        <H1Tag title="Indemnification" orderNumber={9} />
+                        <PTag title="You agree to indemnify and hold harmless Kadders, its employees, and partners from any claims, damages, or expenses arising out of your use of the services or breach of these Terms." />
                     </div>
+
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Changes to This Privacy Policy" orderNumber={10} />
-                        <PTag title="Kadders reserves the right to update this Privacy Policy at any time without prior notice. Changes will be reflected with an updated “Last Updated” date. Continued use of our website after changes signifies your acceptance of the updated terms." />
+                        <H1Tag title="Termination" orderNumber={10} />
+
+                        <OrderedList items={[
+                            "Kadders reserves the right to suspend or terminate services if payments are overdue or if you breach these Terms.",
+                            "You may terminate your use of Kadders' services at any time by providing written notice.",
+                            "Upon termination, any outstanding fees become immediately due."
+                        ]} />
                     </div>
+
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <H1Tag title="Contact Us" orderNumber={11} />
+                        <H1Tag title="Governing Law" orderNumber={11} />
+                        <PTag title="These Terms are governed by the laws of India. Any disputes will be subject to the exclusive jurisdiction of the courts located in Ahmedabad, Gujarat." />
+                    </div>
+
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Changes to Terms" orderNumber={12} />
+                        <PTag title="Kadders may update these Terms from time to time. If significant changes are made, we will provide notice through our website or direct communication. Continued use of services after updates means you accept the revised Terms." />
+                    </div>
+
+                    <div className="self-stretch flex flex-col justify-start items-start gap-4">
+                        <H1Tag title="Contact Us" orderNumber={13} />
 
                         <div className="self-stretch flex flex-col justify-start items-start gap-3">
                             <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
                                 <div className="self-stretch justify-end text-neutral-950 text-xl font-normal font-['Mona_Sans'] leading-7">Kadders</div>
-                                <div className="self-stretch justify-end"><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 (512) 200-8418 <br /></span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">hello@kadders.com</span></div>
+                                <div className="self-stretch justify-end">
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span>
+                                    <a href="tel:+15122549606" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 512 254 9606<br /></a>
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span>
+                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                </div>
                             </div>
                         </div>
                     </div>

@@ -47,7 +47,7 @@ export const MobileMenu = ({ topLevelMenu, megaMenu, onClose }) => {
             ></div>
 
             <div
-                className={`w-full bg-white h-full p-4 overflow-y-auto transform transition-transform duration-300 ease-in-out ${isVisible ? "translate-x-0" : "translate-x-full"}`}
+                className={`w-full bg-white h-[60rem] p-4 overflow-y-auto transform transition-transform duration-300 ease-in-out ${isVisible ? "translate-x-0" : "translate-x-full"}`}
             >
                 <div className="flex justify-between items-center mb-6">
                     <a href="/">

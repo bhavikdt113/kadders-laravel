@@ -1,5 +1,8 @@
 @extends('layouts.front-main')
 
+@section('csrf', true)
+@section('recaptcha', true)
+
 @section('title')
     Terms
 @endsection

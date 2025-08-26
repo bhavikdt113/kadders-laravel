@@ -18,6 +18,9 @@ import WordpressServiceComponent from "./layouts/WordpressServiceComponent";
 import WoocommerceHeaderComponent from "./layouts/WoocommerceHeaderComponent";
 import WoocommerceServiceComponent from "./layouts/WoocommerceServiceComponent";
 
+import PricingHeaderComponent from "./layouts/PricingHeaderComponent";
+import PricingServiceComponent from "./layouts/PricingServiceComponent";
+
 import PrivacyHeaderComponent from "./layouts/PrivacyHeaderComponent";
 import PrivacyServiceComponent from "./layouts/PrivacyServiceComponent";
 import TermsServiceComponent from "./layouts/TermsServiceComponent";
@@ -51,6 +54,10 @@ const WordpressServiceElement = document.getElementById("services-wordpress");
 const WoocommerceHeaderElement = document.getElementById("woocommerce-header");
 const WoocommerceServiceElement = document.getElementById("services-woocommerce");
 
+// pricing
+const PricingHeaderElement = document.getElementById("pricing-header");
+const PricingServiceElement = document.getElementById("pricing");
+
 const PrivacyHeaderElement = document.getElementById("privacy-header");
 const PrivacyServiceElement = document.getElementById("privacy");
 const TermsServiceElement = document.getElementById("terms");
@@ -63,12 +70,17 @@ mountIfExists(rootElement, AppComponent);
 mountIfExists(loginElement, Login);
 mountIfExists(footerElement, FooterComponent);
 
+// services
 mountIfExists(ShopifyHeaderElement, ShopifyHeaderComponent);
 mountIfExists(ShopifyServiceElement, ShopifyServiceComponent);
 mountIfExists(WordpressHeaderElement, WordpressHeaderComponent);
 mountIfExists(WordpressServiceElement, WordpressServiceComponent);
 mountIfExists(WoocommerceHeaderElement, WoocommerceHeaderComponent);
 mountIfExists(WoocommerceServiceElement, WoocommerceServiceComponent);
+
+// pricing
+mountIfExists(PricingHeaderElement, PricingHeaderComponent);
+mountIfExists(PricingServiceElement, PricingServiceComponent);
 
 mountIfExists(PrivacyHeaderElement, PrivacyHeaderComponent);
 mountIfExists(PrivacyServiceElement, PrivacyServiceComponent);

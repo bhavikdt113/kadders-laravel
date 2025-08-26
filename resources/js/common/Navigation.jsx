@@ -64,7 +64,7 @@ function Navigation() {
     }, [mobileOpen]);
 
     return (
-        <header className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl z-10">
+        <div id="menu-header" className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl z-10">
             <div className="flex relative flex-col gap-3.5 items-start">
                 <a href="/" aria-label="Kadders">
                     <KaddersLogoWhite height="30" width="150" viewBox="0 0 210 30" />
@@ -214,7 +214,7 @@ function Navigation() {
                 </span>
             </a>
 
-            <div className="block md:hidden flex items-center sticky top-0 z-50 bg-neutral-50 px-2 py-1">
+            <div className="block md:hidden flex items-center top-0 z-50 bg-neutral-50 px-2 py-1">
                 <button
                     onClick={() => setMobileOpen((prev) => !prev)}
                     aria-label="Toggle mobile menu"
@@ -230,7 +230,7 @@ function Navigation() {
                     onClose={() => setMobileOpen(false)}
                 />
             )}
-        </header>
+        </div>
     );
 }
 

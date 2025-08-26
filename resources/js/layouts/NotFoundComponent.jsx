@@ -7,7 +7,7 @@ export default function NotFoundComponent() {
                 <div className="size- py-36 flex flex-col justify-start items-center gap-6">
                     <div className="size- flex flex-col justify-start items-start gap-4">
                         <div className="w-full text-center justify-start text-neutral-900 text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">Whoops! Page not found</div>
-                        <div className="w-full text-center justify-start text-neutral-500 text-xl font-normal font-['Mona_Sans'] leading-loose">The page you are looking for doesn’t exist or has been moved.</div>
+                        <div className="w-full text-center justify-start text-neutral-500 text-xl font-normal font-['Mona_Sans'] leading-loose">The page you are looking for doesn't exist or has been moved.</div>
                     </div>
 
                     <PrimaryBigButton title="Go Home" href="/" />

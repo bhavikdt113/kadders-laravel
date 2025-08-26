@@ -16,7 +16,7 @@ const LocationCard = ({
             role="region"
             aria-labelledby={`location-${country.toLowerCase()}`}
         >
-            <div className="flex flex-col justify-center items-center w-24 min-h-24">
+            <div className="flex flex-col justify-center items-center w-34 min-h-24">
                 <img
                     src={flagSrc}
                     alt={`${country} flag`}

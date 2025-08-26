@@ -7,8 +7,8 @@ export const TechSection = () => {
 
     return (
         <div>
-            <div className="w-full self-stretch px-72 py-20 inline-flex flex-col justify-start items-center gap-6">
-                <div className="self-stretch flex flex-col justify-start items-center gap-4">
+            <div className="w-full px-5 md:px-72 py-20 inline-flex flex-col justify-start items-center gap-6">
+                <div className="flex flex-col justify-start items-center gap-4">
                     <BadgeWhite badgeTitle="Technologies" />
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
                         <div className="self-stretch text-center justify-start text-neutral-900 text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">Technologies We <br />Work With</div>

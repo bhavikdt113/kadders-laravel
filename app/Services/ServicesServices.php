@@ -32,6 +32,6 @@ class ServicesServices
      */
     public function allServices(): array
     {
-        return $this->service->get()->toArray();
+        return $this->service->getOrderBy('listing_order', 'ASC')->toArray();
     }
 }

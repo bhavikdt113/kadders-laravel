@@ -12,14 +12,14 @@ export const ShopifyHeroSection = () => {
                         <DottedSection />
                         <Navigation />
 
-                        <div className="self-stretch px-14 inline-flex justify-start items-center z-9">
-                            <div className="w-1/2 self-stretch pr-14 inline-flex flex-col justify-start items-start gap-10">
+                        <div className="self-stretch px-2 md:px-14 inline-flex justify-start items-center z-9 flex-col gap-4 md:flex-row md:gap-2">
+                            <div className="w-full md:w-1/2 self-stretch pr-14 inline-flex flex-col justify-start items-start gap-10">
                                 <div className="self-stretch flex flex-col justify-start items-start gap-10">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
                                         <BadgeDark badgeTitle="Shopify Development" />
                                         <div className="self-stretch justify-start text-white text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">Shopify Store Development Company USA </div>
                                     </div>
-                                    <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-loose">As a startup, our Shopify experts have industry experience. We build secure, scalable eCommerce stores and apps that enhance customer shopping. Our approach boosts sales while meeting business goals.</div>
+                                    <div className="self-stretch justify-start text-white text-sm md:text-xl font-normal font-['Mona_Sans'] leading-loose">As a startup, our Shopify experts have industry experience. We build secure, scalable eCommerce stores and apps that enhance customer shopping. Our approach boosts sales while meeting business goals.</div>
                                 </div>
                                 <div className="size- inline-flex justify-start items-start gap-4">
                                     <PrimaryBigButton title="Start Your Project" href="#" />

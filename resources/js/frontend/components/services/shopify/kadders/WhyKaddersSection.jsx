@@ -9,11 +9,11 @@ function WhyKaddersSection() {
     const items = useArrayTranslation("shopify_kadders_accordion");
 
     return (
-        <div className="self-stretch p-20 bg-slate-900 rounded-[32px] inline-flex flex-col justify-start items-start gap-20 w-full">
-            <div className="self-stretch inline-flex justify-between items-center">
-                <div className="flex-1 inline-flex flex-col justify-start items-start gap-6">
+        <div className="self-stretch p-8 md:p-20 bg-slate-900 rounded-[32px] md:inline-flex flex-col justify-start items-start gap-20 w-full">
+            <div className="self-stretch md:inline-flex justify-between items-center">
+                <div className="flex-1 md:inline-flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2">
-                        <div className="size- px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
+                        <div className="size- px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] md:inline-flex justify-center items-center gap-2.5 overflow-hidden">
                             <div className="text-center justify-start text-zinc-100 text-sm font-semibold font-['Mona_Sans'] uppercase leading-tight tracking-widest">why kadders?</div>
                         </div>
                         <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">Work with a Reliable Shopify Team</div>
@@ -21,8 +21,8 @@ function WhyKaddersSection() {
                     <div className="self-stretch justify-start text-neutral-300 text-xl font-normal font-['Mona_Sans'] leading-7">We deliver high-performing Shopify stores with clean design and solid code.</div>
                 </div>
             </div>
-            <div className="self-stretch inline-flex justify-start items-start gap-6">
-                <Accordion className="w-[60%] flex flex-col gap-8 pr-30" items={items} />
+            <div className="self-stretch md:inline-flex justify-start items-start gap-6 flex-col gap-6 md:flex-row">
+                <Accordion className="w-full md:w-[60%] flex flex-col gap-8 pr-2 md:pr-30" items={items} />
 
                 <GoogleReCaptchaProvider reCaptchaKey={document.querySelector('meta[name="recaptcha-key"]').getAttribute('content')}>
                     <QuoteForm quoteFor="shopify" />
