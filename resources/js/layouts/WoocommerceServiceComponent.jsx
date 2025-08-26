@@ -1,4 +1,5 @@
 import FaqSection from "../common/FaqSection";
+import StickyMobileNavigation from "../common/StickyMobileNavigation";
 import StickyNavigation from "../common/StickyNavigation";
 import WoocommerceBestServices from "../frontend/components/services/woocommerce/best-services/WoocommerceBestServices";
 import BlogsSection from "../frontend/components/services/woocommerce/blogs/BlogsSection";
@@ -11,6 +12,8 @@ export default function WoocommerceServiceComponent() {
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
+            <StickyMobileNavigation />
+
             <div>
                 <WhySections />
             </div>

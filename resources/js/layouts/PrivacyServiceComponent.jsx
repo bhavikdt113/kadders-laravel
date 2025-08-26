@@ -3,6 +3,7 @@ import H1Tag from "../common/H1Tag";
 import H2Tag from "../common/H2Tag";
 import OrderedList from "../common/OrderedList";
 import PTag from "../common/PTag";
+import StickyMobileNavigation from "../common/StickyMobileNavigation";
 import StickyNavigation from "../common/StickyNavigation";
 import TitleTag from "../common/TitleTag";
 
@@ -10,16 +11,17 @@ export default function PrivacyServiceComponent() {
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
+            <StickyMobileNavigation />
 
-            <div className="w-full self-stretch px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+            <div className="w-full px-10 md:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
                 <div className="self-stretch flex flex-col justify-start items-center gap-4">
                     <BadgeWhite badgeTitle="Privacy Policy" />
                     <TitleTag title="Kadders Privacy Policy" />
                 </div>
             </div>
 
-            <div className="w-full self-stretch px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
-                <div className="self-stretch px-62 flex flex-col justify-start items-center gap-4">
+            <div className="w-full md:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+                <div className="px-10 md:px-62 flex flex-col justify-start items-center gap-4">
                     <div className="self-stretch justify-end text-neutral-400 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Last Updated: 11/08/2025</div>
 
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
@@ -178,7 +180,12 @@ export default function PrivacyServiceComponent() {
                         <div className="self-stretch flex flex-col justify-start items-start gap-3">
                             <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
                                 <div className="self-stretch justify-end text-neutral-950 text-xl font-normal font-['Mona_Sans'] leading-7">Kadders</div>
-                                <div className="self-stretch justify-end"><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 (512) 200-8418 <br /></span><span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span><span class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">hello@kadders.com</span></div>
+                                <div className="self-stretch justify-end">
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span>
+                                    <a href="tel:+15122549606" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 512 254 9606<br /></a>
+                                    <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span>
+                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                </div>
                             </div>
                         </div>
                     </div>

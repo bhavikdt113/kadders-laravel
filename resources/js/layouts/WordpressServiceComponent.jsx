@@ -6,11 +6,14 @@ import WordpressBestServices from "../frontend/components/services/wordpress/bes
 import JourneySection from "../frontend/components/services/wordpress/journey/JourneySection";
 import BlogsSection from "../frontend/components/services/wordpress/blogs/BlogsSection";
 import FaqSection from "../common/FaqSection";
+import StickyMobileNavigation from "../common/StickyMobileNavigation";
 
 export default function WordpressServiceComponent() {
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
+            <StickyMobileNavigation />
+
             <div>
                 <WhySections />
             </div>

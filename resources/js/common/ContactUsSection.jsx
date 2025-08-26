@@ -1,7 +1,7 @@
 import { GoogleReCaptchaProvider } from "react-google-recaptcha-v3";
-import { BadgeTransparent } from "../../../common/badges/BadgeTransparent";
-import ContactForm from "../../../common/ContactForm";
-import { useArrayTranslation } from "../../../useArrayTranslation";
+import { BadgeTransparent } from "./badges/BadgeTransparent";
+import ContactForm from "./ContactForm";
+import { useArrayTranslation } from "../useArrayTranslation";
 
 export const ContactUsSection = () => {
     const badgeTitle = useArrayTranslation("contact_badge");

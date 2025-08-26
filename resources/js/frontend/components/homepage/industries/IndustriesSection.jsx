@@ -96,7 +96,7 @@ export const IndustriesSection = () => {
                     <div className="self-stretch justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
                 </div>
             </div>
-            <div className="w-[95%] h-96 max-h-96 relative flex flex-col justify-center items-start gap-24 overflow-hidden marquee-area">
+            <div className="w-[95%] h-96 max-h-96 relative flex flex-col justify-center items-start gap-24 overflow-hidden marquee-area z-0">
                 <div className="self-stretch h-5 relative flex flex-col justify-start items-start">
                     <div className="self-stretch p-3 flex flex-col justify-start items-start gap-2.5">
                         <DottedLine />

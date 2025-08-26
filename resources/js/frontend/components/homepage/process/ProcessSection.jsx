@@ -95,7 +95,7 @@ export const ProcessSection = () => {
     return (
         <div
             ref={sectionRef}
-            className="w-full max-sm:px-5 py-48 bg-white relative inline-flex justify-start items-start max-sm:flex max-sm:flex-col"
+            className="w-full max-sm:px-5 py-38 bg-white relative inline-flex justify-start items-start max-sm:flex max-sm:flex-col"
         >
             {/* Left Text Block */}
             <div

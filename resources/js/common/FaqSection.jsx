@@ -32,8 +32,8 @@ export const FaqSection = ({ faqPage }) => {
     }, [activeIndex]);
 
     return (
-        <div className="self-stretch py-40 px-5 md:px-10 bg-white inline-flex justify-start items-start gap-6 max-sm:flex max-sm:flex-col">
-            <div className="w-full md:w-1/4 inline-flex flex-col justify-start items-start gap-4">
+        <div className="self-stretch py-30 px-5 md:px-10 bg-white inline-flex justify-start items-start gap-6 max-sm:flex max-sm:flex-col">
+            <div className="w-full md:w-[40rem] inline-flex flex-col justify-start items-start gap-4 pr-2 md:pr-30 md:sticky md:top-10 md:self-start md:h-fit">
                 <BadgeWhite badgeTitle={badgeTitle} />
                 <div className="self-stretch justify-start text-neutral-950 text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
                 <div className="self-stretch justify-start text-neutral-500 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
@@ -64,8 +64,7 @@ export const FaqSection = ({ faqPage }) => {
                                     }}
                                 >
                                     <div
-                                        className={`text-neutral-500 text-base leading-normal tracking-tight ${isOpen ? "mt-4" : "mt-0"
-                                            }`}
+                                        className={`text-neutral-500 text-base leading-normal tracking-tight ${isOpen ? "mt-4" : "mt-0"}`}
                                     >
                                         {faq.answer}
                                     </div>

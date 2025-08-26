@@ -1,6 +1,6 @@
-export const KaddersDarkLogo = ({ className = "", height, width }) => {
+export const KaddersDarkLogo = ({ className = "", href = "#", height, width }) => {
     return (
-        <div className={className}>
+        <a href={href} className={className}>
             <svg
                 width={width}
                 height={height}
@@ -77,6 +77,6 @@ export const KaddersDarkLogo = ({ className = "", height, width }) => {
                     fill="#58BFFF"
                 />
             </svg>
-        </div>
+        </a>
     );
 };

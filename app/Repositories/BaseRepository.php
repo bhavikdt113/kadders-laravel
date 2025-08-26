@@ -64,4 +64,15 @@ class BaseRepository
     {
         return $this->model->get();
     }
+
+    /**
+     * @param $field
+     * @param $order
+     * 
+     * @return Model
+     */
+    public function getOrderBy($field, $order): ?Collection
+    {
+        return $this->model->orderBy($field, $order)->get();
+    }
 }
