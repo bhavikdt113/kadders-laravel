@@ -15,7 +15,9 @@ function JourneySection() {
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
 
-                <div className="flex-1 md:pr-[600px] inline-flex flex-col justify-start items-start gap-6">
+                <div className="w-full h-[500px] absolute left-0 top-0 bg-gradient-to-b from-teal-950/0 to-teal-950 backdrop-blur-[5px]" />
+
+                <div className="flex-1 md:pr-[600px] inline-flex flex-col justify-start items-start gap-6 z-9">
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
                         <div className="self-stretch flex flex-col justify-start items-center gap-5">
                             <div className="self-stretch flex flex-col justify-start items-start gap-2">
@@ -33,7 +35,7 @@ function JourneySection() {
                         </div>
                     </div>
 
-                    <PrimaryBigButton title="Start Your Journey" href="#" />
+                    <PrimaryBigButton title="Start Your Journey" href="/pricing" />
                 </div>
             </div>
         </div>

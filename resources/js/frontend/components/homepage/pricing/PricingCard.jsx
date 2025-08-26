@@ -21,7 +21,7 @@ export const PricingCard = ({ title, description, imgSrc, features, isRecommende
             </div>
             <div className="self-stretch inline-flex justify-end items-center gap-2.5">
                 <a href={href}>
-                    <div className="size- p-3 bg-white/10 rounded-[99px] outline outline-1 outline-offset-[-1px] outline-sky-900 flex justify-center items-center gap-2">
+                    <div className="size- p-3 bg-white/10 rounded-[99px] outline outline-1 outline-offset-[-1px] outline-sky-900 flex justify-center items-center gap-2 hover:bg-white/20 transition-colors">
                         <ArrowUpRight height="20" width="20" />
                     </div>
                 </a>

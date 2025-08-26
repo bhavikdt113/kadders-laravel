@@ -1,5 +1,4 @@
 import AboutSection from "../frontend/components/homepage/about/AboutSection";
-import { ContactUsSection } from "../frontend/components/homepage/ContactUsSection";
 import { IndustriesSection } from "../frontend/components/homepage/industries/IndustriesSection";
 import JourneySection from "../frontend/components/homepage/journey/JourneySection";
 import { PricingSection } from "../frontend/components/homepage/pricing/PricingSection";
@@ -11,6 +10,7 @@ import { BlogsSection } from "../frontend/components/homepage/blogs/BlogsSection
 import StickyNavigation from "../common/StickyNavigation";
 import FaqSection from "../common/FaqSection";
 import StickyMobileNavigation from "../common/StickyMobileNavigation";
+import { ContactUsSection } from "../common/ContactUsSection";
 
 export default function AppComponent() {
     return (

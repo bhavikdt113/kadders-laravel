@@ -12,21 +12,21 @@ export const WoocommerceHeroSection = () => {
                         <DottedSection />
                         <Navigation />
 
-                        <div className="self-stretch pl-14 inline-flex justify-start items-center z-9">
+                        <div className="self-stretch px-2 md:pl-14 inline-flex justify-start items-center z-9 flex-col gap-4 md:flex-row md:gap-2">
                             <div className="w-1/2 self-stretch pr-14 inline-flex flex-col justify-start items-start gap-10">
                                 <div className="self-stretch flex flex-col justify-start items-start gap-10">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
                                         <BadgeDark badgeTitle="Woocommerce Development" />
                                         <div className="self-stretch justify-start text-white text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">WordPress plugin that builds your eCommerce store. </div>
                                     </div>
-                                    <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-loose">WooCommerce is a powerful WordPress plugin that builds your eCommerce store with ease and flexibility. At Kadders we offer complete WooCommerce development services to help you launch, manage, and grow your online store. </div>
+                                    <div className="self-stretch justify-start text-white text-sm md:text-xl font-normal font-['Mona_Sans'] leading-loose">WooCommerce is a powerful WordPress plugin that builds your eCommerce store with ease and flexibility. At Kadders we offer complete WooCommerce development services to help you launch, manage, and grow your online store. </div>
                                 </div>
                                 <div className="size- inline-flex justify-start items-start gap-4">
                                     <PrimaryBigButton title="Start Your Project" href="#" />
                                 </div>
                             </div>
                             <div className="flex-1 p-3.5 relative rounded-[32px] inline-flex flex-col justify-end items-end gap-3.5">
-                                <img className='h-full right-[-5rem] relative' src='/assets/images/wordpress-hero.png' />
+                                <img className='h-full right-[-5rem] relative' src='/assets/images/woo-hero.png' />
                             </div>
                         </div>
                     </div>

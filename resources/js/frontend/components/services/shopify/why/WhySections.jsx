@@ -8,7 +8,7 @@ function WhySections() {
             aria-labelledby="shopify-success-heading"
             role="main"
         >
-            <div className="flex flex-wrap gap-6 items-center pr-10 w-full max-md:pr-5 max-md:max-w-full">
+            <div className="flex flex-col md:flex-row flex-wrap gap-6 items-center md:pr-10 w-full max-md:max-w-full">
                 <ShopifyContentSection />
                 <ShopifyImage />
             </div>

@@ -2,7 +2,7 @@ import BadgeWhite from "../../../../common/badges/BadgeWhite";
 import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 function PricingContentSection() {
-    const badgeTitle = useArrayTranslation("why_shopify");
+    const badgeTitle = useArrayTranslation("why_pricing");
 
     return (
         <div className="flex flex-col flex-1 shrink justify-center self-stretch pr-20 my-auto basis-0 min-w-60 max-md:max-w-[80%]">

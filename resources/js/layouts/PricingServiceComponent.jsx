@@ -1,11 +1,12 @@
 import StickyNavigation from "../common/StickyNavigation";
-import BlogsSection from "../frontend/components/services/shopify/blogs/BlogsSection";
 import FaqSection from "../common/FaqSection";
 import StickyMobileNavigation from "../common/StickyMobileNavigation";
 import WhySections from "../frontend/components/pricing/why/WhySections";
 import ModelsSection from "../frontend/components/pricing/models/ModelsSection";
 import { ProcessSection } from "../frontend/components/pricing/process/ProcessSection";
 import JourneySection from "../frontend/components/pricing/journey/JourneySection";
+import BlogsSection from "../frontend/components/pricing/blogs/BlogsSection";
+import { ContactUsSection } from "../common/ContactUsSection";
 
 export default function PricingServiceComponent() {
     return (
@@ -29,7 +30,10 @@ export default function PricingServiceComponent() {
                 <BlogsSection />
             </div>
             <div className="max-sm:px-2 md:p-8">
-                <FaqSection faqPage="shopify" />
+                <FaqSection faqPage="pricing" />
+            </div>
+            <div className="max-sm:px-2 md:px-8 py-20">
+                <ContactUsSection />
             </div>
         </div>
     )
