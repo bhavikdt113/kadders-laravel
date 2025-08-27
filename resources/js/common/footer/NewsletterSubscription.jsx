@@ -82,7 +82,7 @@ export const NewsletterSubscription = () => {
                 </div>
 
                 <div className="md:hidden">
-                    <PrimaryBigButton title={<MailIcon height={20} width={20} viewBox="0 0 15 15" />} type="submit" />
+                    <PrimaryBigButton title={<MailIcon height={20} width={15} viewBox="0 0 15 15" />} type="submit" />
                 </div>
             </div>
             {errorText('email') && <p className="text-red-500 text-sm">{errorText('email')}</p>}
