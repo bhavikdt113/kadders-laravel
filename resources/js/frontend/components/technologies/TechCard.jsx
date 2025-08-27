@@ -16,7 +16,7 @@ export const TechCard = ({ title, desc, technology }) => {
                     {technologies.map((tech, index) => (
                         <TechnologyCard
                             key={index}
-                            width={40}
+                            width={36}
                             height={40}
                             imageWidth={20}
                             imageHeight={20}

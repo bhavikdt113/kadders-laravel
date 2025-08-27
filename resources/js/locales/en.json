@@ -122,7 +122,7 @@
             "image": "/assets/images/technologies/html.png"
         },
         {
-            "title": "CSS",
+            "title": "CSS3",
             "image": "/assets/images/technologies/css.svg"
         },
         {
@@ -134,12 +134,12 @@
             "image": "/assets/images/technologies/tailwind.svg"
         },
         {
-            "title": "Figma",
-            "image": "/assets/images/technologies/figma.svg"
+            "title": "JavaScript",
+            "image": "/assets/images/technologies/js.svg"
         },
         {
-            "title": "ReactNative",
-            "image": "/assets/images/technologies/react-native.svg"
+            "title": "JQuery",
+            "image": "/assets/images/technologies/jquery.svg"
         },
         {
             "title": "ReactJs",
@@ -150,18 +150,42 @@
             "image": "/assets/images/technologies/vuejs.svg"
         },
         {
+            "title": "AngularJS",
+            "image": "/assets/images/technologies/angularjs.svg"
+        },
+        {
+            "title": "NextJS",
+            "image": "/assets/images/technologies/nextjs.svg"
+        },
+        {
             "title": "Remix",
             "image": "/assets/images/technologies/remix.svg"
+        },
+        {
+            "title": "Figma",
+            "image": "/assets/images/technologies/figma.svg"
         }
     ],
     "backend_technologies": [
         {
-            "title": "Node",
-            "image": "/assets/images/technologies/nodejs.svg"
-        },
-        {
             "title": "PHP",
             "image": "/assets/images/technologies/php.svg"
+        },
+        {
+            "title": "Java",
+            "image": "/assets/images/technologies/java.svg"
+        },
+        {
+            "title": ".NET",
+            "image": "/assets/images/technologies/dotnet.svg"
+        },
+        {
+            "title": "Python",
+            "image": "/assets/images/technologies/python.svg"
+        },
+        {
+            "title": "Node",
+            "image": "/assets/images/technologies/nodejs.svg"
         },
         {
             "title": "Laravel",
@@ -174,10 +198,20 @@
         {
             "title": "CodeIgnitor",
             "image": "/assets/images/technologies/codeignitor.svg"
+        }
+    ],
+    "mobile_technologies": [
+        {
+            "title": "React Native",
+            "image": "/assets/images/technologies/react-native.svg"
         },
         {
-            "title": "Python",
-            "image": "/assets/images/technologies/python.svg"
+            "title": "Flutter",
+            "image": "/assets/images/technologies/flutter.svg"
+        },
+        {
+            "title": "Swift",
+            "image": "/assets/images/technologies/swift.svg"
         }
     ],
     "ecomm_technologies": [
@@ -186,18 +220,38 @@
             "image": "/assets/images/technologies/shopify.svg"
         },
         {
-            "title": "Woo-commerce",
+            "title": "WooCommerce",
             "image": "/assets/images/technologies/woo.svg"
         },
         {
             "title": "Odoo",
             "image": "/assets/images/technologies/odoo.svg"
+        },
+        {
+            "title": "Magento 2",
+            "image": "/assets/images/technologies/magento.svg"
+        },
+        {
+            "title": "OpenCart",
+            "image": "/assets/images/technologies/opencart.svg"
         }
     ],
     "cms_technologies": [
         {
             "title": "Wordpress",
             "image": "/assets/images/technologies/wordpress.svg"
+        },
+        {
+            "title": "Drupal",
+            "image": "/assets/images/technologies/drupal.svg"
+        },
+        {
+            "title": "Joomla",
+            "image": "/assets/images/technologies/joomla.svg"
+        },
+        {
+            "title": "Wix",
+            "image": "/assets/images/technologies/wix.svg"
         },
         {
             "title": "Silverstripe",
@@ -220,18 +274,46 @@
         {
             "title": "SQlite",
             "image": "/assets/images/technologies/sqlite.svg"
+        },
+        {
+            "title": "Firebase",
+            "image": "/assets/images/technologies/firebase.svg"
         }
     ],
     "cloud_technologies": [
         {
             "title": "AWS",
             "image": "/assets/images/technologies/aws.svg"
+        },
+        {
+            "title": "Azure",
+            "image": "/assets/images/technologies/azure.svg"
+        },
+        {
+            "title": "Google Cloud",
+            "image": "/assets/images/technologies/google-cloud.svg"
+        },
+        {
+            "title": "Digital Ocean",
+            "image": "/assets/images/technologies/digital-ocean.svg"
         }
     ],
     "other_technologies": [
         {
             "title": "Docker",
             "image": "/assets/images/technologies/docker.svg"
+        },
+        {
+            "title": "Git",
+            "image": "/assets/images/technologies/git.svg"
+        },
+        {
+            "title": "Kubernetes",
+            "image": "/assets/images/technologies/kubernetes.svg"
+        },
+        {
+            "title": "Terraform",
+            "image": "/assets/images/technologies/terraform.svg"
         }
     ],
     "why_pricing": "Why engagement model",
@@ -280,7 +362,7 @@
     ],
     "processes_badge": "Our Process",
     "processes_heading": "Our streamline development process",
-    "processes_desc": "Tailored pricing models that support your journey from MVP to market leader.",
+    "processes_desc": "Streamlined development process that support your journey from MVP to market leader.",
     "processes": [
         {
             "title": "Discover & Define",
@@ -1125,17 +1207,17 @@
         },
         {
             "title": "Backend Development",
-            "desc": "A strong backend powers every successful digital product. At Kadders, we specialize in robust frameworks and languages such as Node.js, Python, PHP, Java, .NET, Laravel, and Express.js. Our backend development focuses on security, scalability, and efficiency, ensuring that your application can handle complex logic, integrations, and heavy traffic with ease.",
+            "desc": "A strong backend powers every successful digital product. At Kadders, we specialize in robust frameworks and languages such as Node.js, Python, PHP, Java, .NET, and Laravel. Our backend development focuses on security, scalability, and efficiency, ensuring that your application can handle complex logic, integrations, and heavy traffic with ease.",
             "tech": "backend"
         },
         {
             "title": "Mobile App Development",
             "desc": "We design and build mobile applications that deliver seamless performance across devices. Whether it's Flutter and React Native for cross-platform solutions or Swift and Kotlin for native iOS and Android apps, we focus on speed, usability, and reliability. The result is mobile apps that connect with users, strengthen engagement, and grow your business.",
-            "tech": "backend"
+            "tech": "mobile"
         },
         {
             "title": "E-commerce Platforms",
-            "desc": "Your online store should be fast, secure, and conversion-driven. Our team works with leading e-commerce platforms such as WooCommerce, Shopify, Magento, and OpenCart to create tailored solutions. From smooth product browsing to secure checkout, we ensure your store delivers an exceptional shopping experience while supporting growth and scalability.",
+            "desc": "Your online store should be fast, secure, and conversion-driven. Our team works with leading e-commerce platforms such as WooCommerce, Odoo, Shopify, Magento, and OpenCart to create tailored solutions. From smooth product browsing to secure checkout, we ensure your store delivers an exceptional shopping experience while supporting growth and scalability.",
             "tech": "ecomm"
         },
         {
@@ -1145,13 +1227,18 @@
         },
         {
             "title": "Databases",
-            "desc": "Reliable databases are key to storing, managing, and retrieving information efficiently. We work with both relational and non-relational databases, including MySQL, PostgreSQL, MongoDB, Firebase, and Oracle. Our database solutions are optimized for performance, scalability, and security, ensuring that your applications run smoothly at any scale.",
+            "desc": "Reliable databases are key to storing, managing, and retrieving information efficiently. We work with both relational and non-relational databases, including MySQL, PostgreSQL, MongoDB, and Firebase. Our database solutions are optimized for performance, scalability, and security, ensuring that your applications run smoothly at any scale.",
             "tech": "dbms"
         },
         {
-            "title": "Cloud & DevOps",
-            "desc": "Modern businesses rely on agility and scalability. Our Cloud and DevOps services leverage AWS, Google Cloud, Microsoft Azure, Docker, Kubernetes, and CI/CD pipelines to streamline deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
+            "title": "Cloud",
+            "desc": "Modern businesses rely on agility and scalability. Our Cloud services leverage AWS, Google Cloud, Microsoft Azure, Digital Ocean Cloud for the deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
             "tech": "cloud"
+        },
+        {
+            "title": "DevOps",
+            "desc": "Modern businesses rely on agility and scalability. Our DevOps services leverage Docker, Kubernetes, and CI/CD pipelines to streamline deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
+            "tech": "other"
         }
     ],
     "pricing_processes_badge": "Our Process",
