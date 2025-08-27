@@ -15,7 +15,7 @@ export const BlogsCardsMobile = ({ title, author, publishedDate, blogLink, image
                     <div className="justify-center text-white text-[10px] font-medium font-['Inter'] tracking-tight">{publishedDate}</div>
                 </div>
                 <a href={blogLink}>
-                    <div className="self-stretch justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-relaxed">{truncatedTitle}</div>
+                    <div className="self-stretch justify-start text-white text-lg font-medium font-['Mona_Sans'] leading-relaxed hover:bg-white/20 transition-colors">{truncatedTitle}</div>
                 </a>
             </div>
         </div>

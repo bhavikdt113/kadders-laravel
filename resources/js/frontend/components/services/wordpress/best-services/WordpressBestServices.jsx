@@ -5,7 +5,7 @@ import { useArrayTranslation } from "../../../../../useArrayTranslation";
 function WordpressBestServices() {
     const servicesLeft = useArrayTranslation("wordpress_services_left");
     const servicesRight = useArrayTranslation("wordpress_services_right");
-    const [openIndex, setOpenIndex] = useState(null);
+    const [openIndex, setOpenIndex] = useState("R-0");
 
     const toggleCard = (id) => {
         setOpenIndex(openIndex === id ? null : id);

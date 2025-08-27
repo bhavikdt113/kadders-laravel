@@ -64,7 +64,7 @@ function Navigation() {
     }, [mobileOpen]);
 
     return (
-        <header className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl z-10">
+        <div id="menu-header" className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl z-10">
             <div className="flex relative flex-col gap-3.5 items-start">
                 <a href="/" aria-label="Kadders">
                     <KaddersLogoWhite height="30" width="150" viewBox="0 0 210 30" />
@@ -72,7 +72,7 @@ function Navigation() {
             </div>
 
             <nav
-                className="flex relative items-center ml-6 max-sm:hidden"
+                className="hidden lg:flex relative items-center ml-6 gap-1"
                 role="navigation"
                 aria-label="Main navigation"
                 onKeyDown={onCategoryKey}
@@ -207,14 +207,14 @@ function Navigation() {
 
             <a
                 href="#get-quote"
-                className="flex max-sm:hidden relative gap-2 justify-center items-center px-5 py-3 bg-sky-500 rounded-xl cursor-pointer max-sm:px-4 max-sm:py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-600 focus:ring-offset-2 hover:bg-sky-600 transition-colors"
+                className="hidden lg:flex relative gap-2 justify-center items-center px-5 py-3 bg-sky-500 rounded-xl cursor-pointer max-sm:px-4 max-sm:py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-600 focus:ring-offset-2 hover:bg-sky-600 transition-colors"
             >
                 <span className="relative text-base font-semibold leading-5 text-white max-sm:text-sm">
                     Get Quote
                 </span>
             </a>
 
-            <div className="block md:hidden flex items-center sticky top-0 z-50 bg-neutral-50 px-2 py-1">
+            <div className="block lg:hidden flex items-center top-0 z-50 bg-neutral-50 px-2 py-1">
                 <button
                     onClick={() => setMobileOpen((prev) => !prev)}
                     aria-label="Toggle mobile menu"
@@ -230,7 +230,7 @@ function Navigation() {
                     onClose={() => setMobileOpen(false)}
                 />
             )}
-        </header>
+        </div>
     );
 }
 

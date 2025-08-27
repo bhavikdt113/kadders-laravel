@@ -20,19 +20,33 @@ class ServicesSeeder extends Seeder
         $services = [
             [
                 "id" => 1,
+                "listing_order" => 2,
                 "service_name" => "Web Development"
             ],
             [
                 "id" => 2,
+                "listing_order" => 3,
                 "service_name" => "Mobile App Development"
             ],
             [
                 "id" => 3,
+                "listing_order" => 4,
                 "service_name" => "UI/UX Design"
             ],
             [
                 "id" => 4,
-                "service_name" => "SEO"
+                "listing_order" => 5,
+                "service_name" => "Digital Marketing"
+            ],
+            [
+                "id" => 5,
+                "listing_order" => 1,
+                "service_name" => "eCommerce Development"
+            ],
+            [
+                "id" => 9999999,
+                "listing_order" => 6,
+                "service_name" => "Others"
             ],
         ];
 

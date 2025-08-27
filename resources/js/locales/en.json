@@ -122,7 +122,7 @@
             "image": "/assets/images/technologies/html.png"
         },
         {
-            "title": "CSS",
+            "title": "CSS3",
             "image": "/assets/images/technologies/css.svg"
         },
         {
@@ -134,12 +134,12 @@
             "image": "/assets/images/technologies/tailwind.svg"
         },
         {
-            "title": "Figma",
-            "image": "/assets/images/technologies/figma.svg"
+            "title": "JavaScript",
+            "image": "/assets/images/technologies/js.svg"
         },
         {
-            "title": "ReactNative",
-            "image": "/assets/images/technologies/react-native.svg"
+            "title": "JQuery",
+            "image": "/assets/images/technologies/jquery.svg"
         },
         {
             "title": "ReactJs",
@@ -150,18 +150,42 @@
             "image": "/assets/images/technologies/vuejs.svg"
         },
         {
+            "title": "AngularJS",
+            "image": "/assets/images/technologies/angularjs.svg"
+        },
+        {
+            "title": "NextJS",
+            "image": "/assets/images/technologies/nextjs.svg"
+        },
+        {
             "title": "Remix",
             "image": "/assets/images/technologies/remix.svg"
+        },
+        {
+            "title": "Figma",
+            "image": "/assets/images/technologies/figma.svg"
         }
     ],
     "backend_technologies": [
         {
-            "title": "Node",
-            "image": "/assets/images/technologies/nodejs.svg"
-        },
-        {
             "title": "PHP",
             "image": "/assets/images/technologies/php.svg"
+        },
+        {
+            "title": "Java",
+            "image": "/assets/images/technologies/java.svg"
+        },
+        {
+            "title": ".NET",
+            "image": "/assets/images/technologies/dotnet.svg"
+        },
+        {
+            "title": "Python",
+            "image": "/assets/images/technologies/python.svg"
+        },
+        {
+            "title": "Node",
+            "image": "/assets/images/technologies/nodejs.svg"
         },
         {
             "title": "Laravel",
@@ -174,10 +198,20 @@
         {
             "title": "CodeIgnitor",
             "image": "/assets/images/technologies/codeignitor.svg"
+        }
+    ],
+    "mobile_technologies": [
+        {
+            "title": "React Native",
+            "image": "/assets/images/technologies/react-native.svg"
         },
         {
-            "title": "Python",
-            "image": "/assets/images/technologies/python.svg"
+            "title": "Flutter",
+            "image": "/assets/images/technologies/flutter.svg"
+        },
+        {
+            "title": "Swift",
+            "image": "/assets/images/technologies/swift.svg"
         }
     ],
     "ecomm_technologies": [
@@ -186,18 +220,38 @@
             "image": "/assets/images/technologies/shopify.svg"
         },
         {
-            "title": "Woo-commerce",
+            "title": "WooCommerce",
             "image": "/assets/images/technologies/woo.svg"
         },
         {
             "title": "Odoo",
             "image": "/assets/images/technologies/odoo.svg"
+        },
+        {
+            "title": "Magento 2",
+            "image": "/assets/images/technologies/magento.svg"
+        },
+        {
+            "title": "OpenCart",
+            "image": "/assets/images/technologies/opencart.svg"
         }
     ],
     "cms_technologies": [
         {
             "title": "Wordpress",
             "image": "/assets/images/technologies/wordpress.svg"
+        },
+        {
+            "title": "Drupal",
+            "image": "/assets/images/technologies/drupal.svg"
+        },
+        {
+            "title": "Joomla",
+            "image": "/assets/images/technologies/joomla.svg"
+        },
+        {
+            "title": "Wix",
+            "image": "/assets/images/technologies/wix.svg"
         },
         {
             "title": "Silverstripe",
@@ -220,20 +274,49 @@
         {
             "title": "SQlite",
             "image": "/assets/images/technologies/sqlite.svg"
+        },
+        {
+            "title": "Firebase",
+            "image": "/assets/images/technologies/firebase.svg"
         }
     ],
     "cloud_technologies": [
         {
             "title": "AWS",
             "image": "/assets/images/technologies/aws.svg"
+        },
+        {
+            "title": "Azure",
+            "image": "/assets/images/technologies/azure.svg"
+        },
+        {
+            "title": "Google Cloud",
+            "image": "/assets/images/technologies/google-cloud.svg"
+        },
+        {
+            "title": "Digital Ocean",
+            "image": "/assets/images/technologies/digital-ocean.svg"
         }
     ],
     "other_technologies": [
         {
             "title": "Docker",
             "image": "/assets/images/technologies/docker.svg"
+        },
+        {
+            "title": "Git",
+            "image": "/assets/images/technologies/git.svg"
+        },
+        {
+            "title": "Kubernetes",
+            "image": "/assets/images/technologies/kubernetes.svg"
+        },
+        {
+            "title": "Terraform",
+            "image": "/assets/images/technologies/terraform.svg"
         }
     ],
+    "why_pricing": "Why engagement model",
     "pricing_badge": "Pricing Model",
     "pricing_heading": "Flexible Pricing Plans Tailored to Your Growth",
     "pricing_desc": "We provide flexible partnership options that enable you to utilize our innovative solutions and achieve your business goals.",
@@ -250,7 +333,7 @@
                 "Budget control is top priority"
             ],
             "isRecommended": false,
-            "href": "#"
+            "href": "/pricing#fixed"
         },
         {
             "title": "Time & Material",
@@ -262,7 +345,7 @@
                 "Budget control is top priority"
             ],
             "isRecommended": true,
-            "href": "#"
+            "href": "/pricing#tm"
         },
         {
             "title": "Dedicated Team Model",
@@ -274,12 +357,12 @@
                 "Budget control is top priority"
             ],
             "isRecommended": false,
-            "href": "#"
+            "href": "/pricing#dedicated"
         }
     ],
     "processes_badge": "Our Process",
     "processes_heading": "Our streamline development process",
-    "processes_desc": "Tailored pricing models that support your journey from MVP to market leader.",
+    "processes_desc": "Streamlined development process that support your journey from MVP to market leader.",
     "processes": [
         {
             "title": "Discover & Define",
@@ -363,21 +446,24 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg"
+            "image": "/assets/images/blog-1.jpg",
+            "isLast": false
         },
         {
             "title": "Mobile-First Design: Why It Matters More Than Ever",
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg"
+            "image": "/assets/images/blog-2.jpg",
+            "isLast": false
         },
         {
             "title": "Building Brand Credibility Through Content & Strategy",
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg"
+            "image": "/assets/images/blog-3.jpg",
+            "isLast": true
         }
     ],
     "shopify_blogs": [
@@ -386,21 +472,24 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg"
+            "image": "/assets/images/blog-1.jpg",
+            "isLast": false
         },
         {
             "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg"
+            "image": "/assets/images/blog-2.jpg",
+            "isLast": false
         },
         {
             "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg"
+            "image": "/assets/images/blog-3.jpg",
+            "isLast": true
         }
     ],
     "wordpress_blogs": [
@@ -409,21 +498,24 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg"
+            "image": "/assets/images/blog-1.jpg",
+            "isLast": false
         },
         {
             "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg"
+            "image": "/assets/images/blog-2.jpg",
+            "isLast": false
         },
         {
             "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg"
+            "image": "/assets/images/blog-3.jpg",
+            "isLast": true
         }
     ],
     "woocommerce_blogs": [
@@ -432,25 +524,28 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg"
+            "image": "/assets/images/blog-1.jpg",
+            "isLast": false
         },
         {
             "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg"
+            "image": "/assets/images/blog-2.jpg",
+            "isLast": false
         },
         {
             "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg"
+            "image": "/assets/images/blog-3.jpg",
+            "isLast": true
         }
     ],
     "contact_badge": "Contact Us",
-    "contact_heading": "Let's begin with a conversation",
+    "contact_heading": "Let's begin a conversation",
     "contact_desc": "Fill out the form below or schedule the meeting, at your convenience.",
     "locations": [
         {
@@ -465,13 +560,6 @@
             "flagSrc": "/assets/images/india-map.svg",
             "address": "4th Floor, Shree Square, near GTPL House, Off Sindhu Bhavan Marg, Bodakdev, Ahmedabad, Gujarat 380059",
             "phone": "+91 63582 63795",
-            "salesEmail": "info@kadders.com"
-        },
-        {
-            "country": "UAE",
-            "flagSrc": "/assets/images/uae-map.svg",
-            "address": "51474-001, IFZA Business Park, DDP, Dubai, United Arab Emirates",
-            "phone": "+1 512 254 9606",
             "salesEmail": "info@kadders.com"
         }
     ],
@@ -1119,17 +1207,17 @@
         },
         {
             "title": "Backend Development",
-            "desc": "A strong backend powers every successful digital product. At Kadders, we specialize in robust frameworks and languages such as Node.js, Python, PHP, Java, .NET, Laravel, and Express.js. Our backend development focuses on security, scalability, and efficiency, ensuring that your application can handle complex logic, integrations, and heavy traffic with ease.",
+            "desc": "A strong backend powers every successful digital product. At Kadders, we specialize in robust frameworks and languages such as Node.js, Python, PHP, Java, .NET, and Laravel. Our backend development focuses on security, scalability, and efficiency, ensuring that your application can handle complex logic, integrations, and heavy traffic with ease.",
             "tech": "backend"
         },
         {
             "title": "Mobile App Development",
             "desc": "We design and build mobile applications that deliver seamless performance across devices. Whether it's Flutter and React Native for cross-platform solutions or Swift and Kotlin for native iOS and Android apps, we focus on speed, usability, and reliability. The result is mobile apps that connect with users, strengthen engagement, and grow your business.",
-            "tech": "backend"
+            "tech": "mobile"
         },
         {
             "title": "E-commerce Platforms",
-            "desc": "Your online store should be fast, secure, and conversion-driven. Our team works with leading e-commerce platforms such as WooCommerce, Shopify, Magento, and OpenCart to create tailored solutions. From smooth product browsing to secure checkout, we ensure your store delivers an exceptional shopping experience while supporting growth and scalability.",
+            "desc": "Your online store should be fast, secure, and conversion-driven. Our team works with leading e-commerce platforms such as WooCommerce, Odoo, Shopify, Magento, and OpenCart to create tailored solutions. From smooth product browsing to secure checkout, we ensure your store delivers an exceptional shopping experience while supporting growth and scalability.",
             "tech": "ecomm"
         },
         {
@@ -1139,13 +1227,253 @@
         },
         {
             "title": "Databases",
-            "desc": "Reliable databases are key to storing, managing, and retrieving information efficiently. We work with both relational and non-relational databases, including MySQL, PostgreSQL, MongoDB, Firebase, and Oracle. Our database solutions are optimized for performance, scalability, and security, ensuring that your applications run smoothly at any scale.",
+            "desc": "Reliable databases are key to storing, managing, and retrieving information efficiently. We work with both relational and non-relational databases, including MySQL, PostgreSQL, MongoDB, and Firebase. Our database solutions are optimized for performance, scalability, and security, ensuring that your applications run smoothly at any scale.",
             "tech": "dbms"
         },
         {
-            "title": "Cloud & DevOps",
-            "desc": "Modern businesses rely on agility and scalability. Our Cloud and DevOps services leverage AWS, Google Cloud, Microsoft Azure, Docker, Kubernetes, and CI/CD pipelines to streamline deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
+            "title": "Cloud",
+            "desc": "Modern businesses rely on agility and scalability. Our Cloud services leverage AWS, Google Cloud, Microsoft Azure, Digital Ocean Cloud for the deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
             "tech": "cloud"
+        },
+        {
+            "title": "DevOps",
+            "desc": "Modern businesses rely on agility and scalability. Our DevOps services leverage Docker, Kubernetes, and CI/CD pipelines to streamline deployment, improve reliability, and reduce time-to-market. From infrastructure setup to automated workflows, we help you build resilient systems ready for future growth.",
+            "tech": "other"
         }
-    ]
+    ],
+    "pricing_processes_badge": "Our Process",
+    "pricing_processes_heading": "Model Comparison Guide",
+    "pricing_processes_desc": "Compare all three models to make the best choice for your project",
+    "pricing_table_headers": [
+        "Factor",
+        "Fixed Price",
+        "Time & Material",
+        "Dedicated Team"
+    ],
+    "pricing_table_rows": [
+        {
+            "title": "Best For",
+            "fixed_price": "Small, well-defined projects",
+            "time_material": "Medium to large, evolving projects",
+            "dedicated_team": "Long-term, complex projects"
+        },
+        {
+            "title": "Project Scope",
+            "fixed_price": "Clear and fixed",
+            "time_material": "Flexible or changing",
+            "dedicated_team": "May evolve or scale over time"
+        },
+        {
+            "title": "Budget",
+            "fixed_price": "Fixed, pre-defined",
+            "time_material": "Flexible, pay-as-you-go",
+            "dedicated_team": "Monthly commitment"
+        },
+        {
+            "title": "Timeline",
+            "fixed_price": "Set in advance",
+            "time_material": "Flexible timeline",
+            "dedicated_team": "Long-term, ongoing"
+        },
+        {
+            "title": "Client Involvement",
+            "fixed_price": "Minimal involvement needed",
+            "time_material": "Medium involvement",
+            "dedicated_team": "High involvement & full control"
+        },
+        {
+            "title": "Flexibility",
+            "fixed_price": "Low—changes increase cost",
+            "time_material": "High—easy to add/remove features",
+            "dedicated_team": "Very high—full control over tasks"
+        }
+    ],
+    "pricing_vision_heading": "Looking for the Right Engagement Model for Your Web or App Development Project?",
+    "pricing_vision_desc": "Kadders provides flexible models for fixed-price websites, hourly app development, or dedicated teams. We build quality websites, apps, and digital solutions for startups and enterprises.",
+    "pricing_blogs": [
+        {
+            "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+            "author": "Vihaan Chaudhry",
+            "publishedDate": "12 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-1.jpg",
+            "isLast": false
+        },
+        {
+            "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
+            "author": "Ishita Batra",
+            "publishedDate": "15 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-2.jpg",
+            "isLast": false
+        },
+        {
+            "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
+            "author": "Dev Kapoor",
+            "publishedDate": "24 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-3.jpg",
+            "isLast": true
+        }
+    ],
+    "pricing_model_heading": "Flexible Pricing Plans Tailored to Your Growth",
+    "pricing_model_desc": "We provide flexible partnership options that enable you to utilize our innovative solutions and achieve your business goals.",
+    "pricing_tabs": [
+        {
+            "id": "fixed",
+            "label": "Fixed Price Model"
+        },
+        {
+            "id": "tm",
+            "label": "Time & Material Model"
+        },
+        {
+            "id": "dedicated",
+            "label": "Dedicated Team Model"
+        }
+    ],
+    "pricing_faq_badge": "FAQ's",
+    "pricing_faq_heading": "Frequently Asked Questions About Our Engagement Models",
+    "pricing_faq_desc": "Got questions about how we work? Here are answers to some of the most common questions about our Fixed Price, Time & Material, and Dedicated Developer models.",
+    "pricing_faqs": [
+        {
+            "question": "What is an engagement model in web or app development?",
+            "answer": "An engagement model defines how we collaborate with you during a project — including the pricing, timelines, resource allocation, and responsibilities. At Kadders, we offer three proven models: Fixed Price, Time & Material (Hourly), and Dedicated Team."
+        },
+        {
+            "question": "How do I choose the right engagement model for my project?",
+            "answer": "It depends on your project's scope, flexibility, budget, and timeline. Fixed Price: Best for well-defined, short-term projects, Time & Material: Ideal for evolving features or ongoing changes, Dedicated Team: Great for long-term, large-scale, or complex solutions. Still unsure? Contact us and we'll guide you through it."
+        },
+        {
+            "question": "Can I switch between engagement models after starting the project?",
+            "answer": "Yes, we understand that project needs can evolve. Depending on your progress and requirements, we can help you transition from one model to another with minimal disruption."
+        },
+        {
+            "question": "What's included in the Fixed Price model?",
+            "answer": "Our Fixed Price model includes everything defined in the initial scope — design, development, testing, and deployment. Once agreed upon, the price remains unchanged, giving you predictability and peace of mind."
+        },
+        {
+            "question": "Is the Time & Material model only for hourly billing?",
+            "answer": "Primarily yes — but it's more than just hourly billing. It's a flexible model that allows iterative changes, regular feedback, and real-time collaboration. It's perfect when the final requirements aren't fully defined at the beginning."
+        },
+        {
+            "question": "What does the Dedicated Developer or Team model offer?",
+            "answer": "You get full-time developers (or a team) working exclusively on your project. This model gives you more control, better communication, and long-term cost efficiency — especially for ongoing or large-scale development work."
+        },
+        {
+            "question": "Are there minimum contract requirements for any model?",
+            "answer": "For Fixed Price and Time & Material, there are no long-term commitments — only project-specific scopes. The Dedicated Team model typically starts with a minimum one-month engagement to ensure continuity and productivity."
+        },
+        {
+            "question": "What if my project scope changes during development?",
+            "answer": "For Time & Material and Dedicated Team models, scope changes are easy to accommodate. For Fixed Price, changes are handled via change requests, which may impact cost and timeline."
+        },
+        {
+            "question": "How do you ensure smooth communication during the project?",
+            "answer": "Depending on the engagement model, we set up regular check-ins, Slack/Teams channels, weekly reports, and demo calls. For Dedicated Team models, you can even manage the team directly."
+        }
+    ],
+    "pricing_model_fixed": [
+        {
+            "details": [
+                "With a fixed-price model, you agree on the total project cost before any work begins. It's straightforward and works best when your goals, features, timeline, and budget are clearly defined from the start.",
+                "You share your requirements, and the development team helps fine-tune them to align with your vision. Since all key decisions stay in your hands, this model is ideal for projects with a clear scope and no surprises.",
+                "It's perfect when you know exactly what you want — and want it delivered on time and within a set budget."
+            ],
+            "pros": [
+                {
+                    "title": "Clear Budget Planning",
+                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                },
+                {
+                    "title": "Defined Scope & Timeline",
+                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                }
+            ],
+            "cons": [
+                {
+                    "title": "Clear Budget Planning",
+                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                },
+                {
+                    "title": "Defined Scope & Timeline",
+                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                }
+            ]
+        }
+    ],
+    "pricing_model_tm": [
+        {
+            "details": [
+                "With a fixed-price model, you agree on the total project cost before any work begins. It's straightforward and works best when your goals, features, timeline, and budget are clearly defined from the start.",
+                "You share your requirements, and the development team helps fine-tune them to align with your vision. Since all key decisions stay in your hands, this model is ideal for projects with a clear scope and no surprises.",
+                "It's perfect when you know exactly what you want — and want it delivered on time and within a set budget."
+            ],
+            "pros": [
+                {
+                    "title": "Clear Budget Planning",
+                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                },
+                {
+                    "title": "Defined Scope & Timeline",
+                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                }
+            ],
+            "cons": [
+                {
+                    "title": "Clear Budget Planning",
+                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                },
+                {
+                    "title": "Defined Scope & Timeline",
+                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                }
+            ]
+        }
+    ],
+    "pricing_model_dedicated": [
+        {
+            "details": [
+                "With a fixed-price model, you agree on the total project cost before any work begins. It's straightforward and works best when your goals, features, timeline, and budget are clearly defined from the start.",
+                "You share your requirements, and the development team helps fine-tune them to align with your vision. Since all key decisions stay in your hands, this model is ideal for projects with a clear scope and no surprises.",
+                "It's perfect when you know exactly what you want — and want it delivered on time and within a set budget."
+            ],
+            "pros": [
+                {
+                    "title": "Clear Budget Planning",
+                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                },
+                {
+                    "title": "Defined Scope & Timeline",
+                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                }
+            ],
+            "cons": [
+                {
+                    "title": "Clear Budget Planning",
+                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                },
+                {
+                    "title": "Defined Scope & Timeline",
+                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                }
+            ]
+        }
+    ],
+    "pricing_blog_badge": "Our Blogs",
+    "pricing_blog_heading": "News & Insights from our blog",
+    "pricing_blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
+    "pricing_blogs_url": "#",
+    "shopify_blog_badge": "Our Blogs",
+    "shopify_blog_heading": "News & Insights from our blog",
+    "shopify_blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
+    "shopify_blogs_url": "#",
+    "woocommerce_blog_badge": "Our Blogs",
+    "woocommerce_blog_heading": "News & Insights from our blog",
+    "woocommerce_blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
+    "woocommerce_blogs_url": "#",
+    "wordpress_blog_badge": "Our Blogs",
+    "wordpress_blog_heading": "News & Insights from our blog",
+    "wordpress_blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
+    "wordpress_blogs_url": "#"
 }

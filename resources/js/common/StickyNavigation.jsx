@@ -51,7 +51,7 @@ const StickyNavigation = () => {
                 : "opacity-100 pointer-events-auto translate-y-0"
                 }`}
         >
-            <div className="p-5 bg-white rounded-[20px] shadow-[0px_0px_0px_7px_rgba(0,0,0,0.08)] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.25)] flex justify-start items-center gap-4 overflow-hidden">
+            <div className="w-[52rem] p-5 bg-white rounded-[20px] shadow-[0px_0px_0px_7px_rgba(0,0,0,0.08)] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.25)] flex justify-start items-center gap-4 overflow-hidden">
                 <a href="/">
                     <SmallLogo height={20} width={20} />
                 </a>
@@ -71,7 +71,7 @@ const StickyNavigation = () => {
                             }
                             className={
                                 menu.hasChilds
-                                    ? "px-4 py-2 text-neutral-900 text-base font-semibold font-['Mona_Sans'] scroll-top"
+                                    ? "px-4 py-2 text-neutral-900 text-base font-semibold font-['Mona_Sans'] scroll-top cursor-pointer"
                                     : "px-4 py-2 text-neutral-900 text-base font-semibold font-['Mona_Sans']"
                             }
                         >
@@ -85,7 +85,7 @@ const StickyNavigation = () => {
                 <button
                     onClick={scrollToTop}
                     aria-label="Scroll to top"
-                    className="p-2.5 bg-neutral-50 rounded-[40px] outline outline-1 outline-offset-[-1px] outline-zinc-100 flex items-center cursor-pointer"
+                    className="p-2.5 bg-neutral-50 rounded-[40px] outline outline-1 outline-offset-[-1px] outline-zinc-100 flex items-center cursor-pointer hover:bg-zinc-200 transition-colors"
                 >
                     <ArrowUpCenter height={20} width={20} />
                 </button>
