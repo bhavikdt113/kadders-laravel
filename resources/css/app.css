@@ -117,3 +117,28 @@
         transform: rotate(360deg);
     }
 }
+
+.glow-border-new {
+    fill: none;
+    stroke: #0392ead4;
+    stroke-width: 12px;
+    stroke-linejoin: round;
+    filter: drop-shadow(50px 50px 88px #0392ead4) drop-shadow(50px 50px 185px #0392ead4) blur(8px);
+    stroke-dasharray: 1076;
+    stroke-dashoffset: 1076;
+    width: 269px;
+    animation: 8s linear infinite runAround;
+    position: absolute;
+    top: 8.65rem;
+    left: 16rem;
+}
+
+@keyframes runAround {
+    0% {
+        stroke-dashoffset: 1076;
+    }
+
+    100% {
+        stroke-dashoffset: 0;
+    }
+}
