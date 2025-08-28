@@ -62,10 +62,11 @@ export const NewsletterSubscription = () => {
     return (
         <form
             onSubmit={handleSubmit}
+            className="w-full"
             role="form"
             aria-label="Newsletter subscription"
         >
-            <div className="flex relative gap-3 items-start self-stretch max-sm:flex-row">
+            <div className="flex relative gap-3 items-start self-stretch max-sm:flex-col">
                 <div className="flex relative gap-2 items-center self-stretch px-6 py-3 rounded-xl border border-sky-700 border-solid shadow-sm flex-[1_0_0]">
                     <input
                         type="email"
@@ -77,13 +78,7 @@ export const NewsletterSubscription = () => {
                     />
                 </div>
 
-                <div className="max-sm:hidden">
-                    <PrimaryBigButton title={submitting ? 'Submitting...' : 'Subscribe'} type="submit" />
-                </div>
-
-                <div className="md:hidden">
-                    <PrimaryBigButton title={<MailIcon height={20} width={15} viewBox="0 0 15 15" />} type="submit" />
-                </div>
+                <PrimaryBigButton title={submitting ? 'Submitting...' : 'Subscribe'} type="submit" />
             </div>
             {errorText('email') && <p className="text-red-500 text-sm">{errorText('email')}</p>}
         </form>

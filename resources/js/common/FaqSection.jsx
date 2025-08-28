@@ -32,7 +32,7 @@ export const FaqSection = ({ faqPage }) => {
     }, [activeIndex]);
 
     return (
-        <div className="self-stretch py-30 px-5 md:px-10 bg-white inline-flex justify-start items-start gap-6 max-sm:flex max-sm:flex-col">
+        <div className="self-stretch py-30 px-5 md:px-10 bg-white inline-flex justify-start items-start gap-6 flex flex-col md:flex-row">
             <div className="w-full md:w-[40rem] inline-flex flex-col justify-start items-start gap-4 pr-2 md:pr-30 md:sticky md:top-10 md:self-start md:h-fit">
                 <BadgeWhite badgeTitle={badgeTitle} />
                 <div className="self-stretch justify-start text-neutral-950 text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
