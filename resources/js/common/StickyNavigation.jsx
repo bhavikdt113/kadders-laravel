@@ -46,7 +46,7 @@ const StickyNavigation = () => {
 
     return (
         <div
-            className={`z-50 fixed max-sm:hidden sm:hidden bottom-6 left-1/2 -translate-x-1/2  transition-all duration-300 transform ${isHidden
+            className={`z-50 fixed hidden md:block bottom-6 left-1/2 -translate-x-1/2  transition-all duration-300 transform ${isHidden
                 ? "opacity-0 pointer-events-none translate-y-4"
                 : "opacity-100 pointer-events-auto translate-y-0"
                 }`}
