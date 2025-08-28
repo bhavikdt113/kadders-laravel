@@ -18,7 +18,7 @@ export default function AppComponent() {
             <StickyNavigation />
             <StickyMobileNavigation />
 
-            {/* <div>
+            <div>
                 <AboutSection />
             </div>
             <div className="px-2 md:p-8">
@@ -47,7 +47,7 @@ export default function AppComponent() {
             </div>
             <div className="px-2 md:p-8">
                 <BlogsSection />
-            </div> */}
+            </div>
             <div className="px-2 md:px-8 py-20">
                 <ContactUsSection />
             </div>
