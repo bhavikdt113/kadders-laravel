@@ -21,7 +21,7 @@ export const MiddleLine = ({ lineRef, activeIconIndex }) => {
             </div>
 
             <div
-                className={`w-10 h-10 p-2.5 left-0 top-[30px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
+                className={`w-10 h-10 p-2.5 left-0 top-[2rem] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
                     ${activeIconIndex >= 0 ? "bg-sky-500" : "bg-white"}`}
             >
                 <SearchIcon
@@ -33,7 +33,7 @@ export const MiddleLine = ({ lineRef, activeIconIndex }) => {
             </div>
 
             <div
-                className={`w-10 h-10 p-2.5 left-[2px] top-[305px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
+                className={`w-10 h-10 p-2.5 left-[2px] top-[19rem] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
                     ${activeIconIndex >= 1 ? "bg-sky-500" : "bg-white"}`}
             >
                 <PenIcon
@@ -44,7 +44,7 @@ export const MiddleLine = ({ lineRef, activeIconIndex }) => {
             </div>
 
             <div
-                className={`w-10 h-10 p-2.5 left-[2px] top-[580px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
+                className={`w-10 h-10 p-2.5 left-[2px] top-[34rem] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
                     ${activeIconIndex >= 2 ? "bg-sky-500" : "bg-white"}`}
             >
                 <CodeIcon
@@ -55,7 +55,7 @@ export const MiddleLine = ({ lineRef, activeIconIndex }) => {
             </div>
 
             <div
-                className={`w-10 h-10 p-2.5 left-[2px] top-[850px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
+                className={`w-10 h-10 p-2.5 left-[2px] top-[50rem] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
                     ${activeIconIndex >= 3 ? "bg-sky-500" : "bg-white"}`}
             >
                 <RocketIcon
@@ -67,7 +67,7 @@ export const MiddleLine = ({ lineRef, activeIconIndex }) => {
             </div>
 
             <div
-                className={`w-10 h-10 p-2.5 left-[2px] top-[1130px] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
+                className={`w-10 h-10 p-2.5 left-[2px] top-[65rem] absolute rounded-lg shadow inline-flex justify-center items-center overflow-hidden
                     ${activeIconIndex >= 4 ? "bg-sky-500" : "bg-white"}`}
             >
                 <LineChartUpIcon
