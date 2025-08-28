@@ -11,11 +11,11 @@ export default function PromotionBanner() {
         <div className="self-stretch h-15 md:h-10 px-5 py-3 bg-slate-900 flex flex-col md:flex-row justify-between items-center">
             <div className="flex justify-start items-center gap-2">
                 <PhoneIcon className="size-4 relative overflow-hidden" height="16" width="16" />
-                <a href={`tel:${phoneNumberUS}`}>
+                <a href={`tel:+${phoneNumberUS.replace(/\D+/g, '')}`}>
                     <div className="justify-start text-white text-xs font-medium font-['Inter']">US: {phoneNumberUS}</div>
                 </a>
                 <span className="text-white">|</span>
-                <a href={`tel:${phoneNumberIND}`}>
+                <a href={`tel:+${phoneNumberIND.replace(/\D+/g, '')}`}>
                     <div className="justify-start text-white text-xs font-medium font-['Inter']">IN: {phoneNumberIND}</div>
                 </a>
             </div>
