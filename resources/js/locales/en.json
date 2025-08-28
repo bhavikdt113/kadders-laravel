@@ -1,5 +1,5 @@
 {
-    "us_phone_number": "+1 512 254 9606",
+    "us_phone_number": "+1 (512) 254-9606",
     "ind_phone_number": "+91 63582 63795",
     "sales_email": "sales@kadders.com",
     "get_quote": "Get Quote",
@@ -552,7 +552,7 @@
             "country": "USA",
             "flagSrc": "/assets/images/us-map.svg",
             "address": "5900 Balcones Drive, Suite 100, Austin, TX, 78731",
-            "phone": "+1 512 254 9606",
+            "phone": "+1 (512) 254-9606",
             "salesEmail": "info@kadders.com"
         },
         {
