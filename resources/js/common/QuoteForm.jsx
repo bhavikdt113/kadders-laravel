@@ -3,7 +3,7 @@ import axios from 'axios';
 import { toast } from 'react-toastify';
 import 'react-phone-number-input/style.css';
 import PhoneInput from 'react-phone-number-input';
-import { parsePhoneNumber } from 'libphonenumber-js';
+import { parsePhoneNumber, validatePhoneNumberLength } from 'libphonenumber-js';
 import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 import { PrimaryBigButton } from './PrimaryBigButton';
 
@@ -142,7 +142,7 @@ export default function QuoteForm({ quoteFor }) {
                             </div>
 
                             <div className="self-stretch md:inline-flex justify-start items-start gap-6">
-                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 md:inline-flex flex-col justify-start items-start">
+                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="w-full md:w-1/2 flex-1 md:inline-flex flex-col justify-start items-start">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                         <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                             <label htmlFor="email" className="text-neutral-500 text-base font-medium">Email <span className="text-red-500">*</span></label>
@@ -159,21 +159,38 @@ export default function QuoteForm({ quoteFor }) {
                                         </div>
                                     </div>
                                 </div>
-                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="true" data-show-trailing-icon="false" data-state="Default" data-variant="Phone Number" className="flex-1 md:inline-flex flex-col justify-start items-start">
+
+                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="true" data-show-trailing-icon="false" data-state="Default" data-variant="Phone Number" className="w-full md:w-[47%]  flex-1 md:inline-flex flex-col justify-start items-start">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                         <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                             <label htmlFor="phone" className="text-neutral-500 text-base font-medium">Phone Number <span className="text-red-500">*</span></label>
-                                            <div className={`w-full rounded-xl shadow outline outline-1 ${errorText('phone') ? 'outline-red-500' : 'outline-gray-300'} bg-white`}>
+                                            <div className={`h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center ${errorText('phone') ? 'outline-red-500' : 'outline-gray-300'} w-full`}>
                                                 <PhoneInput
                                                     international
                                                     defaultCountry="US"
                                                     value={formData.phone}
                                                     onChange={(value) => {
-                                                        let country = '';
+                                                        let country = 'US';
+                                                        let error = "";
+                                                        let formattedValue = value;
+
                                                         if (value) {
                                                             try {
                                                                 const phoneNumber = parsePhoneNumber(value);
-                                                                country = phoneNumber.country || '';
+                                                                country = phoneNumber.country || 'US';
+
+                                                                const lengthError = validatePhoneNumberLength(
+                                                                    phoneNumber.nationalNumber,
+                                                                    country
+                                                                );
+                                                                if (lengthError) {
+                                                                    error =
+                                                                        lengthError === "TOO_SHORT"
+                                                                            ? "Phone number is too short"
+                                                                            : lengthError === "TOO_LONG"
+                                                                                ? "Phone number is too long"
+                                                                                : "Invalid phone number";
+                                                                }
                                                             } catch (e) {
                                                                 console.warn('Invalid phone:', value);
                                                             }
@@ -182,12 +199,17 @@ export default function QuoteForm({ quoteFor }) {
                                                             ...prev,
                                                             phone: value,
                                                             phoneCountry: country,
+                                                            phoneError: error,
                                                         }));
                                                     }}
-                                                    className="w-full h-12 px-4 py-2 text-base text-zinc-400 font-normal bg-transparent outline-none"
+                                                    className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
                                                     name="phone"
                                                 />
                                             </div>
+                                            {formData.phoneError && (
+                                                <p className="text-red-500 text-sm">{formData.phoneError}</p>
+                                            )}
+
                                             {errorText('phone') && <p className="text-red-500 text-sm">{errorText('phone')}</p>}
                                         </div>
                                     </div>

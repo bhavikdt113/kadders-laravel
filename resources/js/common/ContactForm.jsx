@@ -6,7 +6,7 @@ import { UploadIcon } from "./icons/UploadIcon";
 import { PrimaryBigButton } from "./PrimaryBigButton";
 import 'react-phone-number-input/style.css';
 import PhoneInput from 'react-phone-number-input';
-import { parsePhoneNumber } from 'libphonenumber-js';
+import { parsePhoneNumber, validatePhoneNumberLength } from 'libphonenumber-js';
 import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 
 export default function ContactForm() {
@@ -189,19 +189,35 @@ export default function ContactForm() {
                                 {errorText('email') && <p className="text-red-500 text-sm">{errorText('email')}</p>}
                             </div>
 
-                            <div className="w-full md:w-[48%] flex flex-col justify-start items-start gap-1.5">
+                            <div className="w-full md:w-[47%] flex flex-col justify-start items-start gap-1.5">
                                 <label htmlFor="phone" className="text-neutral-500 text-base font-medium">Phone Number <span className="text-red-500">*</span></label>
-                                <div className={`w-full rounded-xl shadow outline outline-1 ${errorText('phone') ? 'outline-red-500' : 'outline-gray-300'} bg-white`}>
+                                <div className={`h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center ${errorText('phone') ? 'outline-red-500' : 'outline-gray-300'} w-full`}>
                                     <PhoneInput
                                         international
                                         defaultCountry="US"
                                         value={formData.phone}
                                         onChange={(value) => {
-                                            let country = '';
+                                            let country = 'US';
+                                            let error = "";
+                                            let formattedValue = value;
+
                                             if (value) {
                                                 try {
                                                     const phoneNumber = parsePhoneNumber(value);
-                                                    country = phoneNumber.country || '';
+                                                    country = phoneNumber.country || 'US';
+
+                                                    const lengthError = validatePhoneNumberLength(
+                                                        phoneNumber.nationalNumber,
+                                                        country
+                                                    );
+                                                    if (lengthError) {
+                                                        error =
+                                                            lengthError === "TOO_SHORT"
+                                                                ? "Phone number is too short"
+                                                                : lengthError === "TOO_LONG"
+                                                                    ? "Phone number is too long"
+                                                                    : "Invalid phone number";
+                                                    }
                                                 } catch (e) {
                                                     console.warn('Invalid phone:', value);
                                                 }
@@ -210,12 +226,17 @@ export default function ContactForm() {
                                                 ...prev,
                                                 phone: value,
                                                 phoneCountry: country,
+                                                phoneError: error,
                                             }));
                                         }}
-                                        className="w-full h-12 px-4 py-2 text-base text-zinc-400 font-normal bg-transparent outline-none"
+                                        className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
                                         name="phone"
                                     />
                                 </div>
+                                {formData.phoneError && (
+                                    <p className="text-red-500 text-sm">{formData.phoneError}</p>
+                                )}
+
                                 {errorText('phone') && <p className="text-red-500 text-sm">{errorText('phone')}</p>}
                             </div>
                         </div>
