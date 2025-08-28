@@ -24,7 +24,7 @@ export const ProcessSection = () => {
 
     useEffect(() => {
         let ticking = false;
-        const iconPositions = [30, 417, 784, 1151, 1350];
+        const iconPositions = [30, 390, 690, 950, 1250];
 
         const handleScroll = () => {
             if (!sectionRef.current || !leftRef.current) return;
@@ -95,7 +95,7 @@ export const ProcessSection = () => {
     return (
         <div
             ref={sectionRef}
-            className="w-full max-sm:px-5 py-38 bg-white relative inline-flex justify-start items-start max-sm:flex max-sm:flex-col"
+            className="w-full px-5 py-38 bg-white relative inline-flex justify-start items-start flex flex-col md:flex-row"
         >
             {/* Left Text Block */}
             <div
@@ -126,7 +126,7 @@ export const ProcessSection = () => {
                         <div className="self-stretch text-neutral-500 text-base font-normal leading-normal tracking-tight">
                             {card.desc}
                         </div>
-                        <div className="absolute opacity-10 text-neutral-900 text-[155px] top-[-40px] right-[-30px] font-semibold leading-[186px]">
+                        <div className={`absolute text-[155px] top-[-40px] right-[-30px] font-semibold leading-[186px] ${activeIconIndex >= (card.bigNum - 1) ? "text-sky-500 opacity-60" : "text-neutral-900 opacity-10"}`}>
                             {card.bigNum}
                         </div>
                     </div>

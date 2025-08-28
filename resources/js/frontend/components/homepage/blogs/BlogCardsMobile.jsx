@@ -1,10 +1,10 @@
 export const BlogsCardsMobile = ({ title, author, publishedDate, blogLink, image }) => {
-    const truncatedTitle = title.length > 45
-        ? title.slice(0, 45) + "..."
+    const truncatedTitle = title.length > 55
+        ? title.slice(0, 55) + "..."
         : title;
 
     return (
-        <div className="self-stretch py-6 border-b border-sky-950 inline-flex justify-start items-start gap-4">
+        <div className="w-full self-stretch py-6 border-b border-sky-950 inline-flex justify-start items-start gap-4">
             <img className="w-24 self-stretch rounded-[10px]" src={image} />
             <div className="flex-1 inline-flex flex-col justify-start items-start gap-2">
                 <div className="size- opacity-60 inline-flex justify-start items-center gap-1">

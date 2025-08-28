@@ -15,8 +15,8 @@ export const BlogsSection = () => {
     const blogs = useArrayTranslation("blogs");
 
     return (
-        <div className="w-full max-sm:p-5 md:p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-start md:gap-20 overflow-hidden">
-            <div className="self-stretch inline-flex justify-start items-center gap-4 max-sm:flex max-sm:flex-col">
+        <div className="w-full p-5 md:p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-start gap-10 md:gap-20 overflow-hidden">
+            <div className="self-stretch inline-flex justify-start items-center gap-4 flex flex-col md:flex-row">
                 <div className="flex-1 md:pr-36 inline-flex flex-col justify-start items-start gap-2">
                     <BadgeDark badgeTitle={badgeTitle} />
                     <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
@@ -26,7 +26,7 @@ export const BlogsSection = () => {
                 <SecondaryButton title={viewAllBlogs} href={homePageBlogsUrl} hasLink="true" />
             </div>
 
-            <div className="max-sm:hidden">
+            <div className="hidden md:block">
                 <div className="self-stretch inline-flex justify-start items-center gap-6">
                     <div className="w-[40%] self-stretch p-8 rounded-3xl inline-flex flex-col justify-end items-end gap-6">
                         <img className="self-stretch flex-1 rounded-[10px]" src={mainBlog.image} />
