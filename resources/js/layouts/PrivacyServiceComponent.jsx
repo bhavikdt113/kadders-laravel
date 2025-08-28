@@ -6,8 +6,12 @@ import PTag from "../common/PTag";
 import StickyMobileNavigation from "../common/StickyMobileNavigation";
 import StickyNavigation from "../common/StickyNavigation";
 import TitleTag from "../common/TitleTag";
+import { useArrayTranslation } from "../useArrayTranslation";
 
 export default function PrivacyServiceComponent() {
+    const phoneNumberUS = useArrayTranslation('us_phone_number');
+    const phoneNumberIND = useArrayTranslation('ind_phone_number');
+
     return (
         <div className="main-section max-w-[1920px] mx-auto">
             <StickyNavigation />
@@ -182,7 +186,7 @@ export default function PrivacyServiceComponent() {
                                 <div className="self-stretch justify-end text-neutral-950 text-xl font-normal font-['Mona_Sans'] leading-7">Kadders</div>
                                 <div className="self-stretch justify-end">
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span>
-                                    <a href="tel:+15122549606" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 512 254 9606<br /></a>
+                                    <a href={`tel:+${phoneNumberUS.replace(/\D+/g, '')}`} class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 (512) 254-9606<br /></a>
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span>
                                     <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
                                 </div>
