@@ -87,7 +87,7 @@ export const IndustriesSection = () => {
 
     return (
         <div className="self-stretch w-full h-[810px] p-5 md:p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-center gap-20 overflow-hidden">
-            <div className="self-stretch md:pr-[600px] inline-flex justify-start items-center gap-6">
+            <div className="self-stretch md:pr-[20rem] inline-flex justify-start items-center gap-6">
                 <div className="flex-1 inline-flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2">
                         <BadgeDark badgeTitle={badgeTitle} />
@@ -145,8 +145,8 @@ export const IndustriesSection = () => {
                     </div>
                 </div>
             </div>
-            <div className="w-60 h-96 left-30 top-[20rem] absolute bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden z-1" />
-            <div className="w-48 h-96 right-[-5rem] top-[45rem] absolute origin-top-left -rotate-180 bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden z-1" />
+            <div className="w-60 h-96 left-10 md:left-27 top-[20rem] absolute bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden md:z-1" />
+            <div className="w-48 h-96 right-[-10rem] md:right-[-6rem] top-[45rem] absolute origin-top-left -rotate-180 bg-gradient-to-r from-slate-900 to-slate-900/0 max-sm:hidden md:z-1" />
         </div >
     )
 };
