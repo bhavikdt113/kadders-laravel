@@ -18,8 +18,6 @@ export const ProcessSection = () => {
     const cardRefs = useRef([]);
     const lineRef = useRef(null);
 
-    const [isSticky, setIsSticky] = useState(false);
-    const [scrollProgress, setScrollProgress] = useState(0);
     const [activeIconIndex, setActiveIconIndex] = useState(0);
 
     useEffect(() => {

@@ -18,13 +18,11 @@ export const ProcessSection = () => {
     const cardRefs = useRef([]);
     const lineRef = useRef(null);
 
-    const [isSticky, setIsSticky] = useState(false);
-    const [scrollProgress, setScrollProgress] = useState(0);
     const [activeIconIndex, setActiveIconIndex] = useState(0);
 
     useEffect(() => {
         let ticking = false;
-        const iconPositions = [30, 417, 784, 1151, 1350];
+        const iconPositions = [30, 390, 690, 950, 1250];
 
         const handleScroll = () => {
             if (!sectionRef.current || !leftRef.current) return;
@@ -127,7 +125,7 @@ export const ProcessSection = () => {
                         <div className="self-stretch text-neutral-500 text-base font-normal leading-normal tracking-tight">
                             {card.desc}
                         </div>
-                        <div className="absolute opacity-10 text-neutral-900 text-[155px] top-[-40px] right-[-30px] font-semibold leading-[186px]">
+                        <div className={`absolute text-[155px] top-[-40px] right-[-30px] font-semibold leading-[186px] ${activeIconIndex >= (card.bigNum - 1) ? "text-sky-500 opacity-60" : "text-neutral-900 opacity-10"}`}>
                             {card.bigNum}
                         </div>
                     </div>

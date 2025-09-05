@@ -1,4 +1,5 @@
 import FaqSection from "../common/FaqSection";
+import { ServiceBenefits } from "../common/ServiceBenefits";
 import StickyMobileNavigation from "../common/StickyMobileNavigation";
 import StickyNavigation from "../common/StickyNavigation";
 import WoocommerceBestServices from "../frontend/components/services/woocommerce/best-services/WoocommerceBestServices";
@@ -25,6 +26,9 @@ export default function WoocommerceServiceComponent() {
             </div>
             <div className="px-2 md:p-8">
                 <WoocommerceBestServices />
+            </div>
+            <div className="px-2 md:p-8">
+                <ServiceBenefits service="woocommerce" />
             </div>
             <div className="px-2 md:px-8">
                 <JourneySection />
