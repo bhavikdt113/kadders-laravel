@@ -64,7 +64,7 @@ function Navigation() {
     }, [mobileOpen]);
 
     return (
-        <div id="menu-header" className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl z-10">
+        <div id="menu-header" className="flex relative justify-between items-center self-stretch px-6 py-5 rounded-3xl bg-neutral-50 max-sm:flex-wrap max-sm:px-5 max-sm:py-4 max-sm:rounded-2xl shadow-sm z-10">
             <div className="flex relative flex-col gap-3.5 items-start">
                 <a href="/" aria-label="Kadders">
                     <KaddersLogoWhite height="30" width="150" viewBox="0 0 210 30" />
@@ -112,12 +112,12 @@ function Navigation() {
                                     ref={megaRef}
                                     onMouseEnter={() => setOpenMega(true)}
                                     onMouseLeave={() => setOpenMega(false)}
-                                    className="absolute top-full left-0 mt-6 w-[900px] bg-white rounded-2xl shadow-lg flex ring-1 ring-black/5 overflow-hidden z-50"
+                                    className="absolute top-full mt-6 w-[60rem] h-[325px] bg-white rounded-2xl shadow-lg flex ring-1 ring-black/5 overflow-hidden z-50"
                                     role="region"
                                     aria-label="Services mega menu"
                                 >
                                     {/* Left categories */}
-                                    <div className="w-1/4 bg-neutral-100 p-6">
+                                    <div className="w-1/4 p-6 border-r border-gray-200">
                                         <ul className="space-y-2">
                                             {megaMenuData.map((cat, ci) => (
                                                 <li key={cat.key}>
@@ -169,23 +169,10 @@ function Navigation() {
                                     </div>
 
                                     {/* Right promo card */}
-                                    <div className="w-1/4 bg-gradient-to-br from-slate-800 to-sky-600 text-white p-6 flex flex-col justify-between">
-                                        <div>
-                                            <h3 className="text-lg font-semibold mb-2">
-                                                Speed up your software development journey.
-                                            </h3>
-                                            <p className="text-sm mb-4">
-                                                Partner with us for scalable, high-quality builds and
-                                                design-forward experiences.
-                                            </p>
-                                        </div>
-                                        <div>
-                                            <a
-                                                href="#contact-us"
-                                                className="inline-block w-full text-center px-4 py-3 bg-blue-400 rounded-lg font-semibold hover:bg-blue-500 transition"
-                                            >
-                                                Contact us today
-                                            </a>
+                                    <div className="w-1/4 bg-gradient-to-br from-slate-800 to-sky-600 text-white p-6 flex flex-col justify-between radius-md m-2 rounded-2xl">
+                                        <div className="self-stretch justify-start text-white text-2xl font-medium font-['Mona_Sans'] leading-loose">Speed up your software development journey.</div>
+                                        <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-size="btn_md" data-state="Default" data-veriant="Default" className="size-30 px-6 py-4 bg-sky-500 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] inline-flex justify-center items-center gap-2 overflow-hidden">
+                                            <div className="justify-start text-white text-lg font-semibold font-['Mona_Sans'] leading-snug">Contact us today</div>
                                         </div>
                                     </div>
                                 </div>
@@ -206,7 +193,7 @@ function Navigation() {
             </nav>
 
             <a
-                href="#get-quote"
+                href="/contact-us"
                 className="hidden lg:flex relative gap-2 justify-center items-center px-5 py-3 bg-sky-500 rounded-xl cursor-pointer max-sm:px-4 max-sm:py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-600 focus:ring-offset-2 hover:bg-sky-600 transition-colors"
             >
                 <span className="relative text-base font-semibold leading-5 text-white max-sm:text-sm">
