@@ -187,7 +187,7 @@ export const MobileMenu = ({ topLevelMenu, megaMenu, onClose }) => {
 
                     <div className="pt-10">
                         <a
-                            href="#get-quote"
+                            href="/contact-us"
                             className="flex md:hidden gap-2 justify-center items-center px-5 py-3 bg-sky-500 rounded-xl cursor-pointer max-sm:px-4 max-sm:py-2.5 focus:outline-none focus:ring-2 focus:ring-sky-600 focus:ring-offset-2 hover:bg-sky-600 transition-colors"
                         >
                             <span className="text-base font-semibold leading-5 text-white max-sm:text-sm">

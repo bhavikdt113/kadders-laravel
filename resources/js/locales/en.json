@@ -566,7 +566,7 @@
     "company_links": [
         {
             "text": "About us",
-            "href": "#"
+            "href": "/about-us"
         },
         {
             "text": "Blogs",
@@ -577,8 +577,8 @@
             "href": "#"
         },
         {
-            "text": "Contact",
-            "href": "#"
+            "text": "Contact Us",
+            "href": "/contact-us"
         }
     ],
     "service_links": [
@@ -651,12 +651,12 @@
         },
         {
             "title": "Contact Us",
-            "url": "#contact-us",
+            "url": "/contact-us",
             "hasChilds": false
         },
         {
             "title": "About Us",
-            "url": "#about-us",
+            "url": "/about-us",
             "hasChilds": false
         }
     ],
@@ -1399,5 +1399,34 @@
     "wordpress_blog_badge": "Our Blogs",
     "wordpress_blog_heading": "News & Insights from our blog",
     "wordpress_blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
-    "wordpress_blogs_url": "#"
+    "wordpress_blogs_url": "#",
+    "aboutus_vision_heading": "Let's Build Something Great Together",
+    "aboutus_vision_desc": "Ready to start your digital transformation?",
+    "contactus_vision_heading": "Let's Build Something Great Together",
+    "contactus_vision_desc": "Ready to start your digital transformation?",
+    "contactus_faq_badge": "FAQ's",
+    "contactus_faq_heading": "Questions You May Have",
+    "contactus_faq_desc": "We've answered the most common ones below.",
+    "contactus_faqs": [
+        {
+            "question": "How soon will I get a response after submitting the form?",
+            "answer": "We usually reply within 24-48 hours on business days."
+        },
+        {
+            "question": "Can I schedule a call instead of filling out the form?",
+            "answer": "Yes. Just mention your preferred time in the message box or email us directly at hello@kadders.com."
+        },
+        {
+            "question": "What kind of inquiries can I use this form for?",
+            "answer": "You can reach out for project discussions, partnership opportunities, career inquiries, or general questions."
+        },
+        {
+            "question": "Do you offer support for existing clients through this form?",
+            "answer": "If you're an existing client, you can still use this form, but for faster help we recommend reaching us via our dedicated support email: support@kadders.com."
+        },
+        {
+            "question": "Where is your office located?",
+            "answer": "Our offices are in India, USA & UAE. You can also connect with us online if you're not nearby."
+        }
+    ]
 }

@@ -38,7 +38,6 @@ function JourneySection() {
 
                     <div className="flex flex-row gap-6">
                         <PrimaryBigButton title="Start Your Journey" href="#" />
-                        <SecondaryButton title="Get Your Custom Quote" href="#" />
                     </div>
                 </div>
 

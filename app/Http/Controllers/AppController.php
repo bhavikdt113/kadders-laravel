@@ -61,4 +61,24 @@ class AppController extends Controller
     {
         return view('frontend.engagement-models');
     }
+
+    /**
+     * contactUs
+     *
+     * @return View
+     */
+    public function contactUs(): View
+    {
+        return view('frontend.contact_us');
+    }
+
+    /**
+     * aboutUs
+     *
+     * @return View
+     */
+    public function aboutUs(): View
+    {
+        return view('frontend.about_us');
+    }
 }
