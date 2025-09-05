@@ -80,7 +80,7 @@ const StickyNavigation = () => {
                     ))}
                 </div>
 
-                <PrimaryButton title="Get Quote" href="#" />
+                <PrimaryButton title="Get Quote" href="/contact-us" />
 
                 <button
                     onClick={scrollToTop}

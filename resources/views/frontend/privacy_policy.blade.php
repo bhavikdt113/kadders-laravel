@@ -8,7 +8,7 @@
 @endsection
 
 @section('body')
-    <header id="privacy-header"></header>
+    <header id="common-header"></header>
     <div id="privacy"></div>
     <footer id="footer"></footer>
 @endsection

@@ -120,12 +120,12 @@
 
 .glow-border-new {
     fill: none;
-    stroke: #0392ead4;
+    stroke: #ea3103d4;
     stroke-width: 12px;
     stroke-linejoin: round;
     filter: drop-shadow(50px 50px 88px #0392ead4) drop-shadow(50px 50px 185px #0392ead4) blur(8px);
-    stroke-dasharray: 1076;
-    stroke-dashoffset: 1076;
+    stroke-dasharray: 550;
+    stroke-dashoffset: 550;
     width: 269px;
     animation: 8s linear infinite runAround;
     position: absolute;
@@ -135,7 +135,7 @@
 
 @keyframes runAround {
     0% {
-        stroke-dashoffset: 1076;
+        stroke-dashoffset: 1000;
     }
 
     100% {

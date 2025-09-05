@@ -25,6 +25,9 @@ import PrivacyHeaderComponent from "./layouts/PrivacyHeaderComponent";
 import PrivacyServiceComponent from "./layouts/PrivacyServiceComponent";
 import TermsServiceComponent from "./layouts/TermsServiceComponent";
 import TechnologiesComponent from "./layouts/TechnologiesComponent";
+
+import AboutUsComponent from "./layouts/AboutUsComponent";
+import ContactUsComponent from "./layouts/ContactUsComponent";
 import NotFoundComponent from "./layouts/NotFoundComponent";
 
 // Mount helper
@@ -58,10 +61,13 @@ const WoocommerceServiceElement = document.getElementById("services-woocommerce"
 const PricingHeaderElement = document.getElementById("pricing-header");
 const PricingServiceElement = document.getElementById("pricing");
 
-const PrivacyHeaderElement = document.getElementById("privacy-header");
+const PrivacyHeaderElement = document.getElementById("common-header");
 const PrivacyServiceElement = document.getElementById("privacy");
 const TermsServiceElement = document.getElementById("terms");
 const TechnologiesElement = document.getElementById("technologies");
+
+const AboutUsElement = document.getElementById("about_us");
+const ContactUsElement = document.getElementById("contact_us");
 const NotFoundElement = document.getElementById("notfound");
 
 // Mount components
@@ -86,4 +92,6 @@ mountIfExists(PrivacyHeaderElement, PrivacyHeaderComponent);
 mountIfExists(PrivacyServiceElement, PrivacyServiceComponent);
 mountIfExists(TermsServiceElement, TermsServiceComponent);
 mountIfExists(TechnologiesElement, TechnologiesComponent);
+mountIfExists(AboutUsElement, AboutUsComponent);
+mountIfExists(ContactUsElement, ContactUsComponent);
 mountIfExists(NotFoundElement, NotFoundComponent);

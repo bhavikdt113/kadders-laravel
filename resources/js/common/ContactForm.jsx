@@ -9,7 +9,7 @@ import PhoneInput from 'react-phone-number-input';
 import { parsePhoneNumber, validatePhoneNumberLength } from 'libphonenumber-js';
 import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 
-export default function ContactForm() {
+export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600px]" }) {
     const { executeRecaptcha } = useGoogleReCaptcha();
 
     const [formData, setFormData] = useState({
@@ -137,7 +137,7 @@ export default function ContactForm() {
 
     return (
         <form onSubmit={handleSubmit}>
-            <div className="w-full md:w-[600px] max-w-full px-6 py-8 bg-white rounded-3xl shadow-[0px_4px_34px_0px_rgba(0,0,0,0.08)] inline-flex flex-col justify-center items-start gap-12 md:z-11">
+            <div className={`w-full ${formWidth} max-w-full px-6 py-8 bg-white rounded-3xl inline-flex flex-col justify-center items-start gap-12 md:z-11`}>
                 <div className="w-full flex flex-col justify-center items-end gap-8">
                     <div className="w-full flex flex-col justify-start items-start gap-6">
                         <input type="hidden" name="phoneCountry" value={formData.phoneCountry} />
@@ -353,7 +353,7 @@ export default function ContactForm() {
                     </div>
 
                     {/* Submit Button */}
-                    <PrimaryBigButton title={submitting ? 'Submitting...' : 'Submit'} type="submit" />
+                    <PrimaryBigButton title={submitting ? 'Submitting...' : 'Submit'} type="submit" buttonFull={buttonFull} />
                 </div>
             </div>
         </form>

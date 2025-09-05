@@ -15,6 +15,8 @@ Route::get('/privacy-policy', [AppController::class, 'privacyPolicy'])->name('se
 Route::get('/terms', [AppController::class, 'terms'])->name('services-terms');
 Route::get('/technologies', [AppController::class, 'technologies'])->name('technologies');
 Route::get('/pricing', [AppController::class, 'pricing'])->name('pricing');
+Route::get('/contact-us', [AppController::class, 'contactUs'])->name('contact-us');
+Route::get('/about-us', [AppController::class, 'aboutUs'])->name('about-us');
 
 Route::prefix("/services")->group(function () {
     Route::get('/shopify', [ServicesController::class, 'shopify'])->name('services-shopify');
