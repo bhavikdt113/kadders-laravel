@@ -20,14 +20,15 @@
     animation-play-state: paused;
 }
 
-.animate-dash {
-    background-image: repeating-linear-gradient(to right,
-            #3b82f6 0px,
-            #bbc3d1 10px,
-            transparent 10px,
-            transparent 20px);
-    background-size: 40px 2px;
-    animation: dash 35S linear infinite;
+.animated-dash {
+    stroke-dasharray: 6.97 6.97;
+    animation: dashmove 5s linear infinite;
+}
+
+@keyframes dashmove {
+    to {
+        stroke-dashoffset: -200;
+    }
 }
 
 .main-div {
@@ -141,4 +142,46 @@
     100% {
         stroke-dashoffset: 0;
     }
+}
+
+@keyframes spin-slow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes spin-slow-reverse {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+@keyframes spin-reverse {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+.animate-spin-slow {
+    animation: spin-slow 20s linear infinite;
+}
+
+.animate-spin-slow-reverse {
+    animation: spin-slow-reverse 20s linear infinite;
+}
+
+.animate-spin-reverse {
+    animation: spin-reverse 20s linear infinite;
 }

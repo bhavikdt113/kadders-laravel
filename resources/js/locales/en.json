@@ -1428,5 +1428,113 @@
             "question": "Where is your office located?",
             "answer": "Our offices are in India, USA & UAE. You can also connect with us online if you're not nearby."
         }
+    ],
+    "shopify_benefits_title": "Benefits of Using Shopify for E-commerce Development",
+    "shopify_benefits_desc": "Shopify is a leading e-commerce platform designed to help businesses launch, manage, and grow online stores with ease. Its robust features and secure infrastructure make it a top choice for merchants worldwide.",
+    "shopify_benefits_row_1": [
+        {
+            "title": "Quick Setup and Launch",
+            "desc": "Shopify simplifies store setup with ready-to-use templates and a user-friendly interface, reducing time to market.",
+            "img": "/assets/images/services/shopify-quick-setup.svg"
+        },
+        {
+            "title": "Secure and Reliable",
+            "desc": "With built-in hosting, SSL certificates, and PCI compliance, Shopify ensures your store is secure and trustworthy.",
+            "img": "/assets/images/services/shopify-secure.svg"
+        },
+        {
+            "title": "Scalable for Growth",
+            "desc": "Whether you're starting small or handling thousands of orders, Shopify scales seamlessly as your business grows.",
+            "img": "/assets/images/services/shopify-scalable.svg"
+        }
+    ],
+    "shopify_benefits_row_2": [
+        {
+            "title": "Extensive App Marketplace",
+            "desc": "Shopify's app ecosystem provides powerful add-ons for marketing, analytics, shipping, and more.",
+            "img": "/assets/images/services/shopify-app-market.svg"
+        },
+        {
+            "title": "Mobile-Friendly Design",
+            "desc": "Every Shopify theme is responsive, ensuring a smooth shopping experience across all devices.",
+            "img": "/assets/images/services/shopify-mobile.svg"
+        },
+        {
+            "title": "24/7 Support",
+            "desc": "Round-the-clock support helps you resolve issues quickly and keep your business running smoothly.",
+            "img": "/assets/images/services/shopify-support.svg"
+        }
+    ],
+    "wordpress_benefits_title": "Benefits of Using WordPress for Web Development",
+    "wordpress_benefits_desc": "WordPress powers over 40% of websites worldwide thanks to its flexibility, ease of use, and vibrant community. It's ideal for businesses looking to build everything from blogs to enterprise-level websites.",
+    "wordpress_benefits_row_1": [
+        {
+            "title": "Flexible and Customizable",
+            "desc": "With thousands of themes and plugins, WordPress can be tailored to any business need or industry.",
+            "img": "/assets/images/services/wordpress-flexible.svg"
+        },
+        {
+            "title": "User-Friendly CMS",
+            "desc": "Its intuitive dashboard makes it easy for anyone to manage content without technical expertise.",
+            "img": "/assets/images/services/wordpress-user-friendly.svg"
+        },
+        {
+            "title": "SEO-Friendly Structure",
+            "desc": "WordPress is built with SEO best practices in mind, making it easier to rank higher on search engines.",
+            "img": "/assets/images/services/wordpress-seo.svg"
+        }
+    ],
+    "wordpress_benefits_row_2": [
+        {
+            "title": "Huge Community Support",
+            "desc": "A large global community ensures continuous improvements, updates, and resources.",
+            "img": "/assets/images/services/wordpress-community.svg"
+        },
+        {
+            "title": "Cost-Effective Development",
+            "desc": "Open-source and budget-friendly, WordPress offers a low barrier to entry without compromising on quality.",
+            "img": "/assets/images/services/wordpress-cost.svg"
+        },
+        {
+            "title": "Scalable Performance",
+            "desc": "From small business sites to high-traffic portals, WordPress adapts to your growth.",
+            "img": "/assets/images/services/wordpress-performance.svg"
+        }
+    ],
+    "woocommerce_benefits_title": "Benefits of Using WooCommerce for E-commerce",
+    "woocommerce_benefits_desc": "WooCommerce brings powerful e-commerce capabilities to WordPress, offering businesses a flexible and customizable way to sell online.",
+    "woocommerce_benefits_row_1": [
+        {
+            "title": "Seamless WordPress Integration",
+            "desc": "WooCommerce blends perfectly with WordPress, giving you a single platform to manage both content and commerce.",
+            "img": "/assets/images/services/woo-seamless.svg"
+        },
+        {
+            "title": "Highly Customizable",
+            "desc": "From product pages to checkout flows, every element can be customized to fit your brand.",
+            "img": "/assets/images/services/woo-customizable.svg"
+        },
+        {
+            "title": "Extensive Plugin Ecosystem",
+            "desc": "Enhance your store with thousands of plugins for payments, shipping, and marketing.",
+            "img": "/assets/images/services/woo-plugins.svg"
+        }
+    ],
+    "woocommerce_benefits_row_2": [
+        {
+            "title": "Scalable for Any Business Size",
+            "desc": "WooCommerce supports everything from small stores to large-scale operations with complex needs.",
+            "img": "/assets/images/services/woo-scalable.svg"
+        },
+        {
+            "title": "Secure Transactions",
+            "desc": "Built-in security measures and support for trusted payment gateways keep customer data safe.",
+            "img": "/assets/images/services/woo-secure.svg"
+        },
+        {
+            "title": "Strong Community Support",
+            "desc": "A large developer and merchant community ensures regular updates and a wealth of resources.",
+            "img": "/assets/images/services/woo-support.svg"
+        }
     ]
 }

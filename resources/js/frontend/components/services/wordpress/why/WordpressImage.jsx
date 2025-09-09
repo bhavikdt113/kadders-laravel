@@ -20,7 +20,7 @@ function WordpressImage() {
                                 cy="200"
                                 r="180"
                                 stroke="url(#circleGradient)"
-                                strokeWidth="2.32329"
+                                strokeWidth="1"
                                 strokeDasharray="6,6"
                             >
                                 <animateTransform
@@ -115,6 +115,26 @@ function WordpressImage() {
                         </svg>
                     </div>
                 </div>
+
+                <div className="flex flex-row relative">
+                    <div className="absolute top-[-20.5rem] left-[-1rem] rotate-[21deg]">
+                        <svg width="3" height="180" viewBox="0 0 3 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M1.43457 0.137817L1.43456 180.667"
+                                stroke="url(#paint0_linear)"
+                                strokeWidth="2.32329"
+                                strokeDasharray="0,148"
+                            >
+                                <animate
+                                    attributeName="stroke-dasharray"
+                                    values="0,148;6,6;6,6"
+                                    keyTimes="0;0.5;1"
+                                    dur="4s"
+                                    repeatCount="indefinite" />
+                            </path>
+                        </svg>
+                    </div>
+                </div>
             </div>
 
             {/* Right side lines */}
@@ -161,6 +181,26 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-26rem] left-[5rem] rotate-[-20deg]">
+                        <svg width="3" height="200" viewBox="0 0 3 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M1.43457 0.137817L1.43456 200.667"
+                                stroke="url(#paint0_linear)"
+                                strokeWidth="2.32329"
+                                strokeDasharray="0,148"
+                            >
+                                <animate
+                                    attributeName="stroke-dasharray"
+                                    values="0,148;6,6;6,6"
+                                    keyTimes="0;0.5;1"
+                                    dur="4s"
+                                    repeatCount="indefinite" />
+                            </path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div className="flex flex-row relative">
+                    <div className="absolute top-[-22.9rem] left-[8.8rem] rotate-[21deg]">
                         <svg width="3" height="200" viewBox="0 0 3 200" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path
                                 d="M1.43457 0.137817L1.43456 200.667"
