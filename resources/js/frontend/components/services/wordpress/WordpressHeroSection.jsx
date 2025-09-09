@@ -22,7 +22,7 @@ export const WordpressHeroSection = () => {
                                     <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-loose">Get a fast, mobile-friendly WordPress website designed to fit your business needs. Our WordPress development services focus on speed, SEO, and easy user experience to help you bring in more visitors and grow your online sales.</div>
                                 </div>
                                 <div className="size- inline-flex justify-start items-start gap-4">
-                                    <PrimaryBigButton title="Start Your Project" href="#" />
+                                    <PrimaryBigButton title="Start Your Project" href="/contact-us" />
                                 </div>
                             </div>
                             <div className="flex-1 p-3.5 relative rounded-[32px] inline-flex flex-col justify-end items-end gap-3.5">

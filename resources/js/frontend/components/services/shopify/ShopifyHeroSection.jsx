@@ -22,7 +22,7 @@ export const ShopifyHeroSection = () => {
                                     <div className="self-stretch justify-start text-white text-sm md:text-xl font-normal font-['Mona_Sans'] leading-loose">As a startup, our Shopify experts have industry experience. We build secure, scalable eCommerce stores and apps that enhance customer shopping. Our approach boosts sales while meeting business goals.</div>
                                 </div>
                                 <div className="size- inline-flex justify-start items-start gap-4">
-                                    <PrimaryBigButton title="Start Your Project" href="#" />
+                                    <PrimaryBigButton title="Start Your Project" href="/contact-us" />
                                 </div>
                             </div>
                             <div className="flex-1 p-3.5 relative rounded-[32px] inline-flex flex-col justify-end items-end gap-3.5">
