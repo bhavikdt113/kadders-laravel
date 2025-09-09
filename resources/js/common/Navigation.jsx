@@ -5,7 +5,7 @@ import { ChevronDown } from "./icons/ChevronDown";
 import { useArrayTranslation } from "../useArrayTranslation";
 import { HamburgerIcon } from "./icons/HamburgerIcon";
 import { MobileMenu } from "./MobileMenu";
-import { PrimaryBigButton } from "./PrimaryBigButton";
+import { PrimaryButton } from "./PrimaryButton";
 
 function Navigation() {
     const megaMenuData = useArrayTranslation("mega_menu");
@@ -173,7 +173,7 @@ function Navigation() {
                                     <div className="w-1/4 bg-gradient-to-br from-slate-800 to-sky-600 text-white p-6 flex flex-col justify-between radius-md m-2 rounded-2xl">
                                         <div className="self-stretch justify-start text-white text-2xl font-medium font-['Mona_Sans']">Speed up your software development journey.</div>
 
-                                        <PrimaryBigButton title="Contact us today" href="/contact-us" buttonFull={true} />
+                                        <PrimaryButton title="Contact us today" href="/contact-us" />
                                     </div>
                                 </div>
                             )}
