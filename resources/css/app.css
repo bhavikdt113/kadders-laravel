@@ -121,7 +121,7 @@
 
 .glow-border-new {
     fill: none;
-    stroke: #ea3103d4;
+    stroke: #0392ead4;
     stroke-width: 12px;
     stroke-linejoin: round;
     filter: drop-shadow(50px 50px 88px #0392ead4) drop-shadow(50px 50px 185px #0392ead4) blur(8px);

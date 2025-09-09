@@ -32,6 +32,10 @@ const LocationCard = ({
                 {country}
             </h2>
 
+            <div className="self-stretch mt-4 px-24 text-base leading-6 text-center text-white not-italic">
+                {address}
+            </div>
+
             <div className="self-stretch h-15 md:h-10 px-5 py-3 bg-slate-900 flex flex-col md:flex-col justify-between items-center gap-3">
                 <a
                     href={`tel:+${phone.replace(/\D+/g, '')}`}
