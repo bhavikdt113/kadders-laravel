@@ -1,7 +1,7 @@
 {
     "us_phone_number": "+1 (512) 254-9606",
     "ind_phone_number": "+91 63582 63795",
-    "sales_email": "sales@kadders.com",
+    "sales_email": "hello@kadders.com",
     "get_quote": "Get Quote",
     "contact_us_today": "Contact us today",
     "hero_badge": "Build. Scale. Elevate",
@@ -553,14 +553,14 @@
             "flagSrc": "/assets/images/us-map.svg",
             "address": "5900 Balcones Drive, Suite 100, Austin, TX, 78731",
             "phone": "+1 (512) 254-9606",
-            "salesEmail": "sales@kadders.com"
+            "salesEmail": "hello@kadders.com"
         },
         {
             "country": "India",
             "flagSrc": "/assets/images/india-map.svg",
             "address": "4th Floor, Shree Square, near GTPL House, Off Sindhu Bhavan Marg, Bodakdev, Ahmedabad, Gujarat 380059",
             "phone": "+91 63582 63795",
-            "salesEmail": "sales@kadders.com"
+            "salesEmail": "hello@kadders.com"
         }
     ],
     "company_links": [

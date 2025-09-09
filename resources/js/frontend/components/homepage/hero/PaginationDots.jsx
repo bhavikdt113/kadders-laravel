@@ -18,7 +18,7 @@ function PaginationDots({ currentSlide, totalSlides, onDotClick }) {
                 <button
                     key={index}
                     className={`relative w-10 h-2 rounded-[99px] max-sm:h-1.5 max-sm:w-[30px] focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 transition-all duration-300 ${currentSlide === index
-                        ? 'bg-white scale-140'
+                        ? 'bg-white scale-130'
                         : 'bg-[#ccc] bg-opacity-50 hover:bg-opacity-75'
                         }`}
                     onClick={() => onDotClick(index)}
