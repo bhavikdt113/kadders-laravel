@@ -5,6 +5,7 @@ import { ChevronDown } from "./icons/ChevronDown";
 import { useArrayTranslation } from "../useArrayTranslation";
 import { HamburgerIcon } from "./icons/HamburgerIcon";
 import { MobileMenu } from "./MobileMenu";
+import { PrimaryButton } from "./PrimaryButton";
 
 function Navigation() {
     const megaMenuData = useArrayTranslation("mega_menu");
@@ -170,10 +171,9 @@ function Navigation() {
 
                                     {/* Right promo card */}
                                     <div className="w-1/4 bg-gradient-to-br from-slate-800 to-sky-600 text-white p-6 flex flex-col justify-between radius-md m-2 rounded-2xl">
-                                        <div className="self-stretch justify-start text-white text-2xl font-medium font-['Mona_Sans'] leading-loose">Speed up your software development journey.</div>
-                                        <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-size="btn_md" data-state="Default" data-veriant="Default" className="size-30 px-6 py-4 bg-sky-500 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] inline-flex justify-center items-center gap-2 overflow-hidden">
-                                            <div className="justify-start text-white text-lg font-semibold font-['Mona_Sans'] leading-snug">Contact us today</div>
-                                        </div>
+                                        <div className="self-stretch justify-start text-white text-2xl font-medium font-['Mona_Sans']">Speed up your software development journey.</div>
+
+                                        <PrimaryButton title="Contact us today" href="/contact-us" />
                                     </div>
                                 </div>
                             )}

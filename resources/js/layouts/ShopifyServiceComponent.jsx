@@ -7,6 +7,7 @@ import WhyKaddersSection from "../frontend/components/services/shopify/kadders/W
 import { ProcessSection } from "../frontend/components/services/shopify/process/ProcessSection";
 import WhySections from "../frontend/components/services/shopify/why/WhySections";
 import StickyMobileNavigation from "../common/StickyMobileNavigation";
+import { ServiceBenefits } from "../common/ServiceBenefits";
 
 export default function ShopifyServiceComponent() {
     return (
@@ -25,6 +26,9 @@ export default function ShopifyServiceComponent() {
             </div>
             <div className="px-2 md:p-8">
                 <ShopifyBestServices />
+            </div>
+            <div className="px-2 md:p-8">
+                <ServiceBenefits service="shopify" />
             </div>
             <div className="px-2 md:px-8">
                 <JourneySection />

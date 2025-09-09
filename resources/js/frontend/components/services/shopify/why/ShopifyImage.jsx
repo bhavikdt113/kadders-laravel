@@ -48,9 +48,9 @@ function ShopifyImage() {
 
                     <div class="absolute top-0 left-0">
                         <svg width="166" height="385" viewBox="0 0 166 385" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M164.499 0.236821L164.499 3.85691C164.499 39.2031 135.845 67.8569 100.499 67.8569L65.499 67.8569C30.1528 67.8569 1.49902 96.5107 1.49901 131.857L1.49901 232.536C1.499 267.882 30.1528 296.536 65.499 296.536L100.499 296.536C135.845 296.536 164.499 325.189 164.499 360.536L164.499 384.237" stroke="url(#paint0_linear_1172_13191)" stroke-width="2.32329" stroke-dasharray="6.97 6.97" />
+                            <path className="animated-dash" d="M164.499 0.236821L164.499 3.85691C164.499 39.2031 135.845 67.8569 100.499 67.8569L65.499 67.8569C30.1528 67.8569 1.49902 96.5107 1.49901 131.857L1.49901 232.536C1.499 267.882 30.1528 296.536 65.499 296.536L100.499 296.536C135.845 296.536 164.499 325.189 164.499 360.536L164.499 384.237" stroke="url(#paint0_linear_1172_13191)" stroke-width="2.32329" stroke-dasharray="6.97 6.97" />
                             <defs>
-                                <linearGradient id="paint0_linear_1172_13191" x1="82.999" y1="179.317" x2="82.999" y2="0.236819" gradientUnits="userSpaceOnUse">
+                                <linearGradient id="paint0_linear_1172_13191" x1="82.999" y1="500.236819" x2="82.999" y2="0.236819" gradientUnits="userSpaceOnUse">
                                     <stop stop-color="#0392EA" stop-opacity="0" />
                                     <stop offset="1" stop-color="#0392EA" />
                                 </linearGradient>
@@ -73,10 +73,10 @@ function ShopifyImage() {
                     </div>
 
                     <div class="absolute top-[-50px] left-42">
-                        <svg width="3" height="188" viewBox="0 0 3 148" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1.43457 0.137817L1.43456 147.667" stroke="url(#paint0_linear_1172_13193)" stroke-width="2.32329" stroke-dasharray="6.97 6.97" />
+                        <svg width="3" height="480" viewBox="0 0 3 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path className="animated-dash" d="M1.43457 0.137817L1.43456 480.667" stroke="url(#paint0_linear_1172_13193)" stroke-width="2.32329" stroke-dasharray="6.97 6.97" />
                             <defs>
-                                <linearGradient id="paint0_linear_1172_13193" x1="0.93457" y1="0.137817" x2="0.934564" y2="147.667" gradientUnits="userSpaceOnUse">
+                                <linearGradient id="paint0_linear_1172_13193" x1="0.93457" y1="350.137817" x2="0.934564" y2="470.667" gradientUnits="userSpaceOnUse">
                                     <stop stop-color="#0392EA" />
                                     <stop offset="1" stop-color="#0392EA" stop-opacity="0" />
                                 </linearGradient>
@@ -100,9 +100,9 @@ function ShopifyImage() {
 
                     <div class="absolute top-0 left-43">
                         <svg width="167" height="385" viewBox="0 0 167 385" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M1.49319 0.0316116L1.49319 3.6517C1.49319 38.9979 30.147 67.6517 65.4932 67.6517L101.493 67.6517C136.839 67.6517 165.493 96.3055 165.493 131.652L165.493 232.33C165.493 267.677 136.839 296.33 101.493 296.33L65.4932 296.33C30.1469 296.33 1.49317 324.984 1.49316 360.33L1.49316 384.032" stroke="url(#paint0_linear_1172_13189)" stroke-width="2.32329" stroke-dasharray="6.97 6.97" />
+                            <path className="animated-dash" d="M1.49319 0.0316116L1.49319 3.6517C1.49319 38.9979 30.147 67.6517 65.4932 67.6517L101.493 67.6517C136.839 67.6517 165.493 96.3055 165.493 131.652L165.493 232.33C165.493 267.677 136.839 296.33 101.493 296.33L65.4932 296.33C30.1469 296.33 1.49317 324.984 1.49316 360.33L1.49316 384.032" stroke="url(#paint0_linear_1172_13189)" stroke-width="2.32329" stroke-dasharray="6.97 6.97" />
                             <defs>
-                                <linearGradient id="paint0_linear_1172_13189" x1="83.4932" y1="0.0316139" x2="83.4932" y2="153.196" gradientUnits="userSpaceOnUse">
+                                <linearGradient id="paint0_linear_1172_13189" x1="83.4932" y1="0.0316139" x2="83.4932" y2="500.236819" gradientUnits="userSpaceOnUse">
                                     <stop stop-color="#0392EA" />
                                     <stop offset="1" stop-color="#0392EA" stop-opacity="0" />
                                 </linearGradient>
