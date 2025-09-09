@@ -100,7 +100,7 @@ export const ProcessSection = () => {
             {/* Left Text Block */}
             <div
                 ref={leftRef}
-                className="flex-1 inline-flex flex-col justify-start items-start gap-4 w-full md:max-w-[50%] md:pl-20 md:pr-40 md:sticky top-32 self-start z-10"
+                className="flex-1 inline-flex flex-col justify-start items-start gap-4 w-full md:max-w-[50%] md:pl-10 md:pr-40 md:sticky top-32 self-start z-10"
             >
                 <div className="self-stretch flex flex-col justify-start items-start gap-2">
                     <BadgeWhite badgeTitle={badgeTitle} />

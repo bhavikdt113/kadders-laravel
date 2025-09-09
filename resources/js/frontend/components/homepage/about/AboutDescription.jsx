@@ -7,7 +7,6 @@ const AboutDescription = () => {
             <article className="relative text-2xl leading-8 flex-[1_0_0] text-neutral-500">
                 <p>{about.first_paragraph_right}</p>
                 <br />
-                <br />
                 <p>{about.second_paragraph_right}</p>
             </article>
         </div>

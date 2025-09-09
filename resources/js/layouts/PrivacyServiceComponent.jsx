@@ -148,7 +148,7 @@ export default function PrivacyServiceComponent() {
                             <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
                                 <div className="self-stretch justify-end">
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">You may request access, updates, or deletion of your personal information by contacting us at </span>
-                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                    <a href="mailto:hello@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">hello@kadders.com</a>
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">. We will make reasonable efforts to delete such data, though complete or immediate removal cannot be guaranteed.</span>
                                 </div>
                             </div>
@@ -168,7 +168,7 @@ export default function PrivacyServiceComponent() {
                             <div className="self-stretch px-9 flex flex-col justify-center items-center gap-2">
                                 <div className="self-stretch justify-end">
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">For concerns or grievances regarding personal information, contact us at </span>
-                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                    <a href="mailto:hello@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">hello@kadders.com</a>
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">. We will address issues promptly.</span>
                                 </div>
                             </div>
@@ -188,7 +188,7 @@ export default function PrivacyServiceComponent() {
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span>
                                     <a href={`tel:+${phoneNumberUS.replace(/\D+/g, '')}`} class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 (512) 254-9606<br /></a>
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span>
-                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                    <a href="mailto:hello@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">hello@kadders.com</a>
                                 </div>
                             </div>
                         </div>

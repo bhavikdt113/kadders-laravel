@@ -136,7 +136,7 @@ export default function TermsServiceComponent() {
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Address: 5900 Balcones Drive, Suite 100, Austin, TX, 78731 <br />Phone: </span>
                                     <a href={`tel:+${phoneNumberUS.replace(/\D+/g, '')}`} class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">+1 512 254 9606<br /></a>
                                     <span class="text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Email: </span>
-                                    <a href="mailto:sales@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">sales@kadders.com</a>
+                                    <a href="mailto:hello@kadders.com" class="text-sky-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">hello@kadders.com</a>
                                 </div>
                             </div>
                         </div>
