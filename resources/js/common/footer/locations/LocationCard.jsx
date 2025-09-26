@@ -1,58 +1,36 @@
-import { MailIcon } from "../../icons/MailIcon";
-import { PhoneIcon } from "../../icons/PhoneIcon";
-
 const LocationCard = ({
     country,
-    flagSrc,
     address,
     phone,
-    salesEmail,
-    isLast = false
 }) => {
     return (
-        <div
-            className={`flex flex-col flex-1 shrink items-center self-stretch px-20 py-6 my-auto basis-0 min-w-60 max-md:px-5 ${!isLast ? 'md:border-r border-solid border-r-sky-900' : ''
-                }`}
-            role="region"
-            aria-labelledby={`location-${country.toLowerCase()}`}
-        >
-            <div className="flex flex-col justify-center items-center w-34 min-h-24">
-                <img
-                    src={flagSrc}
-                    alt={`${country} flag`}
-                    className="object-contain w-full"
-                    style={{ aspectRatio: 'auto' }}
-                />
-            </div>
-
-            <h2
-                id={`location-${country.toLowerCase()}`}
-                className="mt-4 text-2xl font-semibold leading-snug text-center text-white"
-            >
-                {country}
-            </h2>
-
-            <div className="self-stretch mt-4 px-24 text-base leading-6 text-center text-white not-italic">
-                {address}
-            </div>
-
-            <div className="self-stretch h-15 md:h-10 px-5 py-3 bg-slate-900 flex flex-col md:flex-col justify-between items-center gap-3">
-                <a
-                    href={`tel:+${phone.replace(/\D+/g, '')}`}
-                    className="mt-4 text-base font-medium text-center text-sky-500 hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-900 rounded transition-colors"
-                    aria-label={`Call ${country} office at ${phone}`}
-                >
-                    <div className="flex justify-start items-center gap-2">
-                        <PhoneIcon className="size-4 relative overflow-hidden" height="16" width="16" />
-                        {phone}
+        <div className="self-stretch px-44 py-10 bg-slate-900 inline-flex justify-between items-center overflow-hidden">
+            <div className="w-96 p-6 flex justify-center items-center gap-4 flex flex">
+                <div className="size-24 relative overflow-hidden">
+                    <div data-svg-wrapper className="left-[8px] top-[8px] absolute">
+                        <svg width="85" height="84" viewBox="0 0 85 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M42.6665 82C64.7579 82 82.6665 64.0914 82.6665 42C82.6665 19.9086 64.7579 2 42.6665 2C20.5751 2 2.6665 19.9086 2.6665 42C2.6665 64.0914 20.5751 82 42.6665 82Z" fill="#D9D9D9" />
+                            <path d="M42.6665 18V42L58.6665 50" fill="#D9D9D9" />
+                            <path d="M42.6665 18V42L58.6665 50M82.6665 42C82.6665 64.0914 64.7579 82 42.6665 82C20.5751 82 2.6665 64.0914 2.6665 42C2.6665 19.9086 20.5751 2 42.6665 2C64.7579 2 82.6665 19.9086 82.6665 42Z" stroke="#0392EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
                     </div>
-                </a>
-                <a href={`mailto:${salesEmail}`}>
-                    <div className="flex justify-end items-center gap-2">
-                        <MailIcon className="relative" height="16" width="16" />
-                        <div className="justify-start text-white text-xs font-medium font-['Inter']">{salesEmail}</div>
+                </div>
+
+                <div className="flex-1 inline-flex flex-col justify-start items-start gap-1">
+                    <div className="justify-start text-white text-xl font-medium font-['Mona_Sans'] leading-relaxed">{country}</div>
+                    <div className="self-stretch justify-start text-white text-sm font-normal font-['Mona_Sans'] leading-snug tracking-tight">{address}</div>
+                    <div className="text-center justify-start text-sky-500 text-base font-medium font-['Mona_Sans'] leading-normal">
+                        <a
+                            href={`tel:+${phone.replace(/\D+/g, '')}`}
+                            className="mt-4 text-base font-medium text-center text-sky-500 hover:text-sky-400 focus:text-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-900 rounded transition-colors"
+                            aria-label={`Call ${country} office at ${phone}`}
+                        >
+                            <div className="flex justify-start items-center gap-2">
+                                {phone}
+                            </div>
+                        </a>
                     </div>
-                </a>
+                </div>
             </div>
         </div>
     );

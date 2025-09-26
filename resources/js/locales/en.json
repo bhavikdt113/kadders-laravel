@@ -9,7 +9,7 @@
         {
             "id": 1,
             "backgroundImage": "/assets/images/hero1.jpg",
-            "title": "Empowering Digital Transformation for Modern Enterprises",
+            "title": "Web Development Company",
             "description": "Kadders is your trusted IT partner delivering scalable software, cloud, and consulting solutions tailored for business growth.",
             "color": "bg-sky-500",
             "borderColor": "border-sky-500"
@@ -47,7 +47,7 @@
         "second_paragraph_right": "Our transparent, step-by-step process keeps you involved from planning through launch, with rigorous testing and ongoing support to ensure your solution climbs higher at every stage."
     },
     "services_badge": "Our Services",
-    "services_heading": "Services we offer",
+    "services_heading": "Development Services We Offer ",
     "services": [
         {
             "title": "Custom Web Development Services",
@@ -57,14 +57,14 @@
             "hasLink": true
         },
         {
-            "title": "SEO & Digital Marketing",
+            "title": "Digital Marketing Services",
             "description": "Boost your online presence with smart SEO, ad campaigns, and data-driven strategies that help your brand connect and convert.",
             "image": "/assets/images/seo.png",
             "href": "#",
             "hasLink": true
         },
         {
-            "title": "User-Centered UI/UX",
+            "title": "UI/UX Design Services",
             "description": "From wireframes to pixel-perfect screens, we design intuitive user experiences that feel natural and drive engagement.",
             "image": "/assets/images/uiux.png",
             "href": "#",
@@ -72,7 +72,7 @@
         }
     ],
     "why_us_badge": "Why Us?",
-    "why_us_heading": "Why choose us",
+    "why_us_heading": "Your Reliable Technology Partner ",
     "why_us_desc": "Partner with a team that understands growth, technology, and design — and knows how to scale all three.",
     "feature_card_data": [
         {
@@ -397,40 +397,32 @@
     "homepage_faq_desc": "Curious about our digital services? Check out our FAQ page or reach out to us for tailored support and details.",
     "homepage_faqs": [
         {
-            "question": "What services does Kadders offer?",
+            "question": "What's the cost for Kadders's development services?",
             "answer": "We offer end-to-end digital solutions including UI/UX design, web and mobile development, branding, and Figma-to-code services (HTML, WordPress, Shopify, etc.)."
         },
         {
-            "question": "Kadders provides web development solutions.",
-            "answer": "Yes, we specialize in creating responsive and high-performance websites using the latest technologies."
+            "question": "What is the average cost of web development services?",
+            "answer": "We offer end-to-end digital solutions including UI/UX design, web and mobile development, branding, and Figma-to-code services (HTML, WordPress, Shopify, etc.)."
         },
         {
-            "question": "They offer digital marketing services.",
+            "question": "What Development Solution Do You Offer?",
             "answer": "Absolutely, we provide comprehensive digital marketing strategies to enhance your online presence and drive traffic."
         },
         {
-            "question": "Kadders specializes in UX/UI design.",
+            "question": "Do you offer maintenance and support services?",
             "answer": "Yes, our design team focuses on creating user-centered designs that enhance user experience and engagement."
         },
         {
-            "question": "They provide cloud computing services.",
+            "question": "How do you ensure the security and quality of software you develop?",
             "answer": "We offer cloud solutions that ensure scalability, security, and performance for your applications."
         },
         {
-            "question": "Kadders offers mobile app development.",
+            "question": "What development methodologies does Kadders use?",
             "answer": "Yes, we develop mobile applications for both iOS and Android platforms, ensuring a seamless user experience."
-        },
-        {
-            "question": "They have expertise in e-commerce solutions.",
-            "answer": "We build robust e-commerce platforms that are secure, scalable, and user-friendly."
-        },
-        {
-            "question": "Kadders provides IT consultancy services.",
-            "answer": "Our consultancy services help businesses strategize and implement effective IT solutions tailored to their needs."
         }
     ],
     "blog_badge": "Our Blogs",
-    "blog_heading": "News & Insights from our blog",
+    "blog_heading": "News & Insights",
     "blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
     "view_all_blogs": "View all blogs",
     "main_blog": {
