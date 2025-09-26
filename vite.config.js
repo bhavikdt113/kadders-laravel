@@ -31,6 +31,13 @@ export default defineConfig({
     },
     build: {
         chunkSizeWarningLimit: 1000, // in KB (default is 500)
+        rollupOptions: {
+            output: {
+                manualChunks: {
+                    react: ['react', 'react-dom'],
+                }
+            }
+        }
     },
     plugins: [
         laravel({
