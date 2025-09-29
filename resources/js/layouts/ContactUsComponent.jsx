@@ -1,3 +1,4 @@
+import { GoogleReCaptchaProvider } from "react-google-recaptcha-v3";
 import BadgeWhite from "../common/badges/BadgeWhite";
 import ContactForm from "../common/ContactForm";
 import FaqSection from "../common/FaqSection";
@@ -22,13 +23,15 @@ export default function ContactUsComponent() {
 
             <div className="px-2 lg:px-8">
                 <div className="w-full flex justify-center items-center">
-                    <ContactForm buttonFull={true} formWidth="lg:w-[800px]" />
+                    <GoogleReCaptchaProvider reCaptchaKey={document.querySelector('meta[name="recaptcha-key"]').getAttribute('content')}>
+                        <ContactForm buttonFull={true} formWidth="lg:w-[800px]" />
+                    </GoogleReCaptchaProvider>
                 </div>
             </div>
 
             <div className="px-2 lg:p-8">
                 <FaqSection faqPage="contactus" />
             </div>
-        </div>
+        </div >
     )
 }
