@@ -93,7 +93,7 @@ export default function QuoteForm({ quoteFor }) {
     const errorText = (field) => errors[field]?.[0];
 
     return (
-        <div className="flex-1 rounded-3xl outline outline-1 outline-offset-[-1px] outline-neutral-300 md:inline-flex flex-col justify-start items-start overflow-hidden">
+        <div className="flex-1 rounded-3xl outline outline-1 outline-offset-[-1px] outline-neutral-300 lg:inline-flex flex-col justify-start items-start overflow-hidden">
             <div className="self-stretch px-8 py-5 bg-neutral-50 border-b border-zinc-100 flex flex-col justify-center items-center gap-12">
                 <div className="self-stretch justify-start text-neutral-950 text-2xl font-medium font-['Mona_Sans'] leading-loose">👋🏻 Get a free Quote!</div>
             </div>
@@ -102,8 +102,8 @@ export default function QuoteForm({ quoteFor }) {
                 <div className="self-stretch px-8 py-7 bg-white flex flex-col justify-center items-center gap-12">
                     <div className="self-stretch flex flex-col justify-start items-end gap-8">
                         <div className="self-stretch flex flex-col justify-start items-start gap-6">
-                            <div className="self-stretch md:inline-flex justify-start items-start gap-6">
-                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 md:inline-flex flex-col justify-start items-start">
+                            <div className="self-stretch lg:inline-flex justify-start items-start gap-6">
+                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 lg:inline-flex flex-col justify-start items-start">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                         <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                             <label htmlFor="firstName" className="text-neutral-500 text-base font-medium">First Name <span className="text-red-500">*</span></label>
@@ -123,7 +123,7 @@ export default function QuoteForm({ quoteFor }) {
 
                                 <input type="hidden" name="quoteFor" value={quoteFor} />
 
-                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 md:inline-flex flex-col justify-start items-start">
+                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 lg:inline-flex flex-col justify-start items-start">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                         <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                             <label htmlFor="lastName" className="text-neutral-500 text-base font-medium">Last Name</label>
@@ -141,8 +141,8 @@ export default function QuoteForm({ quoteFor }) {
                                 </div>
                             </div>
 
-                            <div className="self-stretch md:inline-flex justify-start items-start gap-6">
-                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="w-full md:w-1/2 flex-1 md:inline-flex flex-col justify-start items-start">
+                            <div className="self-stretch lg:inline-flex justify-start items-start gap-6">
+                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="w-full lg:w-1/2 flex-1 lg:inline-flex flex-col justify-start items-start">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                         <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                             <label htmlFor="email" className="text-neutral-500 text-base font-medium">Email <span className="text-red-500">*</span></label>
@@ -160,7 +160,7 @@ export default function QuoteForm({ quoteFor }) {
                                     </div>
                                 </div>
 
-                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="true" data-show-trailing-icon="false" data-state="Default" data-variant="Phone Number" className="w-full md:w-[47%]  flex-1 md:inline-flex flex-col justify-start items-start">
+                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="true" data-show-trailing-icon="false" data-state="Default" data-variant="Phone Number" className="w-full lg:w-[47%]  flex-1 lg:inline-flex flex-col justify-start items-start">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                         <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                             <label htmlFor="phone" className="text-neutral-500 text-base font-medium">Phone Number <span className="text-red-500">*</span></label>
@@ -216,8 +216,8 @@ export default function QuoteForm({ quoteFor }) {
                                 </div>
                             </div>
 
-                            <div className="self-stretch md:inline-flex justify-start items-start gap-6">
-                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 md:inline-flex flex-col justify-start items-start">
+                            <div className="self-stretch lg:inline-flex justify-start items-start gap-6">
+                                <div data-show-help-text="false" data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="false" data-state="Default" data-variant="Default" className="flex-1 lg:inline-flex flex-col justify-start items-start">
                                     <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                         <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
                                             <label htmlFor="websiteUrl" className="text-neutral-500 text-base font-medium">Website URL </label>
@@ -236,7 +236,7 @@ export default function QuoteForm({ quoteFor }) {
                                 </div>
                             </div>
 
-                            <div className="self-stretch md:inline-flex justify-start items-start gap-6">
+                            <div className="self-stretch lg:inline-flex justify-start items-start gap-6">
                                 <div className="self-stretch flex-1 flex flex-col justify-start items-start gap-1.5">
                                     <div className="self-stretch flex-1 flex flex-col justify-start items-start gap-1.5">
                                         <label htmlFor="message" className="text-neutral-500 text-base font-medium">Message</label>

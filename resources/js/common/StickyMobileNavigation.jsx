@@ -49,7 +49,7 @@ const StickyMobileNavigation = () => {
 
     return (
         <div
-            className={`z-50 fixed w-full md:hidden flex justify-between items-center top-0 bg-[#fafafa] px-10 h-[4rem] shadow-xl left-1/2 -translate-x-1/2  transition-all duration-300 transform ${isHidden
+            className={`z-50 fixed w-full lg:hidden flex justify-between items-center top-0 bg-[#fafafa] px-10 h-[4rem] shadow-xl left-1/2 -translate-x-1/2  transition-all duration-300 transform ${isHidden
                 ? "opacity-0 pointer-events-none translate-y-4"
                 : "opacity-100 pointer-events-auto translate-y-0"
                 }`}

@@ -5,7 +5,7 @@ import { PrimaryBigButton } from "../../../common/PrimaryBigButton"
 
 export const PricingHeroSection = () => {
     return (
-        <div className="max-sm:px-2 max-sm:pt-2 md:p-8 lg:p-8 xl:p-8 2xl:p-8">
+        <div className="max-sm:px-2 max-sm:pt-2 lg:p-8 lg:p-8 xl:p-8 2xl:p-8">
             <div className="w-full self-stretch bg-white inline-flex flex-col justify-center items-center gap-10">
                 <div className="self-stretch h-[900px] rounded-[32px] flex flex-col justify-start items-start overflow-hidden">
                     <div className="self-stretch flex-1 p-6 relative bg-slate-900 flex flex-col justify-start items-start gap-20 overflow-hidden">

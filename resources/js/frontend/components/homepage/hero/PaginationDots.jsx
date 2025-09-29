@@ -10,7 +10,7 @@ function PaginationDots({ currentSlide, totalSlides, onDotClick }) {
 
     return (
         <div
-            className="flex absolute gap-2 items-center bottom-[50px] left-[30px] md:left-[35px] lg:left-[104px] max-md:bottom-[60px] max-sm:relative max-sm:bottom-0 max-sm:left-0 max-sm:justify-center max-sm:mt-10"
+            className="flex absolute gap-2 items-center bottom-[50px] left-[30px] lg:left-[35px] lg:left-[104px] max-lg:bottom-[60px] max-sm:relative max-sm:bottom-0 max-sm:left-0 max-sm:justify-center max-sm:mt-10"
             role="tablist"
             aria-label="Slide navigation"
         >

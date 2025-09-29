@@ -3,7 +3,7 @@ import React from 'react';
 const LogoIcon = () => {
     return (
         <div
-            className="absolute w-[110.417px] h-[110.417px] left-[135px] md:left-[190px] top-[124px] rotate-[-14.804deg] drop-shadow-[0_14px_24px_rgba(0,0,0,0.08)]"
+            className="absolute w-[110.417px] h-[110.417px] left-[135px] lg:left-[190px] top-[124px] rotate-[-14.804deg] drop-shadow-[0_14px_24px_rgba(0,0,0,0.08)]"
             role="img"
             aria-label="Kadders company logo"
         >

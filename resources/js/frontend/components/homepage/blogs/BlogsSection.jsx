@@ -15,9 +15,9 @@ export const BlogsSection = () => {
     const blogs = useArrayTranslation("blogs");
 
     return (
-        <div className="w-full p-5 md:p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-start gap-10 md:gap-20 overflow-hidden">
-            <div className="self-stretch inline-flex justify-start items-center gap-4 flex flex-col md:flex-row">
-                <div className="flex-1 md:pr-36 inline-flex flex-col justify-start items-start gap-2">
+        <div className="w-full p-5 lg:p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-start gap-10 lg:gap-20 overflow-hidden">
+            <div className="self-stretch inline-flex justify-start items-center gap-4 flex flex-col lg:flex-row">
+                <div className="flex-1 lg:pr-36 inline-flex flex-col justify-start items-start gap-2">
                     <BadgeDark badgeTitle={badgeTitle} />
                     <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
                     <div className="self-stretch opacity-60 justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
@@ -26,7 +26,7 @@ export const BlogsSection = () => {
                 <SecondaryButton title={viewAllBlogs} href={homePageBlogsUrl} hasLink="true" />
             </div>
 
-            <div className="hidden md:block">
+            <div className="hidden lg:block">
                 <div className="self-stretch inline-flex justify-start items-center gap-6">
                     <div className="w-[40%] self-stretch p-8 rounded-3xl inline-flex flex-col justify-end items-end gap-6">
                         <img className="self-stretch flex-1 rounded-[10px]" src={mainBlog.image} />
@@ -59,7 +59,7 @@ export const BlogsSection = () => {
                 </div>
             </div>
 
-            <div className="md:hidden">
+            <div className="lg:hidden">
                 {blogs.map((blog) => (
                     <BlogsCardsMobile
                         title={blog.title}
@@ -71,7 +71,7 @@ export const BlogsSection = () => {
                 ))}
             </div>
 
-            <div className="md:hidden max-sm:pt-8">
+            <div className="lg:hidden max-sm:pt-8">
                 <a href="#">
                     <div data-show-label="true" data-show-leading-icon="false" data-show-trailing-icon="true" data-size="btn_lg" data-state="Default" data-veriant="Secondary" className="px-8 py-5 bg-white/10 rounded-2xl outline outline-1 outline-offset-[-1px] outline-sky-500 flex justify-center items-center gap-2 overflow-hidden">
                         <div className="justify-start text-sky-500 text-lg font-semibold font-['Mona_Sans'] leading-snug">{viewAllBlogs}</div>

@@ -46,7 +46,7 @@ export const TechnologiesSection = () => {
 
     return (
         <div className="self-stretch max-sm:px-1 px-10 py-48 bg-white inline-flex flex-col justify-start items-start gap-20">
-            <div className="self-stretch md:pr-72 flex flex-col justify-start items-start gap-6">
+            <div className="self-stretch flex flex-col justify-start items-start gap-6">
                 <div className="self-stretch flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2">
                         <BadgeWhite badgeTitle={badgeTitle} />

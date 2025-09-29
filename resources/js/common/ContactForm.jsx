@@ -9,7 +9,7 @@ import PhoneInput from 'react-phone-number-input';
 import { parsePhoneNumber, validatePhoneNumberLength } from 'libphonenumber-js';
 import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 
-export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600px]" }) {
+export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600px]" }) {
     const { executeRecaptcha } = useGoogleReCaptcha();
 
     const [formData, setFormData] = useState({
@@ -137,7 +137,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600
 
     return (
         <form onSubmit={handleSubmit}>
-            <div className={`w-full ${formWidth} max-w-full px-6 py-8 bg-white rounded-3xl inline-flex flex-col justify-center items-start gap-12 md:z-11`}>
+            <div className={`w-full ${formWidth} max-w-full px-6 py-8 bg-white rounded-3xl inline-flex flex-col justify-center items-start gap-12 lg:z-11`}>
                 <div className="w-full flex flex-col justify-center items-end gap-8">
                     <div className="w-full flex flex-col justify-start items-start gap-6">
                         <input type="hidden" name="phoneCountry" value={formData.phoneCountry} />
@@ -145,7 +145,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600
                         {/* First and Last Name */}
                         <div className="w-full flex justify-start items-start gap-8 max-sm:flex-col">
                             {/* First Name */}
-                            <div className="w-full md:w-1/2  flex flex-col justify-start items-start gap-1.5">
+                            <div className="w-full lg:w-1/2  flex flex-col justify-start items-start gap-1.5">
                                 <label htmlFor="firstName" className="text-neutral-500 text-base font-medium">First Name <span className="text-red-500">*</span></label>
                                 <div className={`h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center ${errorText('firstName') ? 'outline-red-500' : 'outline-gray-300'} w-full`}>
                                     <input
@@ -160,7 +160,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600
                             </div>
 
                             {/* Last Name */}
-                            <div className="w-full md:w-1/2  flex flex-col justify-start items-start gap-1.5">
+                            <div className="w-full lg:w-1/2  flex flex-col justify-start items-start gap-1.5">
                                 <label htmlFor="lastName" className="text-neutral-500 text-base font-medium">Last Name</label>
                                 <div className="h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center w-full">
                                     <input
@@ -175,7 +175,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600
                         </div>
 
                         <div className="w-full flex justify-start items-start gap-8 max-sm:flex-col">
-                            <div className="w-full md:w-1/2  flex flex-col justify-start items-start gap-1.5">
+                            <div className="w-full lg:w-1/2  flex flex-col justify-start items-start gap-1.5">
                                 <label htmlFor="email" className="text-neutral-500 text-base font-medium">Email <span className="text-red-500">*</span></label>
                                 <div className={`h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center ${errorText('email') ? 'outline-red-500' : 'outline-gray-300'} w-full`}>
                                     <input
@@ -189,7 +189,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600
                                 {errorText('email') && <p className="text-red-500 text-sm">{errorText('email')}</p>}
                             </div>
 
-                            <div className="w-full md:w-[47%] flex flex-col justify-start items-start gap-1.5">
+                            <div className="w-full lg:w-[47%] flex flex-col justify-start items-start gap-1.5">
                                 <label htmlFor="phone" className="text-neutral-500 text-base font-medium">Phone Number <span className="text-red-500">*</span></label>
                                 <div className={`h-12 px-4 py-3 bg-white rounded-xl shadow outline outline-1 outline-gray-300 flex items-center ${errorText('phone') ? 'outline-red-500' : 'outline-gray-300'} w-full`}>
                                     <PhoneInput
@@ -242,7 +242,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600
                         </div>
 
                         <div className="w-full flex justify-start items-start gap-8 max-sm:flex-col">
-                            <div className="w-full md:w-1/2  flex flex-col justify-start items-start gap-1.5">
+                            <div className="w-full lg:w-1/2  flex flex-col justify-start items-start gap-1.5">
                                 <label htmlFor="service" className="text-neutral-500 text-base font-medium">Service</label>
                                 <div className="w-full relative">
                                     <select
@@ -268,7 +268,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "md:w-[600
                                 </div>
                             </div>
 
-                            <div className="w-full md:w-1/2  flex flex-col justify-start items-start gap-1.5">
+                            <div className="w-full lg:w-1/2  flex flex-col justify-start items-start gap-1.5">
                                 <label htmlFor="budget" className="text-neutral-500 text-base font-medium">Budget</label>
                                 <div className="w-full relative">
                                     <select
