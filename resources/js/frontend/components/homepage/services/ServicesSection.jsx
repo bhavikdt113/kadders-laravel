@@ -32,15 +32,15 @@ const ServicesSection = () => {
     }, []);
 
     return (
-        <section className="w-full bg-slate-900 px-4 sm:px-6 md:px-10 lg:px-20 py-16 md:py-24 rounded-[32px]">
+        <section className="w-full bg-slate-900 px-4 sm:px-6 lg:px-10 lg:px-20 py-16 lg:py-24 rounded-[32px]">
             <div className="max-w-9xl mx-auto">
-                <div className="flex flex-col md:flex-row gap-12 md:gap-20 relative">
+                <div className="flex flex-col lg:flex-row gap-12 lg:gap-20 relative">
                     {/* LEFT SIDE */}
-                    <div className="w-full md:w-3/5 flex flex-col">
+                    <div className="w-full lg:w-3/5 flex flex-col">
                         {/* Sticky Header */}
                         <div className="sticky top-0 z-20 bg-slate-900 pb-8 pt-2">
                             <BadgeDark badgeTitle={badgeTitle} />
-                            <h2 className="text-3xl sm:text-4xl md:text-5xl font-medium text-white mt-2">{heading}</h2>
+                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-medium text-white mt-2">{heading}</h2>
                         </div>
 
                         {/* Scrollable Cards */}
@@ -65,8 +65,8 @@ const ServicesSection = () => {
                     </div>
 
                     {/* RIGHT SIDE */}
-                    <div className="w-full md:w-2/5 hidden md:block relative">
-                        <div className="sticky top-28 md:top-32 h-[400px] md:h-[500px] lg:h-[600px]">
+                    <div className="w-full lg:w-2/5 hidden lg:block relative">
+                        <div className="sticky top-28 lg:top-32 h-[400px] lg:h-[500px] lg:h-[600px]">
                             <div className="relative w-full h-full">
                                 {services.map((service, index) => (
                                     <div

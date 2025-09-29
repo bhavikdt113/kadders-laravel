@@ -18,25 +18,25 @@ export default function WoocommerceServiceComponent() {
             <div>
                 <WhySections />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <WhyKaddersSection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <ProcessSection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <WoocommerceBestServices />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <ServiceBenefits service="woocommerce" />
             </div>
-            <div className="px-2 md:px-8">
+            <div className="px-2 lg:px-8">
                 <JourneySection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <BlogsSection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <FaqSection faqPage="woocommerce" />
             </div>
         </div>

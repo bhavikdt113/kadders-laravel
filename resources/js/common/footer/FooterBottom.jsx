@@ -6,7 +6,7 @@ export const FooterBottom = () => {
     const allRights = useArrayTranslation("rights_reserved");
 
     return (
-        <section className="flex flex-col md:flex-row gap-6 md:gap-2 relative justify-between items-center self-stretch px-6 py-4 border-t border-solid border-t-cyan-800 md:pb-30">
+        <section className="flex flex-col lg:flex-row gap-6 lg:gap-2 relative justify-between items-center self-stretch px-6 py-4 border-t border-solid border-t-cyan-800 lg:pb-30">
             <p className="relative text-xs font-medium tracking-normal text-white">
                 ©{currentYear} {allRights}
             </p>

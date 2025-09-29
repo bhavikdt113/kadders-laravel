@@ -10,7 +10,7 @@ export default function ContactUsComponent() {
             <StickyNavigation />
             <StickyMobileNavigation />
 
-            <div className="w-full px-5 md:px-72 py-20 inline-flex fle justify-center items-center gap-6">
+            <div className="w-full px-5 lg:px-72 py-20 inline-flex fle justify-center items-center gap-6">
                 <div className="flex flex-col justify-center items-center gap-4">
                     <BadgeWhite badgeTitle="Contact Us" />
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
@@ -20,13 +20,13 @@ export default function ContactUsComponent() {
                 </div>
             </div>
 
-            <div className="px-2 md:px-8">
+            <div className="px-2 lg:px-8">
                 <div className="w-full flex justify-center items-center">
-                    <ContactForm buttonFull={true} formWidth="md:w-[800px]" />
+                    <ContactForm buttonFull={true} formWidth="lg:w-[800px]" />
                 </div>
             </div>
 
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <FaqSection faqPage="contactus" />
             </div>
         </div>

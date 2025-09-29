@@ -6,7 +6,7 @@ export const TechCard = ({ title, desc, technology }) => {
     const technologies = useArrayTranslation(tech);
 
     return (
-        <div className="w-full px-2 md:px-20 rounded-[32px] flex flex-col justify-start items-start gap-20">
+        <div className="w-full px-2 lg:px-20 rounded-[32px] flex flex-col justify-start items-start gap-20">
             <div className="self-stretch flex flex-col justify-center items-start gap-4">
                 <div className="self-stretch justify-start text-black text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{title}</div>
                 <div className="self-stretch justify-start text-neutral-500 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">{desc}</div>
