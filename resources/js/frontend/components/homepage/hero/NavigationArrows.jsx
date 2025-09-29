@@ -12,9 +12,9 @@ function NavigationArrows({ onNext, onPrev, currentSlide, totalSlides }) {
   };
 
   return (
-    <div className="flex absolute right-0 bottom-0 items-center max-md:right-0 max-md:bottom-0 max-sm:hidden">
+    <div className="flex absolute right-0 bottom-0 items-center max-lg:right-0 max-lg:bottom-0 max-sm:hidden">
       <div
-        className="flex relative gap-8 items-center p-8 rounded-[24px_0_0_0] cursor-pointer aspect-[1/1] backdrop-blur-[7.849999904632568px] bg-[#00000038]/40 backdrop-blur-sm bg-opacity-30 h-[140px] w-[140px] max-md:p-6 max-md:h-[120px] max-md:w-[120px] hover:bg-opacity-40 transition-all"
+        className="flex relative gap-8 items-center p-8 rounded-[24px_0_0_0] cursor-pointer aspect-[1/1] backdrop-blur-[7.849999904632568px] bg-[#00000038]/40 backdrop-blur-sm bg-opacity-30 h-[140px] w-[140px] max-lg:p-6 max-lg:h-[120px] max-lg:w-[120px] hover:bg-opacity-40 transition-all"
         onClick={onPrev}
         onKeyDown={(e) => handleKeyDown(e, onPrev)}
         aria-label={`Previous slide (${currentSlide + 1} of ${totalSlides})`}
@@ -25,7 +25,7 @@ function NavigationArrows({ onNext, onPrev, currentSlide, totalSlides }) {
       </div>
 
       <div
-        className="flex relative gap-8 items-center p-8 bg-sky-500 md:rounded-[0_0_24px_0] cursor-pointer aspect-[1/1] h-[140px] w-[140px] max-md:p-6 max-md:h-[120px] max-md:w-[120px] hover:bg-sky-600 transition-colors"
+        className="flex relative gap-8 items-center p-8 bg-sky-500 lg:rounded-[0_0_24px_0] cursor-pointer aspect-[1/1] h-[140px] w-[140px] max-lg:p-6 max-lg:h-[120px] max-lg:w-[120px] hover:bg-sky-600 transition-colors"
         onClick={onNext}
         onKeyDown={(e) => handleKeyDown(e, onNext)}
         aria-label={`Next slide (${currentSlide + 1} of ${totalSlides})`}

@@ -17,15 +17,15 @@ export default function PrivacyServiceComponent() {
             <StickyNavigation />
             <StickyMobileNavigation />
 
-            <div className="w-full px-10 md:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+            <div className="w-full px-10 lg:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
                 <div className="self-stretch flex flex-col justify-start items-center gap-4">
                     <BadgeWhite badgeTitle="Privacy Policy" />
                     <TitleTag title="Kadders Privacy Policy" />
                 </div>
             </div>
 
-            <div className="w-full md:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
-                <div className="px-10 md:px-62 flex flex-col justify-start items-center gap-4">
+            <div className="w-full lg:px-72 py-10 inline-flex flex-col justify-start items-center gap-6">
+                <div className="px-10 lg:px-62 flex flex-col justify-start items-center gap-4">
                     <div className="self-stretch justify-end text-neutral-400 text-base font-normal font-['Mona_Sans'] leading-normal tracking-tight">Last Updated: 11/08/2025</div>
 
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">

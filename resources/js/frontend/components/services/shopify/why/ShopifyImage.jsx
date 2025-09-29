@@ -1,7 +1,7 @@
 function ShopifyImage() {
     return (
-        <div className="flex flex-col gap-2 md:w-[40%]">
-            <div className="flex items-center justify-center md:relative top-[-12rem] z-9">
+        <div className="flex flex-col gap-2 lg:w-[40%]">
+            <div className="flex items-center justify-center lg:relative top-[-12rem] z-9">
                 <div data-svg-wrapper>
                     <svg width="126" height="126" viewBox="0 0 126 126" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <g filter="url(#filter0_dd_1172_13171)">
@@ -38,7 +38,7 @@ function ShopifyImage() {
                 </div>
             </div>
 
-            <div className="flex items-center justify-center relative md:top-[-11rem] left-[-10.5rem] z-1">
+            <div className="flex items-center justify-center relative lg:top-[-11rem] left-[-10.5rem] z-1">
                 <div className="flex flex-row relative">
                     <div class="absolute top-0 left-0">
                         <svg width="168" height="385" viewBox="0 0 168 385" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -119,7 +119,7 @@ function ShopifyImage() {
             </div>
 
             {/* last  */}
-            <div className="flex items-center justify-center top-100 md:top-55 relative">
+            <div className="flex items-center justify-center top-100 lg:top-55 relative">
                 <svg width="127" height="128" viewBox="0 0 127 128" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <g filter="url(#filter0_dd_1172_13180)">
                         <g clip-path="url(#clip0_1172_13180)">

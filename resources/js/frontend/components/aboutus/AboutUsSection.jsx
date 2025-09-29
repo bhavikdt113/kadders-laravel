@@ -4,7 +4,7 @@ import { PrimaryButton } from "../../../common/PrimaryButton";
 export const AboutUsSection = () => {
     return (
         <div>
-            <div className="w-full px-5 md:px-72 py-20 inline-flex fle justify-center items-center gap-6">
+            <div className="w-full px-5 lg:px-72 py-20 inline-flex fle justify-center items-center gap-6">
                 <div className="flex flex-col justify-center items-center gap-4">
                     <BadgeWhite badgeTitle="About Us" />
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
@@ -17,7 +17,7 @@ export const AboutUsSection = () => {
             </div>
 
             <div
-                className="box-border flex relative gap-4 items-start p-8 w-full flex-col lg:flex-row max-md:h-auto max-md:min-h-[auto] max-sm:gap-3 max-sm:p-3"
+                className="box-border flex relative gap-4 items-start p-8 w-full flex-col lg:flex-row max-lg:h-auto max-lg:min-h-[auto] max-sm:gap-3 max-sm:p-3"
                 role="img"
                 aria-label="Image gallery showcasing three featured images"
             >
@@ -54,8 +54,8 @@ export const AboutUsSection = () => {
                 </div>
             </div>
 
-            <div className="self-stretch p-5 md:p-20 inline-flex flex-col justify-start items-start gap-2.5">
-                <div className="self-stretch inline-flex justify-start items-start gap-6 flex flex-col md:flex-row">
+            <div className="self-stretch p-5 lg:p-20 inline-flex flex-col justify-start items-start gap-2.5">
+                <div className="self-stretch inline-flex justify-start items-start gap-6 flex flex-col lg:flex-row">
                     <div className="flex-1 self-stretch p-10 relative rounded-[20px] outline outline-1 outline-offset-[-1px] outline-neutral-300 inline-flex flex-col justify-start items-start gap-36 overflow-hidden">
                         <div className="self-stretch justify-start text-zinc-900 text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">Vision</div>
                         <div className="self-stretch justify-end text-neutral-600 text-xl font-normal font-['Mona_Sans'] leading-7">We aim to be a driving force in digital transformation—where every line of code, every design element, and every interaction with our customers showcases our dedication to innovation, growth, and making a lasting impact.</div>
@@ -75,8 +75,8 @@ export const AboutUsSection = () => {
 
             <div className="w-full self-stretch px-8 py-20 inline-flex flex-col justify-start items-start gap-2.5">
                 <div className="self-stretch p-20 bg-slate-900 rounded-[32px] flex flex-col justify-start items-start gap-28 overflow-hidden">
-                    <div className="self-stretch inline-flex justify-start items-start gap-6 flex flex-col md:flex-row">
-                        <div className="w-full md:w-[40%] md:h-[638px] pr-8 pb-6 rounded-3xl inline-flex flex-col justify-start items-start gap-6">
+                    <div className="self-stretch inline-flex justify-start items-start gap-6 flex flex-col lg:flex-row">
+                        <div className="w-full lg:w-[40%] lg:h-[638px] pr-8 pb-6 rounded-3xl inline-flex flex-col justify-start items-start gap-6">
                             <div className="self-stretch flex flex-col justify-start items-start gap-4">
                                 <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">What Drives Us</div>
                                 <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-7">At Kadders, our values shape how we work and collaborate. They guide decisions, ensuring we deliver impactful technology solutions.</div>
@@ -86,8 +86,8 @@ export const AboutUsSection = () => {
                             </div>
                         </div>
 
-                        <div className="w-full md:w-[60%] flex-1 inline-flex flex-col justify-start items-start gap-6">
-                            <div className="self-stretch inline-flex justify-start items-center gap-6 flex flex-col md:flex-row">
+                        <div className="w-full lg:w-[60%] flex-1 inline-flex flex-col justify-start items-start gap-6">
+                            <div className="self-stretch inline-flex justify-start items-center gap-6 flex flex-col lg:flex-row">
                                 <div className="flex-1 h-80 p-6 bg-sky-950 rounded-3xl inline-flex flex-col justify-between items-start">
                                     <div data-svg-wrapper className="relative">
                                         <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -111,7 +111,7 @@ export const AboutUsSection = () => {
                                     </div>
                                 </div>
                             </div>
-                            <div className="self-stretch inline-flex justify-start items-center gap-6 flex flex-col md:flex-row">
+                            <div className="self-stretch inline-flex justify-start items-center gap-6 flex flex-col lg:flex-row">
                                 <div className="flex-1 h-80 p-6 bg-sky-950 rounded-3xl inline-flex flex-col justify-between items-start">
                                     <div data-svg-wrapper className="relative">
                                         <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">

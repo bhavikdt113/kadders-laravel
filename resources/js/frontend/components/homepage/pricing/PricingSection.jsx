@@ -14,9 +14,9 @@ export const PricingSection = () => {
     const pricingModels = useArrayTranslation("pricing_model");
 
     return (
-        <div className="self-stretch p-5 md:p-20 bg-slate-900 rounded-[32px] inline-flex flex-col justify-start items-start gap-10">
-            <div className="self-stretch inline-flex flex-col md:flex-row justify-start items-center gap-6">
-                <div className="flex-1 md:pr-28 inline-flex sm:flex-col justify-start items-start gap-6">
+        <div className="self-stretch p-5 lg:p-20 bg-slate-900 rounded-[32px] inline-flex flex-col justify-start items-start gap-10">
+            <div className="self-stretch inline-flex flex-col lg:flex-row justify-start items-center gap-6">
+                <div className="flex-1 lg:pr-28 inline-flex sm:flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
                         <div className="self-stretch flex flex-col justify-start items-start gap-2">
                             <BadgeDark badgeTitle={badgeTitle} />
@@ -43,7 +43,7 @@ export const PricingSection = () => {
                     ))}
                 </div>
             </div>
-            <div className="self-stretch p-8 bg-sky-950 rounded-3xl outline outline-1 outline-offset-[-1px] outline-sky-900 inline-flex justify-between items-center flex-col gap-4 md:flex-row md:gap-2">
+            <div className="self-stretch p-8 bg-sky-950 rounded-3xl outline outline-1 outline-offset-[-1px] outline-sky-900 inline-flex justify-between items-center flex-col gap-4 lg:flex-row lg:gap-2">
                 <div className="justify-start text-white text-3xl font-medium font-['Mona_Sans'] leading-10">{journeyTitle}</div>
                 <PrimaryBigButton title="Start Your Journey" href="/pricing" />
             </div>

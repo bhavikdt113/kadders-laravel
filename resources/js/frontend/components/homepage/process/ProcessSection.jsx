@@ -95,12 +95,12 @@ export const ProcessSection = () => {
     return (
         <div
             ref={sectionRef}
-            className="w-full px-5 py-38 bg-white relative inline-flex justify-start items-start flex flex-col md:flex-row"
+            className="w-full px-5 py-38 bg-white relative inline-flex justify-start items-start flex flex-col lg:flex-row"
         >
             {/* Left Text Block */}
             <div
                 ref={leftRef}
-                className="flex-1 inline-flex flex-col justify-start items-start gap-4 w-full md:max-w-[50%] md:pl-10 md:pr-40 md:sticky top-32 self-start z-10"
+                className="flex-1 inline-flex flex-col justify-start items-start gap-4 w-full lg:max-w-[50%] lg:pl-10 lg:pr-40 lg:sticky top-32 self-start z-10"
             >
                 <div className="self-stretch flex flex-col justify-start items-start gap-2">
                     <BadgeWhite badgeTitle={badgeTitle} />
@@ -112,7 +112,7 @@ export const ProcessSection = () => {
             <MiddleLine lineRef={lineRef} activeIconIndex={activeIconIndex} />
 
             {/* Right Cards */}
-            <div className="flex-1 md:pl-10 md:pr-20 inline-flex flex-col justify-start items-end gap-14 relative">
+            <div className="flex-1 lg:pl-10 lg:pr-20 inline-flex flex-col justify-start items-end gap-14 relative">
                 {processes.map((card, idx) => (
                     <div
                         key={idx}

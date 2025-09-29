@@ -21,34 +21,34 @@ export default function AppComponent() {
             <div>
                 <AboutSection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <ServicesSection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <WhyChooseUs />
             </div>
-            <div className="px-2 md:px-8">
+            <div className="px-2 lg:px-8">
                 <IndustriesSection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <TechnologiesSection />
             </div>
-            <div className="px-2 md:px-8">
+            <div className="px-2 lg:px-8">
                 <PricingSection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <ProcessSection />
             </div>
-            <div className="px-2 md:px-8">
+            <div className="px-2 lg:px-8">
                 <JourneySection />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <FaqSection faqPage="homepage" />
             </div>
-            <div className="px-2 md:p-8">
+            <div className="px-2 lg:p-8">
                 <BlogsSection />
             </div>
-            <div className="px-2 md:px-8 py-20">
+            <div className="px-2 lg:px-8 py-20">
                 <ContactUsSection />
             </div>
         </div>

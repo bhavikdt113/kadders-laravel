@@ -6,7 +6,7 @@ import { RocketIcon } from "../../../../../common/icons/RocketIcon";
 
 export const MiddleLine = ({ lineRef, activeIconIndex }) => {
     return (
-        <div className="self-stretch md:px-5 md:py-2.5 hidden md:relative md:inline-flex flex-col justify-center items-start gap-2.5 ">
+        <div className="self-stretch lg:px-5 lg:py-2.5 hidden lg:relative lg:inline-flex flex-col justify-center items-start gap-2.5 ">
             <div className="w-full flex-1 origin-top-left outline outline-2 outline-offset-[-1px] outline-zinc-100 relative">
                 <div className="absolute left-1/2 -translate-x-1/2 w-1 top-0 bottom-0 rounded-full bg-zinc-200"></div>
                 <div

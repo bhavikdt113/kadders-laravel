@@ -122,9 +122,9 @@ export const WhyChooseUs = () => {
     const handlePrev = () => adjustByCard("prev");
 
     return (
-        <section ref={sectionRef} className="relative md:pl-5 bg-white" aria-labelledby="why-choose-us-heading">
-            <div className="py-32 bg-white flex flex-col justify-start items-start max-md:px-5 max-md:py-24">
-                <div className="flex flex-wrap justify-between items-center w-full max-md:max-w-full">
+        <section ref={sectionRef} className="relative lg:pl-5 bg-white" aria-labelledby="why-choose-us-heading">
+            <div className="py-32 bg-white flex flex-col justify-start items-start max-lg:px-5 max-lg:py-24">
+                <div className="flex flex-wrap justify-between items-center w-full max-lg:max-w-full">
                     <SectionHeader
                         badge={badgeTitle}
                         title={heading}
@@ -152,7 +152,7 @@ export const WhyChooseUs = () => {
 
                 <div
                     ref={cardsWrapperRef}
-                    className="relative w-full mt-20 pb-20 overflow-hidden max-md:mt-10 max-md:max-w-full"
+                    className="relative w-full mt-20 pb-20 overflow-hidden max-lg:mt-10 max-lg:max-w-full"
                 >
                     <div ref={cardsRef} className="flex gap-8 will-change-transform">
                         {featureData.map((feature) => (

@@ -22,9 +22,9 @@ export const Footer = () => {
     const youtubeLink = useArrayTranslation("youtube_link");
 
     return (
-        <footer className="flex relative flex-col gap-6 items-start self-stretch md:px-20 pt-10 bg-slate-900 rounded-[0_0_24px_24px]" role="contentinfo">
-            <div className="flex relative gap-6 items-start self-stretch h-[262px] md:h-auto flex-col lg:flex-row max-sm:gap-5 max-sm:h-auto">
-                <section className="flex relative flex-col gap-8 items-start self-stretch p-5 w-[443px] max-md:w-full max-md:max-w-[443px]">
+        <footer className="flex relative flex-col gap-6 items-start self-stretch lg:px-20 pt-10 bg-slate-900 rounded-[0_0_24px_24px]" role="contentinfo">
+            <div className="flex relative gap-6 items-start self-stretch h-[262px] lg:h-auto flex-col lg:flex-row max-sm:gap-5 max-sm:h-auto">
+                <section className="flex relative flex-col gap-8 items-start self-stretch p-5 w-[443px] max-lg:w-full max-lg:max-w-[443px]">
                     <div className="flex relative flex-col gap-6 items-start self-stretch">
                         <KaddersDarkLogo height={34} width={221} href="/" />
                         <p className="relative self-stretch text-sm tracking-normal leading-6 text-white text-opacity-60">
