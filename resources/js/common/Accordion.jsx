@@ -21,7 +21,7 @@ const Accordion = ({ className, items }) => {
                             {item.title}
                         </h2>
                         <svg
-                            className={`w-6 h-6 transform transition-transform duration-300 ${openIndex === index ? "rotate-180" : "rotate-0"
+                            className={`w-6 h-6 transform transition-transform duration-300 ${openIndex === index ? "rotate-0" : "rotate-180"
                                 }`}
                             viewBox="0 0 32 32"
                             fill="none"
