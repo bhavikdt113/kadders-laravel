@@ -153,7 +153,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600
                                         value={formData.firstName}
                                         onChange={handleChange}
                                         placeholder="Enter First Name"
-                                        className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                        className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                     />
                                 </div>
                                 {errorText('firstName') && <p className="text-red-500 text-sm">{errorText('firstName')}</p>}
@@ -168,7 +168,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600
                                         value={formData.lastName}
                                         onChange={handleChange}
                                         placeholder="Enter Last Name"
-                                        className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                        className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                     />
                                 </div>
                             </div>
@@ -183,7 +183,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600
                                         value={formData.email}
                                         onChange={handleChange}
                                         placeholder="Enter Email Address"
-                                        className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                        className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                     />
                                 </div>
                                 {errorText('email') && <p className="text-red-500 text-sm">{errorText('email')}</p>}
@@ -229,7 +229,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600
                                                 phoneError: error,
                                             }));
                                         }}
-                                        className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                        className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                         name="phone"
                                     />
                                 </div>
@@ -250,7 +250,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600
                                         value={formData.service}
                                         onChange={handleChange}
                                         className={`w-full h-12 px-4 pr-10 rounded-xl shadow outline outline-1 ${errorText('service') ? 'outline-red-500' : 'outline-gray-300'
-                                            } bg-white text-zinc-400 appearance-none`}
+                                            } bg-white text-dark-900 appearance-none`}
                                     >
                                         <option value="">Select Service</option>
                                         {companyServices.map((service) => (
@@ -276,7 +276,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600
                                         value={formData.budget}
                                         onChange={handleChange}
                                         className={`w-full h-12 px-4 pr-10 rounded-xl shadow outline outline-1 ${errorText('service') ? 'outline-red-500' : 'outline-gray-300'
-                                            } bg-white text-zinc-400 appearance-none`}
+                                            } bg-white text-dark-900 appearance-none`}
                                     >
                                         <option value="">Select Budget</option>
                                         {budgets.map((budget) => (
@@ -303,7 +303,7 @@ export default function ContactForm({ buttonFull = false, formWidth = "lg:w-[600
                                 value={formData.message}
                                 onChange={handleChange}
                                 placeholder="Type your message..."
-                                className="w-full h-40 px-3.5 py-2.5 bg-white rounded-xl shadow outline outline-1 outline-gray-300 text-base text-zinc-400 font-normal resize-none"
+                                className="w-full h-40 px-3.5 py-2.5 bg-white rounded-xl shadow outline outline-1 outline-gray-300 text-base text-dark-900 font-normal resize-none"
                             />
                         </div>
 

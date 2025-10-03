@@ -113,7 +113,7 @@ export default function QuoteForm({ quoteFor }) {
                                                     value={formData.firstName}
                                                     onChange={handleChange}
                                                     placeholder="Enter First Name"
-                                                    className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                                    className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                                 />
                                             </div>
                                             {errorText('firstName') && <p className="text-red-500 text-sm">{errorText('firstName')}</p>}
@@ -133,7 +133,7 @@ export default function QuoteForm({ quoteFor }) {
                                                     value={formData.lastName}
                                                     onChange={handleChange}
                                                     placeholder="Enter Last Name"
-                                                    className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                                    className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                                 />
                                             </div>
                                         </div>
@@ -152,7 +152,7 @@ export default function QuoteForm({ quoteFor }) {
                                                     value={formData.email}
                                                     onChange={handleChange}
                                                     placeholder="Enter Email Address"
-                                                    className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                                    className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                                 />
                                             </div>
                                             {errorText('email') && <p className="text-red-500 text-sm">{errorText('email')}</p>}
@@ -202,7 +202,7 @@ export default function QuoteForm({ quoteFor }) {
                                                             phoneError: error,
                                                         }));
                                                     }}
-                                                    className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                                    className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                                     name="phone"
                                                 />
                                             </div>
@@ -227,7 +227,7 @@ export default function QuoteForm({ quoteFor }) {
                                                     value={formData.websiteUrl}
                                                     onChange={handleChange}
                                                     placeholder="Enter Website URL"
-                                                    className="w-full text-zinc-400 text-base font-normal bg-transparent outline-none"
+                                                    className="w-full text-dark-900 text-base font-normal bg-transparent outline-none"
                                                 />
                                             </div>
                                             {errorText('websiteUrl') && <p className="text-red-500 text-sm">{errorText('websiteUrl')}</p>}
@@ -245,7 +245,7 @@ export default function QuoteForm({ quoteFor }) {
                                             value={formData.message}
                                             onChange={handleChange}
                                             placeholder="Type your message..."
-                                            className="w-full h-40 px-3.5 py-2.5 bg-white rounded-xl shadow outline outline-1 outline-gray-300 text-base text-zinc-400 font-normal resize-none"
+                                            className="w-full h-40 px-3.5 py-2.5 bg-white rounded-xl shadow outline outline-1 outline-gray-300 text-base text-dark-900 font-normal resize-none"
                                         />
                                     </div>
                                 </div>
