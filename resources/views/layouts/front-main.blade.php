@@ -4,10 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+    <title>@yield('title')</title>
+
     <meta name="title" content="Top Web Development Company USA | Kadders" />
     <meta name="description"
         content="Kadders is a trusted web development company delivering high-performing, secure, and scalable websites. Experience seamless web and mobile app development services." />
-    <title>@yield('title')</title>
 
     @hasSection('csrf')
         <meta name="csrf-token" content="{{ csrf_token() }}">

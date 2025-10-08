@@ -536,6 +536,32 @@
             "isLast": true
         }
     ],
+    "php_blogs": [
+        {
+            "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+            "author": "Vihaan Chaudhry",
+            "publishedDate": "12 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-1.jpg",
+            "isLast": false
+        },
+        {
+            "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
+            "author": "Ishita Batra",
+            "publishedDate": "15 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-2.jpg",
+            "isLast": false
+        },
+        {
+            "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
+            "author": "Dev Kapoor",
+            "publishedDate": "24 Nov. 2024",
+            "blogLink": "#",
+            "image": "/assets/images/blog-3.jpg",
+            "isLast": true
+        }
+    ],
     "contact_badge": "Contact Us",
     "contact_heading": "Let's begin a conversation",
     "contact_desc": "Fill out the form below or schedule the meeting, at your convenience.",
@@ -594,8 +620,8 @@
     "footer_logo_text": "Kadders Tech revolutionizes tech with user-friendly solutions. The Kadders Hub simplifies your digital life by integrating with devices.",
     "footer_bg_img": "/assets/images/footer-bg.png",
     "rights_reserved": "Kadders all rights reserved.",
-    "insta_link": "https://www.instagram.com/kadderstech/",
-    "fb_link": "https://www.youtube.com/@Kadders_Tech",
+    "insta_link": "https://www.instagram.com/kadders_tech/",
+    "fb_link": "#",
     "ex_link": "https://x.com/Kadders_Tech",
     "linkedin_link": "https://www.linkedin.com/company/kadders",
     "youtube_link": "https://www.youtube.com/@Kadders_Tech",
@@ -618,6 +644,10 @@
                         {
                             "title": "WooCommerce Development",
                             "url": "/services/woocommerce"
+                        },
+                        {
+                            "title": "PHP Development",
+                            "url": "/services/php"
                         }
                     ]
                 }
@@ -655,6 +685,7 @@
     "why_shopify": "Why Shopify",
     "why_wordpress": "Why Wordpress",
     "why_woocommerce": "Why Woocommerce",
+    "why_php": "Why PHP",
     "shopify_processes_badge": "Our Process",
     "shopify_processes_heading": "Our Streamlined Approach to Building Your Shopify Store",
     "shopify_processes_desc": "A clear and organized approach to your website's layout can lead to successful results for your e-commerce business.",
@@ -742,6 +773,36 @@
         {
             "title": "Launch & Support",
             "desc": "We don't just launch your store and disappear. Kadders offers ongoing support and updates to keep your WooCommerce site secure and competitive. We help your store grow over time.",
+            "bigNum": "5"
+        }
+    ],
+    "php_processes_badge": "Our Process",
+    "php_processes_heading": "Transform ideas into scalable, secure PHP apps.",
+    "php_processes_desc": "A clear and proven process that ensures your custom PHP solution is built with performance, flexibility, and your business goals in mind.",
+    "php_processes": [
+        {
+            "title": "Discover & Define",
+            "desc": "Every great PHP project starts with understanding your business. We work closely with you to clarify goals, requirements, and success metrics — laying the foundation for a solution that truly supports your growth.",
+            "bigNum": "1"
+        },
+        {
+            "title": "Design & Prototype",
+            "desc": "We create technical blueprints, wireframes, or interactive prototypes to map how your application will function. This step ensures we're aligned on user flows, scalability, and integrations before development begins.",
+            "bigNum": "2"
+        },
+        {
+            "title": "Develop",
+            "desc": "Our PHP developers bring your vision to life using frameworks like Laravel, Symfony, or CodeIgniter. We follow clean coding practices and agile sprints to deliver applications that are secure, modular, and built to last.",
+            "bigNum": "3"
+        },
+        {
+            "title": "Test & Optimize",
+            "desc": "Quality and performance come first. We run thorough QA checks, performance testing, and security audits to make sure your application is fast, reliable, and ready to scale.",
+            "bigNum": "4"
+        },
+        {
+            "title": "Launch & Support",
+            "desc": "We deploy your application smoothly and securely, ensuring a hassle-free launch. Post-launch, we stay by your side with ongoing support, updates, and optimization — keeping your application secure, competitive, and future-ready.",
             "bigNum": "5"
         }
     ],
@@ -909,12 +970,74 @@
             ]
         }
     ],
+    "php_services_left": [
+        {
+            "title": "PHP Backend Development",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "We offer expert PHP backend development services to build powerful, fast, and secure web applications. Our skilled PHP developers specialize in writing clean and efficient server-side code using popular PHP frameworks like Laravel, Symfony, CodeIgniter and Yii.",
+                "Our PHP backend solutions are built to ensure high performance, secure data handling, and scalable architecture to support your growing business."
+            ]
+        },
+        {
+            "title": "eCommerce Solutions",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Take your business to the next level with our custom PHP eCommerce development services. We create fast, secure, and fully customizable online stores designed to deliver a smooth shopping experience for your customers.",
+                "Our PHP-based solutions are cost-effective and scalable, perfect for small businesses or growing enterprises. From promotional campaigns, discount coupons, and product inventory management to customer reviews and secure checkouts, we offer everything you need to run a successful eCommerce website."
+            ]
+        },
+        {
+            "title": "PHP Performance Optimization Services",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "We offer PHP performance optimization to make your web applications faster and more efficient. Our team analyzes both simple and complex PHP projects to improve speed and overall performance.",
+                "Our PHP optimization process includes:",
+                "Caching implementation to reduce server load and speed up page loading",
+                "Database optimization to handle large data efficiently",
+                "Server-side improvements for smoother backend performance",
+                "We run detailed performance testing to find slow areas in your PHP code or server setup, then provide clear, practical solutions to fix them. Our goal is to ensure your PHP website or application runs faster, handles more traffic, and gives users a better experience."
+            ]
+        },
+        {
+            "title": "PHP Maintenance and Support Services",
+            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "full": [
+                "Keep your PHP websites and web applications running smoothly with our reliable PHP maintenance and support services. We help you fix bugs, improve performance, update outdated code, and ensure security. Our experienced PHP developers monitor and maintain your site regularly so it stays fast, secure, and up-to-date. Whether it's a small fix or ongoing support, we make sure your PHP web application works without issues."
+            ]
+        }
+    ],
+    "php_services_right": [
+        {
+            "title": "PHP API Development & Integrations",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Boost your search rankings and attract more customers with our WooCommerce SEO optimization services. We optimize product pages, site structure, and speed while implementing the best SEO practices for WooCommerce. From keyword targeting to schema markup, we make sure your store ranks higher and sells more."
+            ]
+        },
+        {
+            "title": "WooCommerce Maintenance & Support",
+            "img": "/assets/images/services/shopify-store-icon.svg",
+            "full": [
+                "Keep your store running at peak performance with our ongoing WooCommerce maintenance and support services. We handle updates, bug fixes, security patches, and performance monitoring, so you can focus on growing your business while we keep everything running smoothly."
+            ]
+        },
+        {
+            "title": "WooCommerce Performance Optimization",
+            "img": "/assets/images/services/shopify-app-icon.svg",
+            "full": [
+                "Slow stores lose customers. Our WooCommerce performance optimization service improves site speed, reduces load times, and enhances overall store responsiveness. We use caching, image optimization, and advanced coding techniques to ensure your WooCommerce store delivers a lightning-fast shopping experience."
+            ]
+        }
+    ],
     "shopify_vision_heading": "Let's Build Your Shopify Success Story.",
     "shopify_vision_desc": "Engineering Growth, One Step at a Time",
     "wordpress_vision_heading": "Power Your Brand with WordPress That Converts.",
     "wordpress_vision_desc": "From Speed to SEO — We Handle It All.",
     "woocommerce_vision_heading": "Ready to Launch Your WooCommerce Store?",
     "woocommerce_vision_desc": "Let's build a store that's uniquely yours.",
+    "php_vision_heading": "Ready to Launch Your WooCommerce Store?",
+    "php_vision_desc": "Let's build a store that's uniquely yours.",
     "shopify_faq_badge": "FAQ's",
     "shopify_faq_heading": "Your Shopify Questions, Our Straight Answers",
     "shopify_faq_desc": "Get clarity on pricing, timelines, migration, and ongoing support for your Shopify store.",
@@ -1034,6 +1157,47 @@
             "answer": "Yes. We handle smooth migrations from platforms like Shopify, Wix, Magento, or Squarespace to WooCommerce—with zero downtime and no data loss."
         }
     ],
+    "php_faq_badge": "FAQ's",
+    "php_faq_heading": "WooCommerce Answers Made Easy!",
+    "php_faq_desc": "Get clarity on pricing, timelines, migration, and ongoing support for your WooCommerce store.",
+    "php_faqs": [
+        {
+            "question": "What WooCommerce development services does Kadders offer?",
+            "answer": "From custom WooCommerce theme design to complex plugin development, store speed optimization, and API integrations, we provide complete WooCommerce solutions tailored to your products, customers, and business goals."
+        },
+        {
+            "question": "Can you create a fully custom WooCommerce store from scratch?",
+            "answer": "Absolutely! We design and develop 100% custom WooCommerce stores that are fast, responsive, and unique to your brand—making sure your customers enjoy a smooth and memorable shopping experience."
+        },
+        {
+            "question": "Do you develop custom WooCommerce plugins?",
+            "answer": "Yes. We can create custom WooCommerce plugins to add advanced features and functionalities that aren't available in off-the-shelf solutions, helping your store stand out from competitors."
+        },
+        {
+            "question": "How do you ensure my WooCommerce store is secure?",
+            "answer": "We follow industry-leading security best practices, install trusted security tools, set up firewalls, backups, and real-time monitoring systems—so your store stays safe and your customers' data is protected."
+        },
+        {
+            "question": "Can you speed up my existing WooCommerce store?",
+            "answer": "Yes. We specialize in WooCommerce performance optimization, from caching and image compression to database cleanup and server-side tweaks, ensuring lightning-fast load times that improve conversions."
+        },
+        {
+            "question": "Do you provide multilingual WooCommerce stores?",
+            "answer": "Definitely. We can configure multilingual capabilities so your WooCommerce store can reach customers in multiple languages and expand into global markets with ease."
+        },
+        {
+            "question": "Can you integrate WooCommerce with my CRM or other tools?",
+            "answer": "Yes. We can connect WooCommerce to CRMs, payment gateways, shipping providers, marketing automation tools, and more—so everything works seamlessly together."
+        },
+        {
+            "question": "Do you offer ongoing WooCommerce maintenance?",
+            "answer": "We do. Our WooCommerce maintenance plans include updates, backups, security monitoring, and quick fixes, so your store runs smoothly while you focus on growing your business."
+        },
+        {
+            "question": "Can you migrate my store from another platform to WooCommerce?",
+            "answer": "Yes. We handle smooth migrations from platforms like Shopify, Wix, Magento, or Squarespace to WooCommerce—with zero downtime and no data loss."
+        }
+    ],
     "shopify_kadders_accordion": [
         {
             "title": "Conversion-Driven Design",
@@ -1112,6 +1276,28 @@
         {
             "title": "We're With You After Launch",
             "content": "Your WooCommerce store's journey doesn't end on launch day. We provide continuous support, performance monitoring, and regular updates to keep your store secure, fast, and ahead of the competition. We help you adapt to market changes, roll out new features, and maximize ROI over the long term.",
+            "isLast": true
+        }
+    ],
+    "php_kadders_accordion": [
+        {
+            "title": "PHP That Works the Way You Do",
+            "content": "Every business is unique, and your software should reflect that. With custom PHP development, you're not stuck with cookie-cutter platforms or rigid templates. Instead, we build applications that match your workflows, your customers, and your goals — making your digital presence feel like a natural extension of your business.",
+            "isLast": false
+        },
+        {
+            "title": "Built for Growth & Performance",
+            "content": "From fast-loading websites to complex enterprise systems, PHP gives us the flexibility to design applications that perform today and scale for tomorrow. At Kadders, we use modern frameworks like Laravel and Symfony to ensure your solution is secure, future-ready, and easy to maintain as your business evolves.",
+            "isLast": false
+        },
+        {
+            "title": "Seamless Connections, Fewer Headaches",
+            "content": "Running a business often means juggling multiple tools — CRMs, ERPs, payment gateways, marketing platforms. We make sure your PHP application integrates smoothly with the systems you already rely on, so everything works together and your team spends less time switching between platforms.",
+            "isLast": false
+        },
+        {
+            "title": "Long-Term Partnership",
+            "content": "We don't just hand over code and walk away. Our team stays with you post-launch to keep your application secure, updated, and optimized. As your business grows, we'll be there to add features, improve performance, and ensure your technology continues to support your vision.",
             "isLast": true
         }
     ],
@@ -1392,6 +1578,10 @@
     "wordpress_blog_heading": "News & Insights from our blog",
     "wordpress_blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
     "wordpress_blogs_url": "#",
+    "php_blog_badge": "Our Blogs",
+    "php_blog_heading": "News & Insights from our blog",
+    "php_blog_desc": "Empower your team with tools designed to streamline workflows and boost efficiency. Drive faster results and reach your goals with ease",
+    "php_blogs_url": "#",
     "aboutus_vision_heading": "Let's Build Something Great Together",
     "aboutus_vision_desc": "Ready to start your digital transformation?",
     "contactus_vision_heading": "Let's Build Something Great Together",
@@ -1513,6 +1703,42 @@
         }
     ],
     "woocommerce_benefits_row_2": [
+        {
+            "title": "Scalable for Any Business Size",
+            "desc": "WooCommerce supports everything from small stores to large-scale operations with complex needs.",
+            "img": "/assets/images/services/woo-scalable.svg"
+        },
+        {
+            "title": "Secure Transactions",
+            "desc": "Built-in security measures and support for trusted payment gateways keep customer data safe.",
+            "img": "/assets/images/services/woo-secure.svg"
+        },
+        {
+            "title": "Strong Community Support",
+            "desc": "A large developer and merchant community ensures regular updates and a wealth of resources.",
+            "img": "/assets/images/services/woo-support.svg"
+        }
+    ],
+    "php_benefits_title": "Benefits of Using WooCommerce for E-commerce",
+    "php_benefits_desc": "WooCommerce brings powerful e-commerce capabilities to WordPress, offering businesses a flexible and customizable way to sell online.",
+    "php_benefits_row_1": [
+        {
+            "title": "Seamless WordPress Integration",
+            "desc": "WooCommerce blends perfectly with WordPress, giving you a single platform to manage both content and commerce.",
+            "img": "/assets/images/services/woo-seamless.svg"
+        },
+        {
+            "title": "Highly Customizable",
+            "desc": "From product pages to checkout flows, every element can be customized to fit your brand.",
+            "img": "/assets/images/services/woo-customizable.svg"
+        },
+        {
+            "title": "Extensive Plugin Ecosystem",
+            "desc": "Enhance your store with thousands of plugins for payments, shipping, and marketing.",
+            "img": "/assets/images/services/woo-plugins.svg"
+        }
+    ],
+    "php_benefits_row_2": [
         {
             "title": "Scalable for Any Business Size",
             "desc": "WooCommerce supports everything from small stores to large-scale operations with complex needs.",
