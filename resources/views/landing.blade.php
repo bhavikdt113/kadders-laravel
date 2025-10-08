@@ -4,7 +4,7 @@
 @section('recaptcha', true)
 
 @section('title')
-    Kadders
+    Top Web Development Company USA | Kadders
 @endsection
 
 @section('body')
