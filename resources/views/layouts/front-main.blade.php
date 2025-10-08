@@ -8,9 +8,11 @@
 
     <title>@yield('title')</title>
 
-    <meta name="title" content="Top Web Development Company USA | Kadders" />
-    <meta name="description"
-        content="Kadders is a trusted web development company delivering high-performing, secure, and scalable websites. Experience seamless web and mobile app development services." />
+    @if (app()->environment() === 'production')
+        <meta name="title" content="Top Web Development Company USA | Kadders" />
+        <meta name="description"
+            content="Kadders is a trusted web development company delivering high-performing, secure, and scalable websites. Experience seamless web and mobile app development services." />
+    @endif
 
     @hasSection('csrf')
         <meta name="csrf-token" content="{{ csrf_token() }}">
@@ -25,29 +27,31 @@
         href="https://fonts.googleapis.com/css2?family=Mona+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
         rel="stylesheet" />
 
-    <!-- Google Tag Manager -->
-    <script>
-        (function(w, d, s, l, i) {
-            w[l] = w[l] || [];
-            w[l].push({
-                'gtm.start':
+    @if (app()->environment() === 'production')
+        <!-- Google Tag Manager -->
+        <script>
+            (function(w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push({
+                    'gtm.start':
 
-                    new Date().getTime(),
-                event: 'gtm.js'
-            });
-            var f = d.getElementsByTagName(s)[0],
+                        new Date().getTime(),
+                    event: 'gtm.js'
+                });
+                var f = d.getElementsByTagName(s)[0],
 
-                j = d.createElement(s),
-                dl = l != 'dataLayer' ? '&l=' + l : '';
-            j.async = true;
-            j.src =
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : '';
+                j.async = true;
+                j.src =
 
-                'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-            f.parentNode.insertBefore(j, f);
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                f.parentNode.insertBefore(j, f);
 
-        })(window, document, 'script', 'dataLayer', 'GTM-PR9BFHXX');
-    </script>
-    <!-- End Google Tag Manager -->
+            })(window, document, 'script', 'dataLayer', 'GTM-PR9BFHXX');
+        </script>
+        <!-- End Google Tag Manager -->
+    @endif
 </head>
 
 <body>
