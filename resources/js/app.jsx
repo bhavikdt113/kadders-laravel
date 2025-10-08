@@ -1,6 +1,6 @@
 import ReactDOM from "react-dom/client";
-import { ToastContainer } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 import "./i18n"; // i18n init
 
@@ -17,6 +17,9 @@ import WordpressServiceComponent from "./layouts/WordpressServiceComponent";
 
 import WoocommerceHeaderComponent from "./layouts/WoocommerceHeaderComponent";
 import WoocommerceServiceComponent from "./layouts/WoocommerceServiceComponent";
+
+import PhpHeaderComponent from "./layouts/PhpHeaderComponent";
+import PhpServiceComponent from "./layouts/PhpServiceComponent";
 
 import PricingHeaderComponent from "./layouts/PricingHeaderComponent";
 import PricingServiceComponent from "./layouts/PricingServiceComponent";
@@ -55,7 +58,11 @@ const ShopifyServiceElement = document.getElementById("services-shopify");
 const WordpressHeaderElement = document.getElementById("wordpress-header");
 const WordpressServiceElement = document.getElementById("services-wordpress");
 const WoocommerceHeaderElement = document.getElementById("woocommerce-header");
-const WoocommerceServiceElement = document.getElementById("services-woocommerce");
+const WoocommerceServiceElement = document.getElementById(
+    "services-woocommerce"
+);
+const PhpHeaderElement = document.getElementById("php-header");
+const PhpServiceElement = document.getElementById("services-php");
 
 // pricing
 const PricingHeaderElement = document.getElementById("pricing-header");
@@ -83,6 +90,8 @@ mountIfExists(WordpressHeaderElement, WordpressHeaderComponent);
 mountIfExists(WordpressServiceElement, WordpressServiceComponent);
 mountIfExists(WoocommerceHeaderElement, WoocommerceHeaderComponent);
 mountIfExists(WoocommerceServiceElement, WoocommerceServiceComponent);
+mountIfExists(PhpHeaderElement, PhpHeaderComponent);
+mountIfExists(PhpServiceElement, PhpServiceComponent);
 
 // pricing
 mountIfExists(PricingHeaderElement, PricingHeaderComponent);

@@ -21,8 +21,6 @@ services:
         environment:
             MYSQL_DATABASE: kadders
             MYSQL_ROOT_PASSWORD: root
-            MYSQL_USER: root
-            MYSQL_PASSWORD: root
         volumes:
             - mysql_data:/var/lib/mysql
 
