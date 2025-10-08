@@ -47,7 +47,7 @@ class ContactDetails extends Model
      *
      * @return HasOne
      */
-    public function budge(): HasOne
+    public function budget(): HasOne
     {
         return $this->hasOne(Budgets::class);
     }

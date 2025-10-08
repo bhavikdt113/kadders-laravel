@@ -10,7 +10,7 @@ Route::get('/health', function () {
     return response()->success("success");
 });
 
-Route::get('/', [AppController::class, 'landing'])->name('landing');
+Route::get('/', [AppController::class, 'landing'])->name('landing')->scopeBindings();
 Route::get('/privacy-policy', [AppController::class, 'privacyPolicy'])->name('services-privacy-policy');
 Route::get('/terms', [AppController::class, 'terms'])->name('services-terms');
 Route::get('/technologies', [AppController::class, 'technologies'])->name('technologies');
@@ -22,6 +22,7 @@ Route::prefix("/services")->group(function () {
     Route::get('/shopify', [ServicesController::class, 'shopify'])->name('services-shopify');
     Route::get('/wordpress', [ServicesController::class, 'wordpress'])->name('services-wordpress');
     Route::get('/woocommerce', [ServicesController::class, 'woocommerce'])->name('services-woocommerce');
+    Route::get('/php', [ServicesController::class, 'php'])->name('services-php');
 });
 
 Route::prefix("/admin")->group(function () {
