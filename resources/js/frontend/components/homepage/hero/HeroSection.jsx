@@ -22,14 +22,6 @@ function HeroSection() {
         setCurrentSlide(index);
     };
 
-    React.useEffect(() => {
-        const interval = setInterval(() => {
-            nextSlide();
-        }, 7000);
-
-        return () => clearInterval(interval);
-    }, []);
-
     return (
         <div
             className="relative self-stretch w-full h-[90vh] px-6 pt-6 pb-20 bg-cover bg-center bg-no-repeat bg-gradient-to-br from-black/70 to-black/0 lg:rounded-[32px] flex flex-col justify-start items-start gap-20 overflow-hidden"
@@ -40,16 +32,9 @@ function HeroSection() {
         >
             <Navigation />
             <HeroContent
+                id={slides[currentSlide].id}
                 title={slides[currentSlide].title}
                 description={slides[currentSlide].description}
-            />
-            <NavigationArrows onNext={nextSlide} onPrev={prevSlide} currentSlide={currentSlide} totalSlides={slides.length} />
-            <PaginationDots
-                currentSlide={currentSlide}
-                totalSlides={slides.length}
-                onDotClick={goToSlide}
-                color={slides[currentSlide].color}
-                borderColor={slides[currentSlide].borderColor}
             />
         </div>
     );
