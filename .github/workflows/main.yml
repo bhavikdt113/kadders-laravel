@@ -1,4 +1,4 @@
-name: Deploy Laravel App to EC2
+name: Deploy Laravel App to EC2 Staging
 
 on:
   push:
