@@ -37,14 +37,20 @@ jobs:
             cd /var/www/html
 
             echo "Pulling latest code..."
-            git pull origin staging
+            git fetch origin
+            git reset --hard origin/staging
 
             echo "Building Docker containers..."
             docker compose down
             docker compose up -d --build
 
+            sleep 20
+
             echo "Running Laravel deployment steps..."
-            docker exec laravel_app php artisan migrate
-            docker exec laravel_app php artisan db:seed
+            docker exec laravel_app php artisan migrate --force
+            docker exec laravel_app php artisan db:seed --force
             docker exec laravel_app npm run build
+            docker exec laravel_app php artisan config:cache
+            docker exec laravel_app php artisan route:cache
+            docker exec laravel_app php artisan view:cache
             docker exec laravel_app php artisan optimize:clear
