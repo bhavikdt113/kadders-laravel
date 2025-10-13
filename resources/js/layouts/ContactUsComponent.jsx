@@ -15,7 +15,7 @@ export default function ContactUsComponent() {
                 <div className="flex flex-col justify-center items-center gap-4">
                     <BadgeWhite badgeTitle="Contact Us" />
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
-                        <div className="self-stretch text-center justify-start text-neutral-900 text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">Let's begin with a<br />conversation</div>
+                        <div className="self-stretch text-center justify-start text-neutral-900 max-sm:text-5xl text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">Let's begin with a<br />conversation</div>
                         <div className="self-stretch text-center justify-start text-neutral-500 text-xl font-normal font-['Mona_Sans'] leading-loose">We'd love to hear from you. Whether you're ready to start a project or just exploring ideas, our team is here to help.</div>
                     </div>
                 </div>
