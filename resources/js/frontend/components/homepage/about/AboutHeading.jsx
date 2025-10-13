@@ -56,10 +56,10 @@ const AboutHeading = () => {
             ref={containerRef}
             className="relative self-stretch text-5xl font-medium tracking-tighter leading-[57.6px]"
         >
-            <h1>
+            <h2>
                 {renderWords(words1)}
                 {renderWords(words2, words1.length)}
-            </h1>
+            </h2>
         </header>
     );
 };

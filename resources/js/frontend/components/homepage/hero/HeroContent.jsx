@@ -3,7 +3,7 @@ import { BadgeTransparent } from "../../../../common/badges/BadgeTransparent";
 import { PrimaryBigButton } from "../../../../common/PrimaryBigButton";
 import { useArrayTranslation } from "../../../../useArrayTranslation";
 
-function HeroContent({ title, description }) {
+function HeroContent({ id, title, description }) {
     const badgeTitle = useArrayTranslation("hero_badge");
     const contactUsToday = useArrayTranslation("contact_us_today");
 
@@ -14,9 +14,19 @@ function HeroContent({ title, description }) {
                     <BadgeTransparent badgeTitle={badgeTitle} />
                 </div>
                 <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
-                    <div className="self-stretch justify-start text-white text-4xl xl:text-6xl 2xl:text-6xl font-medium font-['Mona_Sans'] leading-[40px] xl:leading-[76.80px]">{title}</div>
+                    {id == 1 ? (
+                        <h1 className="self-stretch justify-start text-white text-4xl xl:text-6xl 2xl:text-6xl font-medium font-['Mona_Sans'] leading-[40px] xl:leading-[76.80px]">
+                            {title}
+                        </h1>
+                    ) : (
+                        <div className="self-stretch justify-start text-white text-4xl xl:text-6xl 2xl:text-6xl font-medium font-['Mona_Sans'] leading-[40px] xl:leading-[76.80px]">
+                            {title}
+                        </div>
+                    )}
                 </div>
-                <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-[30px] max-sm:text-md max-sm:leading-[22px]">{description}</div>
+                <div className="self-stretch justify-start text-white text-xl font-normal font-['Mona_Sans'] leading-[30px] max-sm:text-md max-sm:leading-[22px]">
+                    {description}
+                </div>
             </div>
 
             <PrimaryBigButton href="#" title="Contact Us Today" />
