@@ -6,6 +6,7 @@ import { TechnologyCard } from "./TechnologyCard";
 export const TechnologiesSection = () => {
     const badgeTitle = useArrayTranslation("tech_badge");
     const heading = useArrayTranslation("tech_heading");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     const frontend = useArrayTranslation("frontend_technologies");
     const backend = useArrayTranslation("backend_technologies");
@@ -67,7 +68,7 @@ export const TechnologiesSection = () => {
                                 imageWidth={20}
                                 imageHeight={20}
                                 title={tech.title}
-                                image={tech.image}
+                                image={cdnUrl + tech.image}
                             />
                         ))}
                     </div>

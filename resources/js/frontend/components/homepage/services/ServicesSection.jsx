@@ -10,6 +10,7 @@ const ServicesSection = () => {
     const heading = useArrayTranslation("services_heading");
 
     const [currentIndex, setCurrentIndex] = useState(0);
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
     const cardsRef = useRef([]);
 
     useEffect(() => {
@@ -17,7 +18,9 @@ const ServicesSection = () => {
             (entries) => {
                 entries.forEach((entry) => {
                     if (entry.isIntersecting) {
-                        const index = Number(entry.target.getAttribute("data-index"));
+                        const index = Number(
+                            entry.target.getAttribute("data-index")
+                        );
                         setCurrentIndex(index);
                     }
                 });
@@ -40,7 +43,9 @@ const ServicesSection = () => {
                         {/* Sticky Header */}
                         <div className="sticky top-0 z-20 bg-slate-900 pb-8 pt-2">
                             <BadgeDark badgeTitle={badgeTitle} />
-                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-medium text-white mt-2">{heading}</h2>
+                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-medium text-white mt-2">
+                                {heading}
+                            </h2>
                         </div>
 
                         {/* Scrollable Cards */}
@@ -57,7 +62,7 @@ const ServicesSection = () => {
                                         description={service.description}
                                         href={service.href}
                                         hasLink={service.hasLink}
-                                        image={service.image}
+                                        image={cdnUrl + service.image}
                                     />
                                 </div>
                             ))}
@@ -72,14 +77,15 @@ const ServicesSection = () => {
                                     <div
                                         key={index}
                                         className={`absolute inset-0 transition-all duration-700 ease-in-out transform
-                                            ${currentIndex === index
-                                                ? "opacity-100 translate-y-0 scale-100"
-                                                : "opacity-0 translate-y-6 scale-95 pointer-events-none"
+                                            ${
+                                                currentIndex === index
+                                                    ? "opacity-100 translate-y-0 scale-100"
+                                                    : "opacity-0 translate-y-6 scale-95 pointer-events-none"
                                             }`}
                                     >
                                         <BrowserMockup
                                             title={service.title}
-                                            image={service.image}
+                                            image={cdnUrl + service.image}
                                         />
                                     </div>
                                 ))}

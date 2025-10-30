@@ -32,6 +32,7 @@ import TechnologiesComponent from "./layouts/TechnologiesComponent";
 import AboutUsComponent from "./layouts/AboutUsComponent";
 import ContactUsComponent from "./layouts/ContactUsComponent";
 import NotFoundComponent from "./layouts/NotFoundComponent";
+import OurWorkComponent from "./layouts/OurWorkComponent";
 
 // Mount helper
 const mountIfExists = (el, Component) => {
@@ -72,6 +73,7 @@ const PrivacyHeaderElement = document.getElementById("common-header");
 const PrivacyServiceElement = document.getElementById("privacy");
 const TermsServiceElement = document.getElementById("terms");
 const TechnologiesElement = document.getElementById("technologies");
+const OurWorkElement = document.getElementById("ourwork");
 
 const AboutUsElement = document.getElementById("about_us");
 const ContactUsElement = document.getElementById("contact_us");
@@ -101,6 +103,7 @@ mountIfExists(PrivacyHeaderElement, PrivacyHeaderComponent);
 mountIfExists(PrivacyServiceElement, PrivacyServiceComponent);
 mountIfExists(TermsServiceElement, TermsServiceComponent);
 mountIfExists(TechnologiesElement, TechnologiesComponent);
+mountIfExists(OurWorkElement, OurWorkComponent);
 mountIfExists(AboutUsElement, AboutUsComponent);
 mountIfExists(ContactUsElement, ContactUsComponent);
 mountIfExists(NotFoundElement, NotFoundComponent);
