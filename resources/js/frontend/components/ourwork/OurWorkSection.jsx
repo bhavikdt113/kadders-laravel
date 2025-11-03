@@ -1,12 +1,10 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import BadgeWhite from "../../../common/badges/BadgeWhite";
 import { useArrayTranslation } from "../../../useArrayTranslation";
 
-const TABS = ["All", "WordPress", "Shopify", "NodeJS", "Python", "Laravel"];
-
-const PROJECTS = useArrayTranslation("our_work_projects");
-
 export const OurWorkSection = () => {
+    const TABS = ["All", "WordPress", "Shopify", "NodeJS", "Python", "Laravel"];
+    const PROJECTS = useArrayTranslation("our_work_projects");
     const [activeTab, setActiveTab] = useState("All");
 
     const filteredProjects =
@@ -19,7 +17,7 @@ export const OurWorkSection = () => {
             {/* === Header Section === */}
             <div class="w-full px-5 lg:px-72 py-20 inline-flex flex-col justify-start items-center gap-6">
                 <div class="flex flex-col justify-start items-center gap-4">
-                    <BadgeWhite text="Our Work" />
+                    <BadgeWhite badgeTitle="Our Work" />
                     <div class="self-stretch flex flex-col justify-start items-start gap-4">
                         <div class="self-stretch text-center justify-start text-neutral-900 text-6xl font-medium font-['Mona_Sans'] leading-[76.80px]">
                             Let's take a closer look at <br />
