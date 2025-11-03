@@ -18,9 +18,9 @@ Route::get('/pricing', [AppController::class, 'pricing'])->name('pricing');
 Route::get('/contact-us', [AppController::class, 'contactUs'])->name('contact-us');
 Route::get('/about-us', [AppController::class, 'aboutUs'])->name('about-us');
 
-// Route::middleware('private')->group(function () {
-    Route::get('/our-work', [AppController::class, 'ourWork'])->name('our-work');
-// });
+Route::middleware('protected-link')->group(function () {
+    Route::get('/our-work/{clientId?}/{token?}', [AppController::class, 'ourWork'])->name('our-work');
+});
 
 Route::prefix("/services")->group(function () {
     Route::get('/shopify', [ServicesController::class, 'shopify'])->name('services-shopify');

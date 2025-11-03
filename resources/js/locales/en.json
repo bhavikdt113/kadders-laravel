@@ -1748,5 +1748,35 @@
             "desc": "PHP integrates effortlessly with APIs, databases, and third-party services, making it ideal for modern, connected applications.",
             "img": "/images/services/php-easy.svg"
         }
+    ],
+    "our_work_projects": [
+        {
+            "id": 1,
+            "title": "Efficient property management ensuring maintenance and lasting value.",
+            "description": "Delivering end-to-end management solutions that enhance operational efficiency, tenant satisfaction, and property performance.",
+            "image": "https://placehold.co/476x307",
+            "tags": ["WordPress", "Laravel"]
+        },
+        {
+            "id": 2,
+            "title": "Singapore's iconic horticultural destination where nature meets architecture.",
+            "description": "Explore cooled conservatories, towering Supertrees, and themed gardens, all crafted to inspire sustainability, wonder, and a deeper connection with nature.",
+            "image": "https://placehold.co/476x307",
+            "tags": ["Shopify"]
+        },
+        {
+            "id": 3,
+            "title": "Streamlined e-commerce integration for small businesses.",
+            "description": "Empowering entrepreneurs with custom-built Shopify and Laravel integrations that simplify operations and boost growth.",
+            "image": "https://placehold.co/476x307",
+            "tags": ["Shopify", "Laravel"]
+        },
+        {
+            "id": 4,
+            "title": "Scalable API architecture for high-traffic web apps.",
+            "description": "Designed and deployed NodeJS backends that power fast, reliable, and modern digital platforms.",
+            "image": "https://placehold.co/476x307",
+            "tags": ["NodeJS", "Python"]
+        }
     ]
 }
