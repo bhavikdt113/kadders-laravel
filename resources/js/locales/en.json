@@ -546,7 +546,7 @@
             "isLast": false
         },
         {
-            "title": "PHP 8 Revolution: How JIT, Union Types & Attributes Are Shaping Modern Development",
+            "title": "PHP 8 Revolution: How JIT, Union Types & Attributes Are Shaping Development",
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
@@ -1755,7 +1755,7 @@
             "title": "Efficient property management ensuring maintenance and lasting value.",
             "description": "Delivering end-to-end management solutions that enhance operational efficiency, tenant satisfaction, and property performance.",
             "image": "https://placehold.co/476x307",
-            "tags": ["WordPress", "Laravel"]
+            "tags": ["WordPress", "Laravel", "Shopify"]
         },
         {
             "id": 2,

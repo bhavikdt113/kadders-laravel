@@ -1,4 +1,6 @@
 function WordpressImage() {
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
+
     return (
         <div className="flex flex-col justify-center items-center gap-2 w-[40%]">
             <img

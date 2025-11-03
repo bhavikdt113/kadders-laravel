@@ -13,7 +13,7 @@ export const OurWorkSection = () => {
             : PROJECTS.filter((p) => p.tags.includes(activeTab));
 
     return (
-        <div className="w-full px-5 lg:px-10 py-20 flex flex-col items-center gap-10">
+        <div className="w-full px-5 lg:px-10 flex flex-col items-center gap-10">
             {/* === Header Section === */}
             <div class="w-full px-5 lg:px-72 py-20 inline-flex flex-col justify-start items-center gap-6">
                 <div class="flex flex-col justify-start items-center gap-4">
@@ -32,12 +32,12 @@ export const OurWorkSection = () => {
             </div>
 
             {/* === Tabs === */}
-            <div className="size- p-2 bg-neutral-50 rounded-[20px] outline outline-1 outline-offset-[-0.50px] outline-zinc-100 inline-flex justify-start items-center overflow-hidden">
+            <div className="size- p-2 bg-neutral-50 rounded-[20px] outline outline-1 outline-offset-[-0.50px] outline-zinc-100 inline-flex max-sm:flex-col justify-start items-center overflow-hidden">
                 {TABS.map((tab) => (
                     <button
                         key={tab}
                         onClick={() => setActiveTab(tab)}
-                        className={`self-stretch px-10 py-4 inline-flex flex-col justify-center items-center gap-2.5 ${
+                        className={`self-stretch px-10 py-4 inline-flex flex-col justify-center items-center  gap-2.5 ${
                             activeTab === tab
                                 ? "bg-white rounded-2xl shadow-[0px_1px_2px_0px_rgba(0,0,0,0.12)] shadow-[0px_1px_3px_0px_rgba(0,0,0,0.08)]"
                                 : "text-zinc-400 hover:text-neutral-700"
