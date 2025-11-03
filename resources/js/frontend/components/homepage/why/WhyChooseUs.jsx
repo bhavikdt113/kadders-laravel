@@ -14,6 +14,7 @@ export const WhyChooseUs = () => {
     const badgeTitle = useArrayTranslation("why_us_badge");
     const heading = useArrayTranslation("why_us_heading");
     const description = useArrayTranslation("why_us_desc");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     const sectionRef = useRef(null);
     const cardsWrapperRef = useRef(null);
@@ -104,7 +105,9 @@ export const WhyChooseUs = () => {
         if (increment <= 0) return;
 
         const deltaProgress = increment / scrollAmount;
-        let newProgress = st.progress + (direction === "next" ? deltaProgress : -deltaProgress);
+        let newProgress =
+            st.progress +
+            (direction === "next" ? deltaProgress : -deltaProgress);
         newProgress = Math.min(Math.max(newProgress, 0), 1);
 
         // Use the trigger's start/end to compute exact scroll position
@@ -122,7 +125,11 @@ export const WhyChooseUs = () => {
     const handlePrev = () => adjustByCard("prev");
 
     return (
-        <section ref={sectionRef} className="relative lg:pl-5 bg-white" aria-labelledby="why-choose-us-heading">
+        <section
+            ref={sectionRef}
+            className="relative lg:pl-5 bg-white"
+            aria-labelledby="why-choose-us-heading"
+        >
             <div className="py-32 bg-white flex flex-col justify-start items-start max-lg:px-5 max-lg:py-24">
                 <div className="flex flex-wrap justify-between items-center w-full max-lg:max-w-full">
                     <SectionHeader
@@ -137,7 +144,11 @@ export const WhyChooseUs = () => {
                             onClick={handlePrev}
                             className="p-2.5 bg-[#00a6f4] rounded-[40px] outline outline-1 outline-offset-[-1px] outline-zinc-100 flex items-center cursor-pointer"
                         >
-                            <ArrowLeft height={30} width={30} viewbox="0 0 80 80" />
+                            <ArrowLeft
+                                height={30}
+                                width={30}
+                                viewbox="0 0 80 80"
+                            />
                         </button>
 
                         <button
@@ -145,7 +156,11 @@ export const WhyChooseUs = () => {
                             onClick={handleNext}
                             className="p-2.5 bg-[#00a6f4] rounded-[40px] outline outline-1 outline-offset-[-1px] outline-zinc-100 flex items-center cursor-pointer"
                         >
-                            <ArrowRight height={30} width={30} viewbox="0 0 80 80" />
+                            <ArrowRight
+                                height={30}
+                                width={30}
+                                viewbox="0 0 80 80"
+                            />
                         </button>
                     </div>
                 </div>
@@ -154,13 +169,16 @@ export const WhyChooseUs = () => {
                     ref={cardsWrapperRef}
                     className="relative w-full mt-20 pb-20 overflow-hidden max-lg:mt-10 max-lg:max-w-full"
                 >
-                    <div ref={cardsRef} className="flex gap-8 will-change-transform">
+                    <div
+                        ref={cardsRef}
+                        className="flex gap-8 will-change-transform"
+                    >
                         {featureData.map((feature) => (
                             <FeatureCard
                                 key={feature.id}
                                 title={feature.title}
                                 description={feature.description}
-                                imageUrl={feature.imageUrl}
+                                imageUrl={cdnUrl + feature.imageUrl}
                                 imageAlt={feature.imageAlt}
                             />
                         ))}

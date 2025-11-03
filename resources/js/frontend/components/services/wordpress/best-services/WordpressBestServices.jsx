@@ -6,6 +6,7 @@ function WordpressBestServices() {
     const servicesLeft = useArrayTranslation("wordpress_services_left");
     const servicesRight = useArrayTranslation("wordpress_services_right");
     const [openIndex, setOpenIndex] = useState("R-0");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     const toggleCard = (id) => {
         setOpenIndex(openIndex === id ? null : id);
@@ -24,7 +25,7 @@ function WordpressBestServices() {
                 <div className="relative">
                     <img
                         className="self-stretch flex-1 rounded-[10px]"
-                        src={service.img}
+                        src={cdnUrl + service.img}
                     />
                 </div>
 

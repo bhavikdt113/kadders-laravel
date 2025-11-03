@@ -41,5 +41,9 @@ return [
             "key" => env("RECAPTCHA_KEY"),
             "secret" => env("RECAPTCHA_SECRET")
         ]
-    ]
+    ],
+
+    'our_work' => [
+        'key' => env('OUR_WORK_PER_PAGE', [1 => "sdfs-0345f-ietk-0et34-0kb-0r5645k-0r6"]),
+    ],
 ];

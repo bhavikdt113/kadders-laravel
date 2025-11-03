@@ -3,6 +3,7 @@ import LocationCard from "./LocationCard";
 
 const LocationsSection = () => {
     const locations = useArrayTranslation("locations");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     return (
         <div className="w-full self-stretch bg-gray-800 inline-flex flex-col justify-start items-start overflow-hidden">
@@ -10,21 +11,21 @@ const LocationsSection = () => {
                 <div class="map">
                     <img
                         decoding="async"
-                        src="/assets/images/footer-map.png"
+                        src={`${cdnUrl}/images/footer-map.png`}
                         alt="location"
                     />
                     <div class="pins">
                         <div class="india">
                             <img
                                 decoding="async"
-                                src="/assets/images/marker-pin.png"
+                                src={`${cdnUrl}/images/marker-pin.png`}
                                 alt="Map pin"
                             />
                         </div>
                         <div class="usa">
                             <img
                                 decoding="async"
-                                src="/assets/images/marker-pin.png"
+                                src={`${cdnUrl}/images/marker-pin.png`}
                                 alt="Map pin"
                             />
                         </div>

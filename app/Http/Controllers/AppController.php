@@ -81,4 +81,14 @@ class AppController extends Controller
     {
         return view('frontend.about_us');
     }
+
+    /**
+     * Our Work
+     *
+     * @return View
+     */
+    public function ourWork(): View
+    {
+        return view('frontend.our-work');
+    }
 }
