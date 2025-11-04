@@ -1763,6 +1763,7 @@
             "title": "Elegant designs focused on reinventing the concept of grace and luxury, reaching the entire world.",
             "description": "Delivered a custom shopify solution featuring a sleek, user-friendly design, seamless payment integration, and optimized performance to enhance the online shopping experience.",
             "image": "/images/work/avaro-figlio.png",
+            "link": "https://www.avarofiglio.com/",
             "tags": ["Shopify", "Symmetry"]
         },
         {
@@ -1770,6 +1771,7 @@
             "title": "natural beauty by combining the most modern technologies into easy-to-use, at-home products.",
             "description": "Explore cooled conservatories, towering Supertrees, and themed gardens, all crafted to inspire sustainability, wonder, and a deeper connection with nature.",
             "image": "/images/work/pure-daily-care.png",
+            "link": "https://puredailycare.com/",
             "tags": ["Shopify", "Modernizr"]
         },
         {
@@ -1777,6 +1779,7 @@
             "title": "Seasonal specialty coffee, ethically and sustainably sourced from small farms around the world, roasted with passion in Barcelona.",
             "description": "A Shopify-based e-commerce platform featuring a modern design, intuitive navigation, and secure checkout to provide coffee enthusiasts with a seamless online shopping experience.",
             "image": "/images/work/syra-coffee.png",
+            "link": "https://syra.coffee/",
             "tags": ["Shopify", "Squarespace"]
         },
         {
@@ -1784,6 +1787,7 @@
             "title": "Get personalized strength training and weight loss programs with Fit With Pari.",
             "description": "A custom mobile app built with NodeJS backend, offering personalized workout plans, progress tracking, and nutrition guidance to help users achieve their fitness goals.",
             "image": "/images/work/fit-with-pari.png",
+            "link": "https://www.fitwithpari.com/",
             "tags": ["NodeJS", "Yii2", "Microsoft Azure"]
         },
         {
@@ -1791,6 +1795,7 @@
             "title": "Get personalized strength training and weight loss programs with Fit With Pari.",
             "description": "A custom mobile app built with NodeJS backend, offering personalized workout plans, progress tracking, and nutrition guidance to help users achieve their fitness goals.",
             "image": "/images/work/flipbooks.png",
+            "link": "https://flipbooklets.com/",
             "tags": ["Laravel"]
         },
         {
@@ -1798,13 +1803,15 @@
             "title": "Passenger app is user-friendly with a straightforward registration process.",
             "description": "The driver app includes features such as real-time ride requests, navigation, and earnings tracking. The admin panel allows for efficient management of drivers, passengers, and rides.",
             "image": "/images/work/holland-taxi.png",
+            "link": "https://www.hollandtaxiapp.nl/",
             "tags": ["Laravel", "Yii2", "Socket.IO"]
         },
         {
             "id": 7,
-            "title": "FOr consumers to solve their financial issues and assisted their families to find peace of mind.",
+            "title": "For consumers to solve their financial issues and assisted their families to find peace of mind.",
             "description": "A Wordpress and Webflow-based website for a debt relief company, featuring informative content, user testimonials, and a lead generation form to connect with potential clients.",
             "image": "/images/work/solvable.png",
+            "link": "https://www.solvable.com/",
             "tags": ["WordPress", "Webflow"]
         },
         {
@@ -1812,6 +1819,7 @@
             "title": "Debt relief lead generation agency producing tax debt, debt settlement and consolidation leads.",
             "description": "A Wordpress-based website for a financial services company, featuring a clean design, informative content, and a contact form to connect with potential clients.",
             "image": "/images/work/flm.png",
+            "link": "https://www.forwardleapmarketing.com/",
             "tags": ["WordPress", "Contact Form 7"]
         },
         {
@@ -1819,6 +1827,7 @@
             "title": "Linkedin AutoApply for the busy job seekers.",
             "description": "A Python-based automation tool that streamlines the job application process on LinkedIn by automatically applying to relevant job postings based on user-defined criteria.",
             "image": "/images/work/linkedin-autoapply.png",
+            "link": "#",
             "tags": ["Python", "Automation"]
         }
     ]
