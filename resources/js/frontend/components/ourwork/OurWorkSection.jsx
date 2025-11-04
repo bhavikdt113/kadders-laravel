@@ -3,9 +3,10 @@ import BadgeWhite from "../../../common/badges/BadgeWhite";
 import { useArrayTranslation } from "../../../useArrayTranslation";
 
 export const OurWorkSection = () => {
-    const TABS = ["All", "WordPress", "Shopify", "NodeJS", "Python", "Laravel"];
+    const TABS = useArrayTranslation("our_work_tabs");
     const PROJECTS = useArrayTranslation("our_work_projects");
     const [activeTab, setActiveTab] = useState("All");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     const filteredProjects =
         activeTab === "All"
@@ -57,7 +58,7 @@ export const OurWorkSection = () => {
                     >
                         <div className="self-stretch py-14 flex flex-col justify-center items-center gap-2.5">
                             <img
-                                src={project.image}
+                                src={cdnUrl + project.image}
                                 alt={project.title}
                                 className="w-[476px] h-80 rounded-xl shadow-[0px_4px_24px_0px_rgba(0,0,0,0.25)] outline outline-4 outline-white shadow"
                             />
