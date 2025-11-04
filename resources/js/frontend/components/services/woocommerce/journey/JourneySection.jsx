@@ -1,10 +1,10 @@
 import { PrimaryBigButton } from "../../../../../common/PrimaryBigButton";
-import { SecondaryButton } from "../../../../../common/SecondaryButton";
 import { useArrayTranslation } from "../../../../../useArrayTranslation";
 
 function JourneySection() {
     const heading = useArrayTranslation("woocommerce_vision_heading");
     const description = useArrayTranslation("woocommerce_vision_desc");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     return (
         <div className="py-20">
