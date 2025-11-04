@@ -7,6 +7,7 @@ function BlogsSection() {
     const badgeTitle = useArrayTranslation("shopify_blog_badge");
     const heading = useArrayTranslation("shopify_blog_heading");
     const description = useArrayTranslation("shopify_blog_desc");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     const shopifyBlogs = useArrayTranslation("shopify_blogs");
     const viewAllBlogs = useArrayTranslation("view_all_blogs");
@@ -17,23 +18,31 @@ function BlogsSection() {
             <div className="self-stretch inline-flex justify-start items-center gap-4">
                 <div className="pr-36 inline-flex flex-col justify-start items-start gap-2">
                     <BadgeDark badgeTitle={badgeTitle} />
-                    <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">{heading}</div>
-                    <div className="self-stretch opacity-60 justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">{description}</div>
+                    <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">
+                        {heading}
+                    </div>
+                    <div className="self-stretch opacity-60 justify-start text-zinc-100 text-xl font-normal font-['Mona_Sans'] leading-7">
+                        {description}
+                    </div>
                 </div>
 
-                <SecondaryButton title={viewAllBlogs} href={shopifyBlogsUrl} hasLink="true" />
+                <SecondaryButton
+                    title={viewAllBlogs}
+                    href={shopifyBlogsUrl}
+                    hasLink="true"
+                />
             </div>
 
             <div className="self-stretch inline-flex justify-start items-center gap-6">
-                {shopifyBlogs.map((blog, index) =>
+                {shopifyBlogs.map((blog, index) => (
                     <ServiceBlogCard
                         title={blog.title}
                         author={blog.author}
                         publishedDate={blog.publishedDate}
                         blogLink={blog.blogLink}
-                        image={blog.image}
+                        image={cdnUrl + blog.image}
                     />
-                )}
+                ))}
             </div>
         </div>
     );

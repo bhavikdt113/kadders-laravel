@@ -11,6 +11,7 @@ import { TwitterColorIcon } from "../icons/TwitterColorIcon";
 import { LinkedInColorIcon } from "../icons/LinkedInColorIcon";
 
 export const Footer = () => {
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
     const companyLinks = useArrayTranslation("company_links");
     const servicesLinks = useArrayTranslation("service_links");
     const logoText = useArrayTranslation("footer_logo_text");
@@ -88,7 +89,7 @@ export const Footer = () => {
 
             <div className="left-0">
                 <img
-                    src={footerBg}
+                    src={cdnUrl + footerBg}
                     alt="Footer Background"
                     className="absolute w-full bottom-0 opacity-10 left-0"
                 />

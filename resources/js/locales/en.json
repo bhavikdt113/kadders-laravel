@@ -8,7 +8,7 @@
     "slides": [
         {
             "id": 1,
-            "backgroundImage": "/assets/images/hero1.jpg",
+            "backgroundImage": "/images/hero1.jpg",
             "title": "Web Development Company",
             "description": "Kadders is your trusted IT partner delivering scalable software, cloud, and consulting solutions tailored for business growth.",
             "color": "bg-sky-500",
@@ -16,7 +16,7 @@
         },
         {
             "id": 2,
-            "backgroundImage": "/assets/images/hero2.jpg",
+            "backgroundImage": "/images/hero2.jpg",
             "title": "Innovative Cloud Solutions for Challenges",
             "description": "Transform your business with cutting-edge cloud infrastructure and AI-powered solutions designed for scalability and performance.",
             "color": "bg-sky-500",
@@ -24,7 +24,7 @@
         },
         {
             "id": 3,
-            "backgroundImage": "/assets/images/hero3.jpg",
+            "backgroundImage": "/images/hero3.jpg",
             "title": "Expert Consulting Services for Digital Excellence",
             "description": "Our team of experts provides strategic guidance and technical expertise to accelerate your digital transformation journey.",
             "color": "bg-sky-500",
@@ -32,7 +32,7 @@
         },
         {
             "id": 4,
-            "backgroundImage": "/assets/images/hero4.jpg",
+            "backgroundImage": "/images/hero4.jpg",
             "title": "Scalable Software Development Solutions",
             "description": "Custom software development that grows with your business, built with modern technologies and best practices.",
             "color": "bg-sky-500",
@@ -52,21 +52,21 @@
         {
             "title": "Custom Web Development Services",
             "description": "We build fast, responsive websites using modern frameworks like React and Next.js — designed for performance, scalability, and real-world results.",
-            "image": "/assets/images/service-web.png",
+            "image": "/images/service-web.png",
             "href": "#",
             "hasLink": true
         },
         {
             "title": "Digital Marketing Services",
             "description": "Boost your online presence with smart SEO, ad campaigns, and data-driven strategies that help your brand connect and convert.",
-            "image": "/assets/images/seo.png",
+            "image": "/images/seo.png",
             "href": "#",
             "hasLink": true
         },
         {
             "title": "UI/UX Design Services",
             "description": "From wireframes to pixel-perfect screens, we design intuitive user experiences that feel natural and drive engagement.",
-            "image": "/assets/images/uiux.png",
+            "image": "/images/uiux.png",
             "href": "#",
             "hasLink": true
         }
@@ -79,35 +79,35 @@
             "id": 1,
             "title": "Growth-Driven Approach",
             "description": "We build scalable systems that grow with your business.",
-            "imageUrl": "/assets/images/slider-1.png",
+            "imageUrl": "/images/slider-1.png",
             "imageAlt": "Growth-driven approach illustration"
         },
         {
             "id": 2,
             "title": "End-to-End Expertise",
             "description": "From UX to deployment, we cover everything in-house.",
-            "imageUrl": "/assets/images/slider-2.png",
+            "imageUrl": "/images/slider-2.png",
             "imageAlt": "End-to-end expertise illustration"
         },
         {
             "id": 3,
             "title": "Clean Code, Clean Design",
             "description": "Engineering and design teams create seamless experiences.",
-            "imageUrl": "/assets/images/slider-3.png",
+            "imageUrl": "/images/slider-3.png",
             "imageAlt": "Clean code and design illustration"
         },
         {
             "id": 4,
             "title": "Agile & Adaptive",
             "description": "We move fast, iterate smarter, and stay aligned with your goals.",
-            "imageUrl": "/assets/images/slider-4.png",
+            "imageUrl": "/images/slider-4.png",
             "imageAlt": "Agile and adaptive methodology illustration"
         },
         {
             "id": 5,
             "title": "Transparent Communication",
             "description": "We keep you informed at every stage of the process.",
-            "imageUrl": "/assets/images/slider-5.jpg",
+            "imageUrl": "/images/slider-5.jpg",
             "imageAlt": "Transparent communication illustration"
         }
     ],
@@ -119,201 +119,201 @@
     "frontend_technologies": [
         {
             "title": "HTML",
-            "image": "/assets/images/technologies/html.png"
+            "image": "/images/technologies/html.png"
         },
         {
             "title": "CSS3",
-            "image": "/assets/images/technologies/css.svg"
+            "image": "/images/technologies/css.svg"
         },
         {
             "title": "Bootstrap 5",
-            "image": "/assets/images/technologies/bootstrap.svg"
+            "image": "/images/technologies/bootstrap.svg"
         },
         {
             "title": "Tailwind",
-            "image": "/assets/images/technologies/tailwind.svg"
+            "image": "/images/technologies/tailwind.svg"
         },
         {
             "title": "JavaScript",
-            "image": "/assets/images/technologies/js.svg"
+            "image": "/images/technologies/js.svg"
         },
         {
             "title": "JQuery",
-            "image": "/assets/images/technologies/jquery.svg"
+            "image": "/images/technologies/jquery.svg"
         },
         {
             "title": "ReactJs",
-            "image": "/assets/images/technologies/reactjs.svg"
+            "image": "/images/technologies/reactjs.svg"
         },
         {
             "title": "VueJS",
-            "image": "/assets/images/technologies/vuejs.svg"
+            "image": "/images/technologies/vuejs.svg"
         },
         {
             "title": "AngularJS",
-            "image": "/assets/images/technologies/angularjs.svg"
+            "image": "/images/technologies/angularjs.svg"
         },
         {
             "title": "NextJS",
-            "image": "/assets/images/technologies/nextjs.svg"
+            "image": "/images/technologies/nextjs.svg"
         },
         {
             "title": "Remix",
-            "image": "/assets/images/technologies/remix.svg"
+            "image": "/images/technologies/remix.svg"
         },
         {
             "title": "Figma",
-            "image": "/assets/images/technologies/figma.svg"
+            "image": "/images/technologies/figma.svg"
         }
     ],
     "backend_technologies": [
         {
             "title": "PHP",
-            "image": "/assets/images/technologies/php.svg"
+            "image": "/images/technologies/php.svg"
         },
         {
             "title": "Java",
-            "image": "/assets/images/technologies/java.svg"
+            "image": "/images/technologies/java.svg"
         },
         {
             "title": ".NET",
-            "image": "/assets/images/technologies/dotnet.svg"
+            "image": "/images/technologies/dotnet.svg"
         },
         {
             "title": "Python",
-            "image": "/assets/images/technologies/python.svg"
+            "image": "/images/technologies/python.svg"
         },
         {
             "title": "Node",
-            "image": "/assets/images/technologies/nodejs.svg"
+            "image": "/images/technologies/nodejs.svg"
         },
         {
             "title": "Laravel",
-            "image": "/assets/images/technologies/laravel.svg"
+            "image": "/images/technologies/laravel.svg"
         },
         {
             "title": "Yii2",
-            "image": "/assets/images/technologies/yii2.svg"
+            "image": "/images/technologies/yii2.svg"
         },
         {
             "title": "CodeIgnitor",
-            "image": "/assets/images/technologies/codeignitor.svg"
+            "image": "/images/technologies/codeignitor.svg"
         }
     ],
     "mobile_technologies": [
         {
             "title": "React Native",
-            "image": "/assets/images/technologies/react-native.svg"
+            "image": "/images/technologies/react-native.svg"
         },
         {
             "title": "Flutter",
-            "image": "/assets/images/technologies/flutter.svg"
+            "image": "/images/technologies/flutter.svg"
         },
         {
             "title": "Swift",
-            "image": "/assets/images/technologies/swift.svg"
+            "image": "/images/technologies/swift.svg"
         }
     ],
     "ecomm_technologies": [
         {
             "title": "Shopify",
-            "image": "/assets/images/technologies/shopify.svg"
+            "image": "/images/technologies/shopify.svg"
         },
         {
             "title": "WooCommerce",
-            "image": "/assets/images/technologies/woo.svg"
+            "image": "/images/technologies/woo.svg"
         },
         {
             "title": "Odoo",
-            "image": "/assets/images/technologies/odoo.svg"
+            "image": "/images/technologies/odoo.svg"
         },
         {
             "title": "Magento 2",
-            "image": "/assets/images/technologies/magento.svg"
+            "image": "/images/technologies/magento.svg"
         },
         {
             "title": "OpenCart",
-            "image": "/assets/images/technologies/opencart.svg"
+            "image": "/images/technologies/opencart.svg"
         }
     ],
     "cms_technologies": [
         {
             "title": "Wordpress",
-            "image": "/assets/images/technologies/wordpress.svg"
+            "image": "/images/technologies/wordpress.svg"
         },
         {
             "title": "Drupal",
-            "image": "/assets/images/technologies/drupal.svg"
+            "image": "/images/technologies/drupal.svg"
         },
         {
             "title": "Joomla",
-            "image": "/assets/images/technologies/joomla.svg"
+            "image": "/images/technologies/joomla.svg"
         },
         {
             "title": "Wix",
-            "image": "/assets/images/technologies/wix.svg"
+            "image": "/images/technologies/wix.svg"
         },
         {
             "title": "Silverstripe",
-            "image": "/assets/images/technologies/silverstripe.svg"
+            "image": "/images/technologies/silverstripe.svg"
         }
     ],
     "dbms_technologies": [
         {
             "title": "MySQL",
-            "image": "/assets/images/technologies/mysql.svg"
+            "image": "/images/technologies/mysql.svg"
         },
         {
             "title": "MongoDB",
-            "image": "/assets/images/technologies/mongo.svg"
+            "image": "/images/technologies/mongo.svg"
         },
         {
             "title": "PostgreSQL",
-            "image": "/assets/images/technologies/pgsql.svg"
+            "image": "/images/technologies/pgsql.svg"
         },
         {
             "title": "SQlite",
-            "image": "/assets/images/technologies/sqlite.svg"
+            "image": "/images/technologies/sqlite.svg"
         },
         {
             "title": "Firebase",
-            "image": "/assets/images/technologies/firebase.svg"
+            "image": "/images/technologies/firebase.svg"
         }
     ],
     "cloud_technologies": [
         {
             "title": "AWS",
-            "image": "/assets/images/technologies/aws.svg"
+            "image": "/images/technologies/aws.svg"
         },
         {
             "title": "Azure",
-            "image": "/assets/images/technologies/azure.svg"
+            "image": "/images/technologies/azure.svg"
         },
         {
             "title": "Google Cloud",
-            "image": "/assets/images/technologies/google-cloud.svg"
+            "image": "/images/technologies/google-cloud.svg"
         },
         {
             "title": "Digital Ocean",
-            "image": "/assets/images/technologies/digital-ocean.svg"
+            "image": "/images/technologies/digital-ocean.svg"
         }
     ],
     "other_technologies": [
         {
             "title": "Docker",
-            "image": "/assets/images/technologies/docker.svg"
+            "image": "/images/technologies/docker.svg"
         },
         {
             "title": "Git",
-            "image": "/assets/images/technologies/git.svg"
+            "image": "/images/technologies/git.svg"
         },
         {
             "title": "Kubernetes",
-            "image": "/assets/images/technologies/kubernetes.svg"
+            "image": "/images/technologies/kubernetes.svg"
         },
         {
             "title": "Terraform",
-            "image": "/assets/images/technologies/terraform.svg"
+            "image": "/images/technologies/terraform.svg"
         }
     ],
     "why_pricing": "Why engagement model",
@@ -326,7 +326,7 @@
         {
             "title": "Fixed Cost Model",
             "description": "Perfect for well-defined projects with clear requirements and timelines. You get a one-time quote with no surprises.",
-            "imgSrc": "/assets/images/fixed-cost.gif",
+            "imgSrc": "/images/fixed-cost.gif",
             "features": [
                 "You know exactly what you need",
                 "Clear scope and deadlines",
@@ -338,7 +338,7 @@
         {
             "title": "Time & Material",
             "description": "Ideal for evolving projects or when you want flexibility. You pay based on hours worked and materials used",
-            "imgSrc": "/assets/images/time-and-material.gif",
+            "imgSrc": "/images/time-and-material.gif",
             "features": [
                 "You know exactly what you need",
                 "Clear scope and deadlines",
@@ -350,7 +350,7 @@
         {
             "title": "Dedicated Team Model",
             "description": "Get a skilled team that works exclusively on your project — ideal for long-term builds or startups scaling fast.",
-            "imgSrc": "/assets/images/dedicated-team.gif",
+            "imgSrc": "/images/dedicated-team.gif",
             "features": [
                 "You know exactly what you need",
                 "Clear scope and deadlines",
@@ -430,7 +430,7 @@
         "author": "Ayaan Devarajan",
         "publishedDate": "24 Nov. 2024",
         "blogLink": "#",
-        "image": "/assets/images/blog-1.jpg"
+        "image": "/images/blog-1.jpg"
     },
     "blogs": [
         {
@@ -438,7 +438,7 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg",
+            "image": "/images/blog-1.jpg",
             "isLast": false
         },
         {
@@ -446,7 +446,7 @@
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg",
+            "image": "/images/blog-2.jpg",
             "isLast": false
         },
         {
@@ -454,7 +454,7 @@
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg",
+            "image": "/images/blog-3.jpg",
             "isLast": true
         }
     ],
@@ -464,7 +464,7 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg",
+            "image": "/images/blog-1.jpg",
             "isLast": false
         },
         {
@@ -472,7 +472,7 @@
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg",
+            "image": "/images/blog-2.jpg",
             "isLast": false
         },
         {
@@ -480,7 +480,7 @@
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg",
+            "image": "/images/blog-3.jpg",
             "isLast": true
         }
     ],
@@ -490,7 +490,7 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg",
+            "image": "/images/blog-1.jpg",
             "isLast": false
         },
         {
@@ -498,7 +498,7 @@
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg",
+            "image": "/images/blog-2.jpg",
             "isLast": false
         },
         {
@@ -506,7 +506,7 @@
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg",
+            "image": "/images/blog-3.jpg",
             "isLast": true
         }
     ],
@@ -516,7 +516,7 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg",
+            "image": "/images/blog-1.jpg",
             "isLast": false
         },
         {
@@ -524,7 +524,7 @@
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg",
+            "image": "/images/blog-2.jpg",
             "isLast": false
         },
         {
@@ -532,33 +532,33 @@
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg",
+            "image": "/images/blog-3.jpg",
             "isLast": true
         }
     ],
     "php_blogs": [
         {
-            "title": "Explore the Top 5 Web Development Trends for 2025 as the digital landscape evolves.",
+            "title": "Why PHP Still Powers the Web: Insights from the 2025 PHP Landscape Report",
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg",
+            "image": "/images/blog-1.jpg",
             "isLast": false
         },
         {
-            "title": "Mobile-First Design: Why It Matters More Than Ever as the digital landscape evolves.",
+            "title": "PHP 8 Revolution: How JIT, Union Types & Attributes Are Shaping Development",
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg",
+            "image": "/images/blog-2.jpg",
             "isLast": false
         },
         {
-            "title": "Building Brand Credibility Through Content & Strategy as the digital landscape evolves.",
+            "title": "Building Smarter Web Apps: AI, PWAs & Cloud-Native Tools in the PHP Toolbox",
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg",
+            "image": "/images/blog-3.jpg",
             "isLast": true
         }
     ],
@@ -568,14 +568,14 @@
     "locations": [
         {
             "country": "USA",
-            "flagSrc": "/assets/images/us-map.svg",
+            "flagSrc": "/images/us-map.svg",
             "address": "5900 Balcones Drive, Suite 100, Austin, TX, 78731",
             "phone": "+1 (512) 254-9606",
             "salesEmail": "hello@kadders.com"
         },
         {
             "country": "India",
-            "flagSrc": "/assets/images/india-map.svg",
+            "flagSrc": "/images/india-map.svg",
             "address": "4th Floor, Shree Square, near GTPL House, Off Sindhu Bhavan Marg, Bodakdev, Ahmedabad, Gujarat 380059",
             "phone": "+91 63582 63795",
             "salesEmail": "hello@kadders.com"
@@ -618,7 +618,7 @@
         }
     ],
     "footer_logo_text": "Kadders Tech revolutionizes tech with user-friendly solutions. The Kadders Hub simplifies your digital life by integrating with devices.",
-    "footer_bg_img": "/assets/images/footer-bg.png",
+    "footer_bg_img": "/images/footer-bg.png",
     "rights_reserved": "Kadders all rights reserved.",
     "insta_link": "https://www.instagram.com/kadders_tech/",
     "fb_link": "https://www.facebook.com/kadderstech/",
@@ -809,7 +809,7 @@
     "shopify_services_left": [
         {
             "title": "Bespoke Shopify Store Design",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Our bespoke Shopify store design service is all about creating a unique online shopping experience that truly reflects your brand. Instead of relying on generic templates, we design every store from the ground up - making sure it looks professional, matches your brand identity, and speaks directly to your target audience.",
                 "We focus on clean layouts, smooth navigation, and mobile-friendly designs so your customers can shop easily on any device. Each store is built with scalability in mind, meaning it can grow as your business grows. With a perfect balance of design and functionality, we make sure your Shopify store not only looks great but also helps you convert visitors into loyal customers."
@@ -817,21 +817,21 @@
         },
         {
             "title": "Shopify Store Setup",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "At Kadders, our Shopify store setup services help you launch a professional and fully functional eCommerce store. We configure products, categories, payments, and integrations — so you can go live fast and focus on growing your business."
             ]
         },
         {
             "title": "Shopify App Integration",
-            "img": "/assets/images/services/shopify-app-icon.svg",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
                 "Shopify's App Store offers a wide range of powerful tools to boost your eCommerce store's functionality. We help you choose and integrate the right apps — from marketing automation to analytics — ensuring a seamless experience for your customers."
             ]
         },
         {
             "title": "Shopify Theme Customization",
-            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "img": "/images/services/shopify-customize-icon.svg",
             "full": [
                 "We customize Shopify pre-built themes to match your brand and business goals. Our team ensures your Shopify store not only looks unique but also functions seamlessly with added custom features tailored to your specific requirements."
             ]
@@ -840,7 +840,7 @@
     "shopify_services_right": [
         {
             "title": "Platform Migration",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "At Kadders, we provide secure and hassle-free Shopify migration services with zero data loss and no downtime. Our experienced Shopify migration experts ensure a smooth transfer of all your important store data — including product categories, customer details, orders, website content, discount codes, and CMS pages — from your old platform to Shopify.",
                 "Whether you're moving from WooCommerce, Magento, BigCommerce, or any other platform, we make the Shopify store migration process fast, safe, and seamless."
@@ -848,14 +848,14 @@
         },
         {
             "title": "Shopify SEO Optimization",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Our Shopify SEO optimization service ensures your store is search-engine friendly with technical SEO, on-page improvements, keyword targeting, and speed optimization — so more customers find you organically."
             ]
         },
         {
             "title": "Shopify Maintenance and Technical Support",
-            "img": "/assets/images/services/shopify-app-icon.svg",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
                 "From bug fixes and theme updates to new feature implementation, our Shopify maintenance and technical support keeps your store performing at its best — so you can focus on running your business."
             ]
@@ -864,7 +864,7 @@
     "wordpress_services_left": [
         {
             "title": "WordPress Installation and Configuration Services",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "We offer hassle-free WordPress installation and configuration to get your website up and running quickly. With our deep technical expertise, we handle everything from setting up the latest WordPress version, configuring the right themes and plugins, to ensuring your site is secure and optimized for performance.",
                 "Our experienced WordPress developers make the entire process smooth and error-free, so you can focus on growing your business instead of dealing with technical setup."
@@ -872,21 +872,21 @@
         },
         {
             "title": "WordPress Responsive Design",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "As a trusted provider of WordPress development services, we build websites that look great and work smoothly across all devices. Our team focuses on creating responsive WordPress websites that deliver a seamless user experience on desktops, tablets, and mobile phones. From layout to loading speed, every element is carefully optimized to ensure strong website performance, mobile responsiveness, and better SEO results."
             ]
         },
         {
             "title": "Theme development and Customization",
-            "img": "/assets/images/services/shopify-app-icon.svg",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
                 "We offer WordPress theme development and customization services to help you create a unique, professional, and responsive website. Whether you need a theme built from scratch or want to customize an existing one, our expert WordPress developers ensure your site matches your brand, loads fast, and works smoothly on all devices. We also optimize themes for SEO, speed, and user experience to help your website rank better and engage visitors."
             ]
         },
         {
             "title": "WordPress Plugin development & customization",
-            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "img": "/images/services/shopify-customize-icon.svg",
             "full": [
                 "We offer WordPress plugin development and customization services to help you add new features and improve your website's performance. Whether you need a custom WordPress plugin built from scratch or want to modify an existing one, our experts ensure it works smoothly, matches your business needs, and is fully optimized for speed, SEO, and security."
             ]
@@ -895,7 +895,7 @@
     "wordpress_services_right": [
         {
             "title": "API Integration",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Our expert WordPress developers help you integrate powerful APIs to connect your website with external platforms and apps. We offer seamless WordPress API integration, including mobile app integration, WooCommerce API setup, and WordPress multisite management.",
                 "Whether you want to sync data, connect third-party tools, or expand your site's functionality, we can turn your WordPress website into a fully connected, dynamic platform that meets your business needs."
@@ -903,7 +903,7 @@
         },
         {
             "title": "Support and Maintenance",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Our WordPress support and maintenance services keep your website secure, up-to-date, and running smoothly. We handle everything from regular WordPress updates, plugin management, and security monitoring to speed optimization and backup solutions.",
                 "Whether it's a blog, business site, or WooCommerce store, we make sure your WordPress website stays fast, safe, and error-free — so you can focus on your business while we take care of the tech."
@@ -911,7 +911,7 @@
         },
         {
             "title": "WordPress SEO Optimization",
-            "img": "/assets/images/services/shopify-app-icon.svg",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
                 "We offer WordPress SEO optimization services to help your website rank higher on search engines like Google. Our team improves your site's speed, mobile-friendliness, and keyword targeting to increase traffic and visibility. We also optimize meta tags, headings, images, and use SEO-friendly plugins to boost performance. Whether it's a blog, business site, or online store, we make sure your WordPress website is fully optimized for better search engine rankings and user experience."
             ]
@@ -920,28 +920,28 @@
     "woocommerce_services_left": [
         {
             "title": "WooCommerce Store Setup & Configuration",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Get your online store up and running with our complete WooCommerce setup services. From installing WooCommerce on WordPress to configuring payment gateways, shipping options, and tax settings, Kadders ensures your eCommerce store is ready to sell from day one. Our team creates a smooth, user-friendly shopping experience that's fully optimized for mobile, SEO, and performance."
             ]
         },
         {
             "title": "Custom WooCommerce Theme Development",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Stand out from competitors with a tailor-made WooCommerce theme designed for your brand. We create responsive, conversion-focused, and SEO-friendly designs that not only look stunning but also enhance user experience. Whether you want a minimal, modern, or niche-specific WooCommerce design, Kadders delivers themes that drive engagement and sales."
             ]
         },
         {
             "title": "WooCommerce Plugin Development & Integration",
-            "img": "/assets/images/services/shopify-app-icon.svg",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
                 "Expand your store's functionality with custom WooCommerce plugin development and seamless integration. From advanced product filters to subscription management systems, our WooCommerce experts build scalable solutions that work perfectly with your store's existing setup."
             ]
         },
         {
             "title": "WooCommerce Migration Services",
-            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "img": "/images/services/shopify-customize-icon.svg",
             "full": [
                 "Switching platforms? We provide hassle-free WooCommerce migration services from Shopify, Magento, OpenCart, or any other platform — without data loss. Your products, customers, orders, and SEO rankings stay intact, ensuring a smooth transition with zero downtime."
             ]
@@ -950,21 +950,21 @@
     "woocommerce_services_right": [
         {
             "title": "WooCommerce SEO Optimization",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Boost your search rankings and attract more customers with our WooCommerce SEO optimization services. We optimize product pages, site structure, and speed while implementing the best SEO practices for WooCommerce. From keyword targeting to schema markup, we make sure your store ranks higher and sells more."
             ]
         },
         {
             "title": "WooCommerce Maintenance & Support",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Keep your store running at peak performance with our ongoing WooCommerce maintenance and support services. We handle updates, bug fixes, security patches, and performance monitoring, so you can focus on growing your business while we keep everything running smoothly."
             ]
         },
         {
             "title": "WooCommerce Performance Optimization",
-            "img": "/assets/images/services/shopify-app-icon.svg",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
                 "Slow stores lose customers. Our WooCommerce performance optimization service improves site speed, reduces load times, and enhances overall store responsiveness. We use caching, image optimization, and advanced coding techniques to ensure your WooCommerce store delivers a lightning-fast shopping experience."
             ]
@@ -973,7 +973,7 @@
     "php_services_left": [
         {
             "title": "PHP Backend Development",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "We offer expert PHP backend development services to build powerful, fast, and secure web applications. Our skilled PHP developers specialize in writing clean and efficient server-side code using popular PHP frameworks like Laravel, Symfony, CodeIgniter and Yii.",
                 "Our PHP backend solutions are built to ensure high performance, secure data handling, and scalable architecture to support your growing business."
@@ -981,7 +981,7 @@
         },
         {
             "title": "eCommerce Solutions",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
                 "Take your business to the next level with our custom PHP eCommerce development services. We create fast, secure, and fully customizable online stores designed to deliver a smooth shopping experience for your customers.",
                 "Our PHP-based solutions are cost-effective and scalable, perfect for small businesses or growing enterprises. From promotional campaigns, discount coupons, and product inventory management to customer reviews and secure checkouts, we offer everything you need to run a successful eCommerce website."
@@ -989,7 +989,7 @@
         },
         {
             "title": "PHP Performance Optimization Services",
-            "img": "/assets/images/services/shopify-app-icon.svg",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
                 "We offer PHP performance optimization to make your web applications faster and more efficient. Our team analyzes both simple and complex PHP projects to improve speed and overall performance.",
                 "Our PHP optimization process includes:",
@@ -1001,7 +1001,7 @@
         },
         {
             "title": "PHP Maintenance and Support Services",
-            "img": "/assets/images/services/shopify-customize-icon.svg",
+            "img": "/images/services/shopify-customize-icon.svg",
             "full": [
                 "Keep your PHP websites and web applications running smoothly with our reliable PHP maintenance and support services. We help you fix bugs, improve performance, update outdated code, and ensure security. Our experienced PHP developers monitor and maintain your site regularly so it stays fast, secure, and up-to-date. Whether it's a small fix or ongoing support, we make sure your PHP web application works without issues."
             ]
@@ -1010,23 +1010,33 @@
     "php_services_right": [
         {
             "title": "PHP API Development & Integrations",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "img": "/images/services/shopify-store-icon.svg",
             "full": [
-                "Boost your search rankings and attract more customers with our WooCommerce SEO optimization services. We optimize product pages, site structure, and speed while implementing the best SEO practices for WooCommerce. From keyword targeting to schema markup, we make sure your store ranks higher and sells more."
+                "We offer expert PHP custom API development and integration services to connect your web apps with other platforms smoothly. Our skilled PHP developers build secure, fast, and reliable APIs tailored to your business. We integrate major third-party APIs, including:",
+                "Payment Gateways: Stripe, PayPal, Razorpay",
+                "Shipping APIs: ShipRocket, FedEx, DHL",
+                "Social Media: Facebook, Twitter, Instagram",
+                "Google APIs: Maps, Calendar, YouTube",
+                "CRMs: Salesforce, Zoho, HubSpot",
+                "Email Services: Mailchimp, SendGrid, SMTP",
+                "Messaging: Twilio, WhatsApp Business API",
+                "Whether for eCommerce, SaaS, or mobile apps, we ensure secure",
+                "data exchange, scalability, and high-performance using PHP and RESTful APIs."
             ]
         },
         {
-            "title": "WooCommerce Maintenance & Support",
-            "img": "/assets/images/services/shopify-store-icon.svg",
+            "title": "PHP Security Audits and Hardening Services",
+            "img": "/images/services/shopify-app-icon.svg",
             "full": [
-                "Keep your store running at peak performance with our ongoing WooCommerce maintenance and support services. We handle updates, bug fixes, security patches, and performance monitoring, so you can focus on growing your business while we keep everything running smoothly."
-            ]
-        },
-        {
-            "title": "WooCommerce Performance Optimization",
-            "img": "/assets/images/services/shopify-app-icon.svg",
-            "full": [
-                "Slow stores lose customers. Our WooCommerce performance optimization service improves site speed, reduces load times, and enhances overall store responsiveness. We use caching, image optimization, and advanced coding techniques to ensure your WooCommerce store delivers a lightning-fast shopping experience."
+                "We offer complete PHP security audits and hardening services to protect your web applications from threats and vulnerabilities. Our expert team checks every part of your PHP-based website or app to make sure it’s secure, stable, and follows best practices. Our PHP Security Services include:",
+                "Detailed code review to find and fix security issues,",
+                "Encryption implementation for safe data storage and transfer",
+                "Threat modeling to understand and prevent potential attacks",
+                "Server and configuration review to fix weak spots",
+                "Access control setup to prevent unauthorized access",
+                "Security testing to identify vulnerabilities",
+                "Clear documentation for future maintenance and updates",
+                "We help you identify, fix, and prevent security risks in your PHP application to improve its overall safety and performance. Whether you run an eCommerce website, business portal, or custom PHP app, our PHP hardening services ensure your data and users stay protected."
             ]
         }
     ],
@@ -1036,8 +1046,8 @@
     "wordpress_vision_desc": "From Speed to SEO — We Handle It All.",
     "woocommerce_vision_heading": "Ready to Launch Your WooCommerce Store?",
     "woocommerce_vision_desc": "Let's build a store that's uniquely yours.",
-    "php_vision_heading": "Ready to Launch Your WooCommerce Store?",
-    "php_vision_desc": "Let's build a store that's uniquely yours.",
+    "php_vision_heading": "Ready to Build Your Custom PHP Application?",
+    "php_vision_desc": "Let's create a solution that's secure, scalable, and uniquely yours.",
     "shopify_faq_badge": "FAQ's",
     "shopify_faq_heading": "Your Shopify Questions, Our Straight Answers",
     "shopify_faq_desc": "Get clarity on pricing, timelines, migration, and ongoing support for your Shopify store.",
@@ -1158,44 +1168,28 @@
         }
     ],
     "php_faq_badge": "FAQ's",
-    "php_faq_heading": "WooCommerce Answers Made Easy!",
-    "php_faq_desc": "Get clarity on pricing, timelines, migration, and ongoing support for your WooCommerce store.",
+    "php_faq_heading": "Everything You've Wanted to Ask About PHP Development",
+    "php_faq_desc": "Get clarity on timelines, customization, security, and ongoing support for your PHP applications.",
     "php_faqs": [
         {
-            "question": "What WooCommerce development services does Kadders offer?",
-            "answer": "From custom WooCommerce theme design to complex plugin development, store speed optimization, and API integrations, we provide complete WooCommerce solutions tailored to your products, customers, and business goals."
+            "question": "What kind of projects can you build with PHP?",
+            "answer": "From custom web applications to SaaS platforms, APIs, and enterprise solutions, we use PHP to create applications that are tailored to your exact business needs."
         },
         {
-            "question": "Can you create a fully custom WooCommerce store from scratch?",
-            "answer": "Absolutely! We design and develop 100% custom WooCommerce stores that are fast, responsive, and unique to your brand—making sure your customers enjoy a smooth and memorable shopping experience."
+            "question": "Do you only work with Laravel?",
+            "answer": "No - while Laravel is a favorite for many projects, we also work with Symfony, CodeIgniter, and other PHP frameworks depending on what's best for your application."
         },
         {
-            "question": "Do you develop custom WooCommerce plugins?",
-            "answer": "Yes. We can create custom WooCommerce plugins to add advanced features and functionalities that aren't available in off-the-shelf solutions, helping your store stand out from competitors."
+            "question": "How do you ensure my PHP application is secure?",
+            "answer": "We follow industry best practices, run security audits, and use modern frameworks with built-in protections. Firewalls, encryption, and monitoring are all part of keeping your data safe."
         },
         {
-            "question": "How do you ensure my WooCommerce store is secure?",
-            "answer": "We follow industry-leading security best practices, install trusted security tools, set up firewalls, backups, and real-time monitoring systems—so your store stays safe and your customers' data is protected."
+            "question": "Can you integrate my PHP application with other tools?",
+            "answer": "Absolutely. We specialize in API-based integrations — whether that's CRMs, ERPs, payment gateways, or marketing platforms — so your app connects seamlessly to the tools you already use."
         },
         {
-            "question": "Can you speed up my existing WooCommerce store?",
-            "answer": "Yes. We specialize in WooCommerce performance optimization, from caching and image compression to database cleanup and server-side tweaks, ensuring lightning-fast load times that improve conversions."
-        },
-        {
-            "question": "Do you provide multilingual WooCommerce stores?",
-            "answer": "Definitely. We can configure multilingual capabilities so your WooCommerce store can reach customers in multiple languages and expand into global markets with ease."
-        },
-        {
-            "question": "Can you integrate WooCommerce with my CRM or other tools?",
-            "answer": "Yes. We can connect WooCommerce to CRMs, payment gateways, shipping providers, marketing automation tools, and more—so everything works seamlessly together."
-        },
-        {
-            "question": "Do you offer ongoing WooCommerce maintenance?",
-            "answer": "We do. Our WooCommerce maintenance plans include updates, backups, security monitoring, and quick fixes, so your store runs smoothly while you focus on growing your business."
-        },
-        {
-            "question": "Can you migrate my store from another platform to WooCommerce?",
-            "answer": "Yes. We handle smooth migrations from platforms like Shopify, Wix, Magento, or Squarespace to WooCommerce—with zero downtime and no data loss."
+            "question": "Do you provide ongoing support and maintenance?",
+            "answer": "Yes — we don't just launch and leave. Our team offers flexible support plans, performance optimization, and updates to ensure your application continues to run smoothly as your business grows."
         }
     ],
     "shopify_kadders_accordion": [
@@ -1398,7 +1392,7 @@
             "author": "Vihaan Chaudhry",
             "publishedDate": "12 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-1.jpg",
+            "image": "/images/blog-1.jpg",
             "isLast": false
         },
         {
@@ -1406,7 +1400,7 @@
             "author": "Ishita Batra",
             "publishedDate": "15 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-2.jpg",
+            "image": "/images/blog-2.jpg",
             "isLast": false
         },
         {
@@ -1414,7 +1408,7 @@
             "author": "Dev Kapoor",
             "publishedDate": "24 Nov. 2024",
             "blogLink": "#",
-            "image": "/assets/images/blog-3.jpg",
+            "image": "/images/blog-3.jpg",
             "isLast": true
         }
     ],
@@ -1617,34 +1611,34 @@
         {
             "title": "Quick Setup and Launch",
             "desc": "Shopify simplifies store setup with ready-to-use templates and a user-friendly interface, reducing time to market.",
-            "img": "/assets/images/services/shopify-quick-setup.svg"
+            "img": "/images/services/shopify-quick-setup.svg"
         },
         {
             "title": "Secure and Reliable",
             "desc": "With built-in hosting, SSL certificates, and PCI compliance, Shopify ensures your store is secure and trustworthy.",
-            "img": "/assets/images/services/shopify-secure.svg"
+            "img": "/images/services/shopify-secure.svg"
         },
         {
             "title": "Scalable for Growth",
             "desc": "Whether you're starting small or handling thousands of orders, Shopify scales seamlessly as your business grows.",
-            "img": "/assets/images/services/shopify-scalable.svg"
+            "img": "/images/services/shopify-scalable.svg"
         }
     ],
     "shopify_benefits_row_2": [
         {
             "title": "Extensive App Marketplace",
             "desc": "Shopify's app ecosystem provides powerful add-ons for marketing, analytics, shipping, and more.",
-            "img": "/assets/images/services/shopify-app-market.svg"
+            "img": "/images/services/shopify-app-market.svg"
         },
         {
             "title": "Mobile-Friendly Design",
             "desc": "Every Shopify theme is responsive, ensuring a smooth shopping experience across all devices.",
-            "img": "/assets/images/services/shopify-mobile.svg"
+            "img": "/images/services/shopify-mobile.svg"
         },
         {
             "title": "24/7 Support",
             "desc": "Round-the-clock support helps you resolve issues quickly and keep your business running smoothly.",
-            "img": "/assets/images/services/shopify-support.svg"
+            "img": "/images/services/shopify-support.svg"
         }
     ],
     "wordpress_benefits_title": "Benefits of Using WordPress for Web Development",
@@ -1653,34 +1647,34 @@
         {
             "title": "Flexible and Customizable",
             "desc": "With thousands of themes and plugins, WordPress can be tailored to any business need or industry.",
-            "img": "/assets/images/services/wordpress-flexible.svg"
+            "img": "/images/services/wordpress-flexible.svg"
         },
         {
             "title": "User-Friendly CMS",
             "desc": "Its intuitive dashboard makes it easy for anyone to manage content without technical expertise.",
-            "img": "/assets/images/services/wordpress-user-friendly.svg"
+            "img": "/images/services/wordpress-user-friendly.svg"
         },
         {
             "title": "SEO-Friendly Structure",
             "desc": "WordPress is built with SEO best practices in mind, making it easier to rank higher on search engines.",
-            "img": "/assets/images/services/wordpress-seo.svg"
+            "img": "/images/services/wordpress-seo.svg"
         }
     ],
     "wordpress_benefits_row_2": [
         {
             "title": "Huge Community Support",
             "desc": "A large global community ensures continuous improvements, updates, and resources.",
-            "img": "/assets/images/services/wordpress-community.svg"
+            "img": "/images/services/wordpress-community.svg"
         },
         {
             "title": "Cost-Effective Development",
             "desc": "Open-source and budget-friendly, WordPress offers a low barrier to entry without compromising on quality.",
-            "img": "/assets/images/services/wordpress-cost.svg"
+            "img": "/images/services/wordpress-cost.svg"
         },
         {
             "title": "Scalable Performance",
             "desc": "From small business sites to high-traffic portals, WordPress adapts to your growth.",
-            "img": "/assets/images/services/wordpress-performance.svg"
+            "img": "/images/services/wordpress-performance.svg"
         }
     ],
     "woocommerce_benefits_title": "Benefits of Using WooCommerce for E-commerce",
@@ -1689,70 +1683,143 @@
         {
             "title": "Seamless WordPress Integration",
             "desc": "WooCommerce blends perfectly with WordPress, giving you a single platform to manage both content and commerce.",
-            "img": "/assets/images/services/woo-seamless.svg"
+            "img": "/images/services/woo-seamless.svg"
         },
         {
             "title": "Highly Customizable",
             "desc": "From product pages to checkout flows, every element can be customized to fit your brand.",
-            "img": "/assets/images/services/woo-customizable.svg"
+            "img": "/images/services/woo-customizable.svg"
         },
         {
             "title": "Extensive Plugin Ecosystem",
             "desc": "Enhance your store with thousands of plugins for payments, shipping, and marketing.",
-            "img": "/assets/images/services/woo-plugins.svg"
+            "img": "/images/services/woo-plugins.svg"
         }
     ],
     "woocommerce_benefits_row_2": [
         {
             "title": "Scalable for Any Business Size",
             "desc": "WooCommerce supports everything from small stores to large-scale operations with complex needs.",
-            "img": "/assets/images/services/woo-scalable.svg"
+            "img": "/images/services/woo-scalable.svg"
         },
         {
             "title": "Secure Transactions",
             "desc": "Built-in security measures and support for trusted payment gateways keep customer data safe.",
-            "img": "/assets/images/services/woo-secure.svg"
+            "img": "/images/services/woo-secure.svg"
         },
         {
             "title": "Strong Community Support",
             "desc": "A large developer and merchant community ensures regular updates and a wealth of resources.",
-            "img": "/assets/images/services/woo-support.svg"
+            "img": "/images/services/woo-support.svg"
         }
     ],
-    "php_benefits_title": "Benefits of Using WooCommerce for E-commerce",
-    "php_benefits_desc": "WooCommerce brings powerful e-commerce capabilities to WordPress, offering businesses a flexible and customizable way to sell online.",
+    "php_benefits_title": "Benefits of Using PHP for Web App Development",
+    "php_benefits_desc": "PHP offers a cost-effective, secure, and scalable environment for building dynamic web solutions. With its extensive community support and flexibility, it remains a trusted choice for businesses aiming to deliver high-performance applications.",
     "php_benefits_row_1": [
         {
-            "title": "Seamless WordPress Integration",
-            "desc": "WooCommerce blends perfectly with WordPress, giving you a single platform to manage both content and commerce.",
-            "img": "/assets/images/services/woo-seamless.svg"
+            "title": "Versatile and Scalable Solutions",
+            "desc": "PHP makes it easy to build everything from simple websites to complex enterprise platforms. Its adaptability ensures that your application grows seamlessly with your business needs.",
+            "img": "/images/services/php-versatile.svg"
         },
         {
-            "title": "Highly Customizable",
-            "desc": "From product pages to checkout flows, every element can be customized to fit your brand.",
-            "img": "/assets/images/services/woo-customizable.svg"
+            "title": "Accelerated Development Speed",
+            "desc": "Frameworks like Laravel, CodeIgniter, and Symfony speed up development with clean structures and reusable components, enabling faster launch cycles.",
+            "img": "/images/services/php-speed.svg"
         },
         {
-            "title": "Extensive Plugin Ecosystem",
-            "desc": "Enhance your store with thousands of plugins for payments, shipping, and marketing.",
-            "img": "/assets/images/services/woo-plugins.svg"
+            "title": "Cross-Platform Compatibility",
+            "desc": "PHP works smoothly across multiple environments, supporting popular operating systems and web servers to ensure your application runs reliably.",
+            "img": "/images/services/php-cross.svg"
         }
     ],
     "php_benefits_row_2": [
         {
-            "title": "Scalable for Any Business Size",
-            "desc": "WooCommerce supports everything from small stores to large-scale operations with complex needs.",
-            "img": "/assets/images/services/woo-scalable.svg"
+            "title": "Robust Security",
+            "desc": "With built-in security features and strong frameworks, PHP protects against threats like XSS, CSRF, and SQL injection.",
+            "img": "/images/services/php-robust.svg"
         },
         {
-            "title": "Secure Transactions",
-            "desc": "Built-in security measures and support for trusted payment gateways keep customer data safe.",
-            "img": "/assets/images/services/woo-secure.svg"
+            "title": "Rich Ecosystem of Tools",
+            "desc": "A wide range of libraries and packages—such as Composer, PHPUnit, and Redis—streamline development and maintenance.",
+            "img": "/images/services/php-rich.svg"
         },
         {
-            "title": "Strong Community Support",
-            "desc": "A large developer and merchant community ensures regular updates and a wealth of resources.",
-            "img": "/assets/images/services/woo-support.svg"
+            "title": "Easy Integration",
+            "desc": "PHP integrates effortlessly with APIs, databases, and third-party services, making it ideal for modern, connected applications.",
+            "img": "/images/services/php-easy.svg"
+        }
+    ],
+    "our_work_tabs": [
+        "All",
+        "WordPress",
+        "Shopify",
+        "NodeJS",
+        "Python",
+        "Laravel"
+    ],
+    "our_work_projects": [
+        {
+            "id": 1,
+            "title": "Elegant designs focused on reinventing the concept of grace and luxury, reaching the entire world.",
+            "description": "Delivered a custom shopify solution featuring a sleek, user-friendly design, seamless payment integration, and optimized performance to enhance the online shopping experience.",
+            "image": "/images/work/avaro-figlio.png",
+            "tags": ["Shopify", "Symmetry"]
+        },
+        {
+            "id": 2,
+            "title": "natural beauty by combining the most modern technologies into easy-to-use, at-home products.",
+            "description": "Explore cooled conservatories, towering Supertrees, and themed gardens, all crafted to inspire sustainability, wonder, and a deeper connection with nature.",
+            "image": "/images/work/pure-daily-care.png",
+            "tags": ["Shopify", "Modernizr"]
+        },
+        {
+            "id": 3,
+            "title": "Seasonal specialty coffee, ethically and sustainably sourced from small farms around the world, roasted with passion in Barcelona.",
+            "description": "A Shopify-based e-commerce platform featuring a modern design, intuitive navigation, and secure checkout to provide coffee enthusiasts with a seamless online shopping experience.",
+            "image": "/images/work/syra-coffee.png",
+            "tags": ["Shopify", "Squarespace"]
+        },
+        {
+            "id": 4,
+            "title": "Get personalized strength training and weight loss programs with Fit With Pari.",
+            "description": "A custom mobile app built with NodeJS backend, offering personalized workout plans, progress tracking, and nutrition guidance to help users achieve their fitness goals.",
+            "image": "/images/work/fit-with-pari.png",
+            "tags": ["NodeJS", "Yii2", "Microsoft Azure"]
+        },
+        {
+            "id": 5,
+            "title": "Get personalized strength training and weight loss programs with Fit With Pari.",
+            "description": "A custom mobile app built with NodeJS backend, offering personalized workout plans, progress tracking, and nutrition guidance to help users achieve their fitness goals.",
+            "image": "/images/work/flipbooks.png",
+            "tags": ["Laravel"]
+        },
+        {
+            "id": 6,
+            "title": "Passenger app is user-friendly with a straightforward registration process.",
+            "description": "The driver app includes features such as real-time ride requests, navigation, and earnings tracking. The admin panel allows for efficient management of drivers, passengers, and rides.",
+            "image": "/images/work/holland-taxi.png",
+            "tags": ["Laravel", "Yii2", "Socket.IO"]
+        },
+        {
+            "id": 7,
+            "title": "FOr consumers to solve their financial issues and assisted their families to find peace of mind.",
+            "description": "A Wordpress and Webflow-based website for a debt relief company, featuring informative content, user testimonials, and a lead generation form to connect with potential clients.",
+            "image": "/images/work/solvable.png",
+            "tags": ["WordPress", "Webflow"]
+        },
+        {
+            "id": 8,
+            "title": "Debt relief lead generation agency producing tax debt, debt settlement and consolidation leads.",
+            "description": "A Wordpress-based website for a financial services company, featuring a clean design, informative content, and a contact form to connect with potential clients.",
+            "image": "/images/work/flm.png",
+            "tags": ["WordPress", "Contact Form 7"]
+        },
+        {
+            "id": 9,
+            "title": "Linkedin AutoApply for the busy job seekers.",
+            "description": "A Python-based automation tool that streamlines the job application process on LinkedIn by automatically applying to relevant job postings based on user-defined criteria.",
+            "image": "/images/work/linkedin-autoapply.png",
+            "tags": ["Python", "Automation"]
         }
     ]
 }

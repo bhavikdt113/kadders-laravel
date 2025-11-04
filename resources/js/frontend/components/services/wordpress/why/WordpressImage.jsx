@@ -1,7 +1,12 @@
 function WordpressImage() {
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
+
     return (
         <div className="flex flex-col justify-center items-center gap-2 w-[40%]">
-            <img className="h-150 w-150" src="/assets/images/wordpress-logo-big.png" />
+            <img
+                className="h-150 w-150"
+                src={`${cdnUrl}/images/wordpress-logo-big.png`}
+            />
 
             {/* Left side lines */}
             <div>
@@ -43,7 +48,11 @@ function WordpressImage() {
                                     gradientUnits="userSpaceOnUse"
                                 >
                                     <stop stopColor="#0392EA" />
-                                    <stop offset="1" stopColor="#0392EA" stopOpacity="1" />
+                                    <stop
+                                        offset="1"
+                                        stopColor="#0392EA"
+                                        stopOpacity="1"
+                                    />
                                 </linearGradient>
                             </defs>
                         </svg>
@@ -52,7 +61,13 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-28.7rem] left-[-8.2rem] rotate-90">
-                        <svg width="3" height="100" viewBox="0 0 3 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="100"
+                            viewBox="0 0 3 148"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 147.667"
                                 stroke="url(#paint0_linear)"
@@ -64,12 +79,24 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                             <defs>
-                                <linearGradient id="paint0_linear" x1="0.93457" y1="0.137817" x2="0.934564" y2="147.667" gradientUnits="userSpaceOnUse">
+                                <linearGradient
+                                    id="paint0_linear"
+                                    x1="0.93457"
+                                    y1="0.137817"
+                                    x2="0.934564"
+                                    y2="147.667"
+                                    gradientUnits="userSpaceOnUse"
+                                >
                                     <stop stopColor="#0392EA" />
-                                    <stop offset="1" stopColor="#0392EA" stopOpacity="1" />
+                                    <stop
+                                        offset="1"
+                                        stopColor="#0392EA"
+                                        stopOpacity="1"
+                                    />
                                 </linearGradient>
                             </defs>
                         </svg>
@@ -78,7 +105,13 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-25.5rem] left-[-7.3rem] rotate-[-21deg]">
-                        <svg width="3" height="250" viewBox="0 0 3 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="250"
+                            viewBox="0 0 3 250"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 250.667"
                                 stroke="url(#paint0_linear)"
@@ -90,7 +123,8 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                         </svg>
                     </div>
@@ -98,7 +132,13 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-25.5rem] left-[-4.2rem] rotate-[-20deg]">
-                        <svg width="3" height="200" viewBox="0 0 3 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="200"
+                            viewBox="0 0 3 200"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 200.667"
                                 stroke="url(#paint0_linear)"
@@ -110,7 +150,8 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                         </svg>
                     </div>
@@ -118,7 +159,13 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-20.5rem] left-[-1rem] rotate-[21deg]">
-                        <svg width="3" height="180" viewBox="0 0 3 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="180"
+                            viewBox="0 0 3 180"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 180.667"
                                 stroke="url(#paint0_linear)"
@@ -130,7 +177,8 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                         </svg>
                     </div>
@@ -141,7 +189,13 @@ function WordpressImage() {
             <div>
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-29.2rem] left-[1rem] rotate-90">
-                        <svg width="3" height="100" viewBox="0 0 3 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="100"
+                            viewBox="0 0 3 148"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 147.667"
                                 stroke="url(#paint0_linear)"
@@ -153,7 +207,8 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                         </svg>
                     </div>
@@ -161,7 +216,13 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-26rem] left-[1.9rem] rotate-[-21deg]">
-                        <svg width="3" height="260" viewBox="0 0 3 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="260"
+                            viewBox="0 0 3 260"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 260.667"
                                 stroke="url(#paint0_linear)"
@@ -173,7 +234,8 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                         </svg>
                     </div>
@@ -181,7 +243,13 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-26rem] left-[5rem] rotate-[-20deg]">
-                        <svg width="3" height="200" viewBox="0 0 3 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="200"
+                            viewBox="0 0 3 200"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 200.667"
                                 stroke="url(#paint0_linear)"
@@ -193,7 +261,8 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                         </svg>
                     </div>
@@ -201,7 +270,13 @@ function WordpressImage() {
 
                 <div className="flex flex-row relative">
                     <div className="absolute top-[-22.9rem] left-[8.8rem] rotate-[21deg]">
-                        <svg width="3" height="200" viewBox="0 0 3 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <svg
+                            width="3"
+                            height="200"
+                            viewBox="0 0 3 200"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
                             <path
                                 d="M1.43457 0.137817L1.43456 200.667"
                                 stroke="url(#paint0_linear)"
@@ -213,7 +288,8 @@ function WordpressImage() {
                                     values="0,148;6,6;6,6"
                                     keyTimes="0;0.5;1"
                                     dur="4s"
-                                    repeatCount="indefinite" />
+                                    repeatCount="indefinite"
+                                />
                             </path>
                         </svg>
                     </div>

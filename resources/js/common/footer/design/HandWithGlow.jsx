@@ -2,6 +2,8 @@
 import { GlowEffect } from "./GlowEffect";
 
 export const HandWithGlow = () => {
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
+
     return (
         <div>
             <div className="max-sm:hidden">
@@ -10,7 +12,7 @@ export const HandWithGlow = () => {
                     aria-label="Hand with neon glow effect"
                 >
                     <img
-                        src="/assets/images/hand-with-glow.png"
+                        src={`${cdnUrl}/images/hand-with-glow.png`}
                         alt="Hand with neon glare effect"
                         className="absolute top-0 left-0 shrink-0 mix-blend-lighten aspect-[1/1] h-[708px] w-[708px] hand-image"
                         loading="lazy"
@@ -22,11 +24,9 @@ export const HandWithGlow = () => {
             </div>
 
             <div className="md:hidden flex">
-                <section
-                    aria-label="Hand with neon glow effect"
-                >
+                <section aria-label="Hand with neon glow effect">
                     <img
-                        src="/assets/images/hand-with-glow.png"
+                        src={`${cdnUrl}/images/hand-with-glow.png`}
                         alt="Hand with neon glare effect"
                         className="mix-blend-lighten"
                         loading="lazy"

@@ -1,17 +1,16 @@
 import { PrimaryBigButton } from "../../../../../common/PrimaryBigButton";
-import { SecondaryButton } from "../../../../../common/SecondaryButton";
 import { useArrayTranslation } from "../../../../../useArrayTranslation";
 
 function JourneySection() {
     const heading = useArrayTranslation("woocommerce_vision_heading");
     const description = useArrayTranslation("woocommerce_vision_desc");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     return (
         <div className="py-20">
             <div className="self-stretch w-full h-[490px] p-10 lg:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
-
                 <img
-                    src="/assets/images/woocommerce-layer.jpg"
+                    src={`${cdnUrl}/images/woocommerce-layer.jpg`}
                     alt="Background"
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
@@ -43,7 +42,7 @@ function JourneySection() {
 
                 <div className="top-0 justify-end w-full">
                     <img
-                        src="/assets/images/woo-logo-vector.png"
+                        src={`${cdnUrl}/images/woo-logo-vector.png`}
                         alt="Background"
                         className="inset-0 w-[60%] h-full object-cover rounded-[32px] z-9 relative top-0 left-[25rem]"
                     />

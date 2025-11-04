@@ -4,13 +4,13 @@ import { useArrayTranslation } from "../../../../useArrayTranslation";
 function JourneySection() {
     const heading = useArrayTranslation("aboutus_vision_heading");
     const description = useArrayTranslation("aboutus_vision_desc");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     return (
         <div className="py-20">
             <div className="self-stretch w-full h-[490px] p-10 lg:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
-
                 <img
-                    src="/assets/images/aboutus-layer.jpg"
+                    src={`${cdnUrl}/images/aboutus-layer.jpg`}
                     alt="Background"
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
@@ -36,7 +36,10 @@ function JourneySection() {
                     </div>
 
                     <div className="flex flex-row gap-6">
-                        <PrimaryBigButton title="Start your digital journey today" href="#" />
+                        <PrimaryBigButton
+                            title="Start your digital journey today"
+                            href="#"
+                        />
                     </div>
                 </div>
             </div>

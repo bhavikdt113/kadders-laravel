@@ -1,17 +1,16 @@
 import { PrimaryBigButton } from "../../../../common/PrimaryBigButton";
-import { SecondaryButton } from "../../../../common/SecondaryButton";
 import { useArrayTranslation } from "../../../../useArrayTranslation";
 
 function JourneySection() {
     const heading = useArrayTranslation("pricing_vision_heading");
     const description = useArrayTranslation("pricing_vision_desc");
+    const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     return (
         <div className="py-20">
             <div className="self-stretch w-full h-[490px] p-10 lg:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
-
                 <img
-                    src="/assets/images/pricing-layer.jpg"
+                    src={`${cdnUrl}/images/pricing-layer.jpg`}
                     alt="Background"
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
@@ -37,7 +36,10 @@ function JourneySection() {
                     </div>
 
                     <div className="flex flex-row gap-6">
-                        <PrimaryBigButton title="Get your free project consultation" href="#" />
+                        <PrimaryBigButton
+                            title="Get your free project consultation"
+                            href="#"
+                        />
                     </div>
                 </div>
             </div>
