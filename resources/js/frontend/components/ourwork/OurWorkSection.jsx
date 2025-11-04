@@ -65,7 +65,13 @@ export const OurWorkSection = () => {
                         </div>
 
                         <h3 className="text-2xl font-medium text-neutral-900">
-                            {project.title}
+                            <a
+                                href={project.link}
+                                className="cursor-pointer hover:underline"
+                                target="_new"
+                            >
+                                {project.title}
+                            </a>
                         </h3>
                         <p className="text-neutral-500">
                             {project.description}
