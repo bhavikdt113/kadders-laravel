@@ -1829,6 +1829,14 @@
             "image": "/images/work/linkedin-autoapply.png",
             "link": "#",
             "tags": ["Python", "Automation"]
+        },
+        {
+            "id": 10,
+            "title": "Reimagine Early Years SEND management with SENkit.",
+            "description": "A smart and intuitive AI-powered platform that helps Early Years SENCOs and practitioners streamline support for children with Special Educational Needs and Disabilities.",
+            "image": "/images/work/senkit.png",
+            "link": "#",
+            "tags": ["Laravel", "Livewire", "Filament"]
         }
     ]
 }
