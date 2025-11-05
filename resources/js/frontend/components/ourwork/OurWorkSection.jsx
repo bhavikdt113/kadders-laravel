@@ -1,6 +1,8 @@
 import { useState } from "react";
 import BadgeWhite from "../../../common/badges/BadgeWhite";
 import { useArrayTranslation } from "../../../useArrayTranslation";
+import { PrimaryButton } from "../../../common/PrimaryButton";
+import { ArrowUpRight } from "../../../common/icons/ArrowUpRight";
 
 export const OurWorkSection = () => {
     const TABS = useArrayTranslation("our_work_tabs");
@@ -54,24 +56,39 @@ export const OurWorkSection = () => {
                 {filteredProjects.map((project) => (
                     <div
                         key={project.id}
-                        className="p-6 bg-stone-50 rounded-[32px] shadow hover:shadow-lg transition-all duration-300 flex flex-col gap-4"
+                        className="p-6 bg-stone-50 rounded-[32px] shadow hover:shadow-lg hover:outline-10 outline-sky-100 transition-all duration-300 flex flex-col gap-4"
                     >
                         <div className="self-stretch py-14 flex flex-col justify-center items-center gap-2.5">
+                            <div className="absolute transform translate-x-[24rem] translate-y-[-12rem] arrow-icon-wrapper">
+                                <div
+                                    data-show-label="false"
+                                    data-show-leading-icon="false"
+                                    data-show-trailing-icon="true"
+                                    data-size="btn_md"
+                                    data-state="Default"
+                                    data-veriant="Secondary"
+                                    className="w-12 px-6 py-4 bg-white/10 cursor-pointer hover:bg-sky-500 rounded-2xl shadow-[0px_0px_0px_6px_rgba(255,255,255,0.16)] shadow-[0px_2px_1px_0px_rgba(0,117,189,0.20)] outline outline-1 outline-offset-[-1px] outline-sky-500 inline-flex justify-center items-center gap-2 overflow-hidden transition-colors"
+                                >
+                                    <a href={project.link}>
+                                        <ArrowUpRight
+                                            height={20}
+                                            width={20}
+                                            className="arrow-icon"
+                                        />
+                                    </a>
+                                </div>
+                            </div>
                             <img
                                 src={cdnUrl + project.image}
                                 alt={project.title}
-                                className="w-[476px] h-80 rounded-xl shadow-[0px_4px_24px_0px_rgba(0,0,0,0.25)] outline outline-4 outline-white shadow"
+                                height="307"
+                                width="476"
+                                className="w-[476px] h-[307px] object-cover rounded-xl shadow-[0px_4px_24px_0px_rgba(0,0,0,0.25)] outline outline-4 outline-white shadow"
                             />
                         </div>
 
                         <h3 className="text-2xl font-medium text-neutral-900">
-                            <a
-                                href={project.link}
-                                className="cursor-pointer hover:underline"
-                                target="_new"
-                            >
-                                {project.title}
-                            </a>
+                            {project.title}
                         </h3>
                         <p className="text-neutral-500">
                             {project.description}
