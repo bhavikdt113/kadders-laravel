@@ -58,8 +58,8 @@ export const OurWorkSection = () => {
                         key={project.id}
                         className="p-6 bg-stone-50 rounded-[32px] shadow hover:shadow-lg hover:outline-10 outline-sky-100 transition-all duration-300 flex flex-col gap-4"
                     >
-                        <div className="self-stretch py-14 flex flex-col justify-center items-center gap-2.5">
-                            <div className="absolute transform translate-x-[24rem] translate-y-[-12rem] arrow-icon-wrapper">
+                        <div className="relative self-stretch py-14 flex flex-col justify-center items-center gap-2.5">
+                            <div className="absolute right-0 top-0 arrow-icon-wrapper flex justify-end items-start arrow-icon-wrapper">
                                 <div
                                     data-show-label="false"
                                     data-show-leading-icon="false"
