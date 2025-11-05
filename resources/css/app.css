@@ -230,3 +230,11 @@
     top: 57%;
     left: 65%;
 }
+
+.arrow-icon svg path {
+    stroke: #0392EA;
+}
+
+.arrow-icon-wrapper:hover .arrow-icon svg path {
+    stroke: white;
+}
