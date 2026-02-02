@@ -1472,28 +1472,35 @@
     "pricing_model_fixed": [
         {
             "details": [
-                "With a fixed-price model, you agree on the total project cost before any work begins. It's straightforward and works best when your goals, features, timeline, and budget are clearly defined from the start.",
-                "You share your requirements, and the development team helps fine-tune them to align with your vision. Since all key decisions stay in your hands, this model is ideal for projects with a clear scope and no surprises.",
-                "It's perfect when you know exactly what you want — and want it delivered on time and within a set budget."
+                "The Fixed Price Model is a software development engagement where the project scope, deliverables, timeline, and total cost are defined and agreed upon upfront. Once finalized, the project is executed according to the approved plan, ensuring predictable budgets, controlled scope, and on-time delivery. ",
+                "This model works best for projects with clear requirements, stable business objectives, and minimal expected changes, making it ideal for companies that need cost certainty and low delivery risk. "
             ],
             "pros": [
                 {
-                    "title": "Clear Budget Planning",
-                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                    "title": "Cost Predictability",
+                    "sub_title": "Total project cost is fixed from the start, no unexpected expenses or billing overruns."
                 },
                 {
-                    "title": "Defined Scope & Timeline",
-                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                    "title": "Clear Scope & Deliverables",
+                    "sub_title": "Well-documented requirements reduce ambiguity and keep all stakeholders aligned."
+                },
+                {
+                    "title": "Low Financial Risk",
+                    "sub_title": "Ideal for budget-controlled teams and procurement-driven organizations."
                 }
             ],
             "cons": [
                 {
-                    "title": "Clear Budget Planning",
-                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                    "title": "Limited Flexibility",
+                    "sub_title": "Changes to scope after kickoff may require change requests and re-estimation."
                 },
                 {
-                    "title": "Defined Scope & Timeline",
-                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                    "title": "Longer Planning Phase",
+                    "sub_title": "More time is required upfront for requirement gathering and documentation."
+                },
+                {
+                    "title": "Not Ideal for Evolving Ideas",
+                    "sub_title": "Projects with unclear or rapidly changing requirements may feel constrained."
                 }
             ]
         }
@@ -1501,28 +1508,35 @@
     "pricing_model_tm": [
         {
             "details": [
-                "With a fixed-price model, you agree on the total project cost before any work begins. It's straightforward and works best when your goals, features, timeline, and budget are clearly defined from the start.",
-                "You share your requirements, and the development team helps fine-tune them to align with your vision. Since all key decisions stay in your hands, this model is ideal for projects with a clear scope and no surprises.",
-                "It's perfect when you know exactly what you want — and want it delivered on time and within a set budget."
+                "The Time & Material Model is a flexible software development engagement where you pay only for the actual time and resources used. Instead of locking the scope upfront, the project evolves iteratively allowing continuous changes, refinements, and prioritization as business needs grow.",
+                "This model is ideal for projects with dynamic requirements, evolving ideas, or long-term product roadmaps, where adaptability and speed matter more than fixed estimates."
             ],
             "pros": [
                 {
-                    "title": "Clear Budget Planning",
-                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                    "title": "Maximum Flexibility",
+                    "sub_title": "Easily adapt features, priorities, and scope as requirements change."
                 },
                 {
-                    "title": "Defined Scope & Timeline",
-                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                    "title": "Faster Project Kickoff",
+                    "sub_title": "Minimal upfront documentation, start building quickly."
+                },
+                {
+                    "title": "Pay for Actual Work Done",
+                    "sub_title": "Costs are directly tied to effort and progress."
                 }
             ],
             "cons": [
                 {
-                    "title": "Clear Budget Planning",
-                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                    "title": "Budget Uncertainty ",
+                    "sub_title": "Total project cost is not fixed and may vary based on scope changes."
                 },
                 {
-                    "title": "Defined Scope & Timeline",
-                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                    "title": "Requires Active Client Involvement",
+                    "sub_title": "Frequent collaboration and decision-making are essential."
+                },
+                {
+                    "title": "Harder Long-Term Cost Forecasting",
+                    "sub_title": "Not ideal for strict budgets or procurement-heavy organizations."
                 }
             ]
         }
@@ -1530,28 +1544,35 @@
     "pricing_model_dedicated": [
         {
             "details": [
-                "With a fixed-price model, you agree on the total project cost before any work begins. It's straightforward and works best when your goals, features, timeline, and budget are clearly defined from the start.",
-                "You share your requirements, and the development team helps fine-tune them to align with your vision. Since all key decisions stay in your hands, this model is ideal for projects with a clear scope and no surprises.",
-                "It's perfect when you know exactly what you want — and want it delivered on time and within a set budget."
+                "The Dedicated Team Model provides you with a fully committed team of developers, designers, QA engineers, and a project manager who work exclusively on your project. The team functions as an extension of your in-house team, aligned with your processes, tools, and long-term product goals.",
+                "This model is best suited for organizations that need continuous development, full control over priorities, and scalable resources without the overhead of hiring internally."
             ],
             "pros": [
                 {
-                    "title": "Clear Budget Planning",
-                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                    "title": "Full Team Commitment",
+                    "sub_title": "Resources work only on your project, ensuring focus and accountability."
                 },
                 {
-                    "title": "Defined Scope & Timeline",
-                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                    "title": "High Flexibility & Control",
+                    "sub_title": "You can reprioritize tasks, adjust scope, and plan roadmaps in real time."
+                },
+                {
+                    "title": "Scalable Team Size",
+                    "sub_title": "Easily add or reduce resources based on project needs."
                 }
             ],
             "cons": [
                 {
-                    "title": "Clear Budget Planning",
-                    "sub_title": "Know exactly what you'll pay — no surprise costs or scope creep."
+                    "title": "Monthly Retainer Cost",
+                    "sub_title": "Requires a consistent budget commitment."
                 },
                 {
-                    "title": "Defined Scope & Timeline",
-                    "sub_title": "Everything is planned upfront, giving you a predictable delivery schedule and feature set."
+                    "title": "Not Ideal for Short-Term Projects",
+                    "sub_title": "May be excessive for small or one-off feature builds."
+                },
+                {
+                    "title": "Client Involvement Needed",
+                    "sub_title": "Active participation is required to manage priorities and outcomes."
                 }
             ]
         }

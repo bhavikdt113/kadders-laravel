@@ -5,7 +5,7 @@ function PricingContentSection() {
     const badgeTitle = useArrayTranslation("why_pricing");
 
     return (
-        <div className="flex flex-col flex-1 shrink justify-center self-stretch pr-20 my-auto basis-0 min-w-60 max-lg:max-w-[80%]">
+        <div className="flex flex-col flex-1 shrink justify-center self-stretch lg:pr-20 my-auto basis-0 w-full lg:min-w-60 lg:max-w-[80%]">
             <div className="flex flex-col w-full lg:max-w-[80%]">
                 <div className="flex relative flex-col gap-2 items-start self-stretch pr-14 flex-[1_0_0] max-lg:pr-0">
                     <BadgeWhite badgeTitle={badgeTitle} />

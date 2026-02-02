@@ -222,13 +222,25 @@
 }
 
 .handson .map .pins .usa {
-    top: 48%;
+    top: 62%;
     left: 24%;
 }
 
 .handson .map .pins .india {
-    top: 57%;
+    top: 67%;
     left: 65%;
+}
+
+@media (min-width: 64rem) {
+    .handson .map .pins .usa {
+        top:55%;
+        left: 24%;
+    }
+
+    .handson .map .pins .india {
+        top: 60%;
+        left: 65%;
+    }
 }
 
 .arrow-icon svg path {

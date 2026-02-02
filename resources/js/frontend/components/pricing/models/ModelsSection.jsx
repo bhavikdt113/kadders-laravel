@@ -26,7 +26,7 @@ function ModelsSection() {
     const tabs = useArrayTranslation("pricing_tabs");
 
     return (
-        <div className="self-stretch p-20 bg-slate-900 rounded-[32px] inline-flex flex-col justify-start items-start gap-20 w-full" id="pricing-models">
+        <div className="self-stretch p-5 lg:p-20 bg-slate-900 rounded-[32px] inline-flex flex-col justify-start items-start gap-20 w-full" id="pricing-models">
             <div className="self-stretch inline-flex justify-between items-center">
                 <div className="flex-1 inline-flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2">
@@ -122,8 +122,8 @@ function ModelsSection() {
                                         <p key={index} className="text-zinc-100 text-base">{item}</p>
                                     )}
 
-                                    <div className="self-stretch inline-flex justify-start items-start gap-4">
-                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden">
+                                    <div className="self-stretch flex-row lg:inline-flex justify-start items-start gap-4">
+                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">✅ Pros</div>
                                             </div>
@@ -143,7 +143,7 @@ function ModelsSection() {
                                                 )}
                                             </div>
                                         </div>
-                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden">
+                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">⚠️ Cons</div>
                                             </div>
