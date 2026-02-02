@@ -68,13 +68,13 @@ function ModelsSection() {
                                         <p key={index} className="text-zinc-100 text-base">{item}</p>
                                     )}
 
-                                    <div className="self-stretch inline-flex justify-start items-start gap-4">
-                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden">
+                                    <div className="self-stretch flex-row lg:inline-flex justify-start items-start gap-4">
+                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4 w-full">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">✅ Pros</div>
                                             </div>
                                             <div className="self-stretch px-8 pt-4 pb-8 bg-sky-950 flex flex-col justify-start items-start gap-5">
-                                                {fixedPricing[0]["pros"].map((item, index) =>
+                                                {timeMaterialPricing[0]["pros"].map((item, index) =>
                                                     <div className="self-stretch inline-flex justify-start items-start gap-2">
                                                         <div data-svg-wrapper className="relative">
                                                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -89,12 +89,12 @@ function ModelsSection() {
                                                 )}
                                             </div>
                                         </div>
-                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden">
+                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4 w-full">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">⚠️ Cons</div>
                                             </div>
                                             <div className="self-stretch flex-1 px-8 pt-4 pb-8 bg-sky-950 flex flex-col justify-start items-start gap-5">
-                                                {fixedPricing[0]["cons"].map((item, index) =>
+                                                {fixedPricing[0]["pros"].map((item, index) =>
                                                     <div className="self-stretch inline-flex justify-start items-start gap-2">
                                                         <div data-svg-wrapper className="relative">
                                                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -123,7 +123,7 @@ function ModelsSection() {
                                     )}
 
                                     <div className="self-stretch flex-row lg:inline-flex justify-start items-start gap-4">
-                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4">
+                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4 w-full">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">✅ Pros</div>
                                             </div>
@@ -143,7 +143,7 @@ function ModelsSection() {
                                                 )}
                                             </div>
                                         </div>
-                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4">
+                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4 w-full">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">⚠️ Cons</div>
                                             </div>
@@ -176,13 +176,13 @@ function ModelsSection() {
                                         <p key={index} className="text-zinc-100 text-base">{item}</p>
                                     )}
 
-                                    <div className="self-stretch inline-flex justify-start items-start gap-4">
-                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden">
+                                    <div className="self-stretch flex-row lg:inline-flex justify-start items-start gap-4">
+                                        <div className="flex-1 rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4 w-full">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">✅ Pros</div>
                                             </div>
                                             <div className="self-stretch px-8 pt-4 pb-8 bg-sky-950 flex flex-col justify-start items-start gap-5">
-                                                {dedicatedTeamPricing[0]["pros"].map((item, index) =>
+                                                {timeMaterialPricing[0]["pros"].map((item, index) =>
                                                     <div className="self-stretch inline-flex justify-start items-start gap-2">
                                                         <div data-svg-wrapper className="relative">
                                                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -197,12 +197,12 @@ function ModelsSection() {
                                                 )}
                                             </div>
                                         </div>
-                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden">
+                                        <div className="flex-1 self-stretch rounded-[20px] inline-flex flex-col justify-center items-start overflow-hidden mb-4 w-full">
                                             <div className="self-stretch px-8 py-6 bg-sky-950 flex flex-col justify-center items-start gap-5">
                                                 <div className="self-stretch justify-start text-neutral-50 text-lg font-medium font-['Mona_Sans'] leading-relaxed">⚠️ Cons</div>
                                             </div>
                                             <div className="self-stretch flex-1 px-8 pt-4 pb-8 bg-sky-950 flex flex-col justify-start items-start gap-5">
-                                                {dedicatedTeamPricing[0]["cons"].map((item, index) =>
+                                                {dedicatedTeamPricing[0]["pros"].map((item, index) =>
                                                     <div className="self-stretch inline-flex justify-start items-start gap-2">
                                                         <div data-svg-wrapper className="relative">
                                                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
