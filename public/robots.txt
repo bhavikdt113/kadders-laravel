@@ -1,6 +1,7 @@
 User-agent: *
 Disallow: *?
 Disallow: /*.pdf$
+Disallow: /login
 
 User-agent: GPTBot
 User-agent: ChatGPT-User
