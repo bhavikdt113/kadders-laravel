@@ -8,7 +8,7 @@ const LocationsSection = () => {
     return (
         <div className="w-full self-stretch bg-gray-800 inline-flex flex-col justify-start items-start overflow-hidden">
             <div className="bg-slate-900 w-full handson">
-                <div class="map">
+                <div class="map pt-[45px]">
                     <img
                         decoding="async"
                         src={`${cdnUrl}/images/footer-map.png`}
