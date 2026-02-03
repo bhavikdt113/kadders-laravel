@@ -1,6 +1,6 @@
 function WoocommerceImage() {
     return (
-        <div className="flex flex-col justify-center items-center gap-2 w-[40%]">
+        <div className="hidden lg:flex flex-col gap-2 xl:w-[40%] h-[610px] xl:h-auto justify-end items-end">
             <div className="size- p-20 relative rounded-full outline outline-8 outline-offset-[-1px] outline-white inline-flex justify-start items-center gap-4">
                 <div className="size- dash p-20 bg-radial from-neutral-200/50 to-neutral-50 to 69% rounded-full flex justify-start items-center gap-4">
                     <div className="size-24 bg-slate-50 rounded-[720.71px] shadow-[0px_0px_0px_5.771429061889648px_rgba(0,0,0,0.03)] shadow-[0px_0.721428632736206px_2.885714530944824px_0px_rgba(0,0,0,0.12)] flex justify-start items-center gap-2 overflow-hidden">

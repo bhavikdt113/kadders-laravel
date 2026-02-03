@@ -1,6 +1,6 @@
 function ShopifyImage() {
     return (
-        <div className="flex flex-col gap-2 lg:w-[40%] h-[610px] lg:h-auto">
+        <div className="hidden md:flex flex-col gap-2 lg:w-[40%] h-[610px] lg:h-auto">
             <div className="flex items-center justify-center lg:relative top-[-12rem] z-9">
                 <div data-svg-wrapper>
                     <svg width="126" height="126" viewBox="0 0 126 126" fill="none" xmlns="http://www.w3.org/2000/svg">

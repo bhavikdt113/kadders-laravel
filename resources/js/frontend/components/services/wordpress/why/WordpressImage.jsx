@@ -2,20 +2,20 @@ function WordpressImage() {
     const cdnUrl = import.meta.env.VITE_CDN_URL;
 
     return (
-        <div className="flex flex-col justify-center items-center gap-2 w-[40%]">
+        <div className="hidden lg:flex flex-col gap-2 xl:w-[40%] h-[610px] xl:h-auto justify-end items-end">
             <img
-                className="h-150 w-150"
+                className="h-120 w-120"
                 src={`${cdnUrl}/images/wordpress-logo-big.png`}
             />
 
             {/* Left side lines */}
             <div>
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-39.7rem] left-[-20.2rem]">
+                    <div className="absolute top-[-31.7rem] left-[-31.2rem]">
                         <svg
                             className="absolute"
-                            width="648"
-                            height="650"
+                            width="520"
+                            height="520"
                             viewBox="0 0 400 400"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -60,10 +60,10 @@ function WordpressImage() {
                 </div>
 
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-28.7rem] left-[-8.2rem] rotate-90">
+                    <div className="absolute top-[-23.1rem] left-[-21.9rem] rotate-90">
                         <svg
                             width="3"
-                            height="100"
+                            height="80"
                             viewBox="0 0 3 148"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -104,10 +104,10 @@ function WordpressImage() {
                 </div>
 
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-25.5rem] left-[-7.3rem] rotate-[-21deg]">
+                    <div className="absolute top-[-20.5rem] left-[-20.8rem] rotate-[-21deg]">
                         <svg
                             width="3"
-                            height="250"
+                            height="210"
                             viewBox="0 0 3 250"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -131,10 +131,10 @@ function WordpressImage() {
                 </div>
 
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-25.5rem] left-[-4.2rem] rotate-[-20deg]">
+                    <div className="absolute top-[-20.5rem] left-[-18.3rem] rotate-[-20deg]">
                         <svg
                             width="3"
-                            height="200"
+                            height="160"
                             viewBox="0 0 3 200"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -158,10 +158,10 @@ function WordpressImage() {
                 </div>
 
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-20.5rem] left-[-1rem] rotate-[21deg]">
+                    <div className="absolute top-[-15.8rem] left-[-16.1rem] rotate-[21deg]">
                         <svg
                             width="3"
-                            height="180"
+                            height="140"
                             viewBox="0 0 3 180"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -188,10 +188,10 @@ function WordpressImage() {
             {/* Right side lines */}
             <div>
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-29.2rem] left-[1rem] rotate-90">
+                    <div className="absolute top-[-23.6rem] left-[-14.5rem] rotate-90">
                         <svg
                             width="3"
-                            height="100"
+                            height="80"
                             viewBox="0 0 3 148"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -215,10 +215,10 @@ function WordpressImage() {
                 </div>
 
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-26rem] left-[1.9rem] rotate-[-21deg]">
+                    <div className="absolute top-[-21rem] left-[-13.6rem] rotate-[-21deg]">
                         <svg
                             width="3"
-                            height="260"
+                            height="200"
                             viewBox="0 0 3 260"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -242,10 +242,10 @@ function WordpressImage() {
                 </div>
 
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-26rem] left-[5rem] rotate-[-20deg]">
+                    <div className="absolute top-[-21rem] left-[-11rem] rotate-[-20deg]">
                         <svg
                             width="3"
-                            height="200"
+                            height="160"
                             viewBox="0 0 3 200"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"
@@ -269,10 +269,10 @@ function WordpressImage() {
                 </div>
 
                 <div className="flex flex-row relative">
-                    <div className="absolute top-[-22.9rem] left-[8.8rem] rotate-[21deg]">
+                    <div className="absolute top-[-17.9rem] left-[-8.2rem] rotate-[21deg]">
                         <svg
                             width="3"
-                            height="200"
+                            height="160"
                             viewBox="0 0 3 200"
                             fill="none"
                             xmlns="http://www.w3.org/2000/svg"

@@ -22,7 +22,6 @@ function ShopifyContentSection() {
                     engine.
                 </p>
                 <br />
-                <br />
                 <p>
                     Whether you're launching the next line of essentials or scaling an
                     established brand, our team leverages Shopify's power to deliver
@@ -30,13 +29,11 @@ function ShopifyContentSection() {
                     customized for your business goals.
                 </p>
                 <br />
-                <br />
                 <p>
                     From bespoke theme and app integrations to performance optimization
                     and SEO-minded architecture, every element is designed to generate
                     traffic, engagement, and conversions.
                 </p>
-                <br />
                 <br />
                 <p>
                     Kadders makes Shopify a secret weapon — so your brand can sell
