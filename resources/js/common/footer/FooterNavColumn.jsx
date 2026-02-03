@@ -2,7 +2,7 @@ import React from 'react';
 
 export const FooterNavColumn = ({ title, links }) => {
     return (
-        <nav className="flex relative flex-col gap-4 items-start p-6 flex-[1_0_0]" role="navigation" aria-label={title}>
+        <nav className="flex relative flex-col gap-4 items-start p-6 md:flex-[1_0_0]" role="navigation" aria-label={title}>
             <h3 className="relative self-stretch text-xs font-medium tracking-wider leading-5 text-sky-500 uppercase">
                 {title}
             </h3>

@@ -8,16 +8,16 @@ function JourneySection() {
 
     return (
         <div className="py-20">
-            <div className="self-stretch w-full h-[490px] p-10 lg:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
+            <div className="self-stretch w-full h-auto lg:h-[490px] p-10 lg:p-20 relative rounded-[32px] inline-flex justify-start items-start gap-6 overflow-hidden">
                 <img
                     src={`${cdnUrl}/images/php-layer.jpg`}
                     alt="Background"
                     className="absolute inset-0 w-full h-full object-cover z-[-1] rounded-[32px]"
                 />
 
-                <div className="w-full h-[500px] absolute left-0 top-0 bg-gradient-to-b from-teal-950/0 to-teal-950 backdrop-blur-[5px]" />
+                <div className="w-full h-[100%] lg:h-[500px] absolute left-0 top-0 bg-gradient-to-b from-teal-950/0 to-teal-950 backdrop-blur-[5px]" />
 
-                <div className="w-full lg:pr-[160px] inline-flex flex-col justify-start items-start gap-6 z-9">
+                <div className="w-full inline-flex flex-col justify-start items-start gap-6 z-9">
                     <div className="self-stretch flex flex-col justify-start items-start gap-4">
                         <div className="self-stretch flex flex-col justify-start items-center gap-5">
                             <div className="self-stretch flex flex-col justify-start items-start gap-2">
@@ -40,7 +40,7 @@ function JourneySection() {
                     </div>
                 </div>
 
-                <div className="top-0 justify-end w-full">
+                <div className="top-0 justify-end w-full hidden lg:inline-flex">
                     <img
                         src={`${cdnUrl}/images/php-logo.png`}
                         alt="Background"

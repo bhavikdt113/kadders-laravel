@@ -14,9 +14,9 @@ function BlogsSection() {
     const shopifyBlogsUrl = useArrayTranslation("php_blogs_url");
 
     return (
-        <div className="w-full p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-start gap-40 overflow-hidden">
+        <div className="w-full p-5 lg:p-20 relative bg-slate-900 rounded-[32px] inline-flex flex-col justify-center items-start gap-40 overflow-hidden">
             <div className="self-stretch inline-flex justify-start items-center gap-4">
-                <div className="pr-36 inline-flex flex-col justify-start items-start gap-2">
+                <div className="lg:pr-36 inline-flex flex-col justify-start items-start gap-2">
                     <BadgeDark badgeTitle={badgeTitle} />
                     <div className="self-stretch justify-start text-white text-5xl font-medium font-['Mona_Sans'] leading-[57.60px]">
                         {heading}
@@ -33,7 +33,7 @@ function BlogsSection() {
                 />
             </div>
 
-            <div className="self-stretch inline-flex justify-start items-center gap-6">
+            <div className="self-stretch flex flex-col md:flex-row justify-start items-center gap-6">
                 {shopifyBlogs.map((blog, index) => (
                     <ServiceBlogCard
                         title={blog.title}

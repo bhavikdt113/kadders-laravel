@@ -21,8 +21,8 @@ function WhyKaddersSection() {
                     <div className="self-stretch justify-start text-neutral-300 text-xl font-normal font-['Mona_Sans'] leading-7">We deliver high-performing Shopify stores with clean design and solid code.</div>
                 </div>
             </div>
-            <div className="self-stretch lg:inline-flex justify-start items-start gap-6 flex-col gap-6 lg:flex-row">
-                <Accordion className="w-full lg:w-[60%] flex flex-col gap-8 pr-2 lg:pr-30" items={items} />
+            <div className="self-stretch xl:inline-flex justify-start items-start gap-6 flex-col gap-6 xl:flex-row">
+                <Accordion className="w-full xl:w-[60%] flex flex-col gap-8 pr-2 xl:pr-30" items={items} />
 
                 <GoogleReCaptchaProvider reCaptchaKey={document.querySelector('meta[name="recaptcha-key"]').getAttribute('content')}>
                     <QuoteForm quoteFor="shopify" />
