@@ -1,6 +1,6 @@
 export const WordpressHero = () => {
     return (
-        <div className="hidden flex-1 p-3.5 relative rounded-[32px] lg:inline-flex flex-col justify-end items-end gap-3.5">
+        <div className="hidden xl:inline-flex flex-col justify-center items-center gap-2 w-full xl:w-[40%]">
             <svg
                 width="888"
                 height="586"

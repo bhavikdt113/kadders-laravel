@@ -56,10 +56,10 @@ function PhpBestServices() {
     };
 
     return (
-        <div className="self-stretch p-20 bg-slate-900 rounded-[32px] flex flex-col gap-16">
+        <div className="self-stretch p-5 lg:p-20 bg-slate-900 rounded-[32px] flex flex-col gap-16">
             {/* Header */}
-            <div className="self-stretch inline-flex justify-start items-center gap-6">
-                <div className="flex-1 pr-48 inline-flex flex-col justify-start items-start gap-6">
+            <div className="self-stretch inline-flex lg:flex-row flex-col justify-start items-center gap-6">
+                <div className="flex-1 lg:pr-48 inline-flex flex-col justify-start items-start gap-6">
                     <div className="self-stretch flex flex-col justify-start items-start gap-2">
                         <div className="px-3.5 py-1.5 bg-white/10 rounded-xl shadow-[0px_0px_0px_3px_rgba(0,0,0,0.05)] inline-flex justify-center items-center gap-2.5 overflow-hidden">
                             <div className="text-center justify-start text-zinc-100 text-sm font-semibold uppercase leading-tight tracking-widest">
@@ -89,7 +89,7 @@ function PhpBestServices() {
             </div>
 
             {/* Cards */}
-            <div className="flex gap-6 items-start">
+            <div className="flex lg:flex-row flex-col gap-6 items-start">
                 <div className="flex-1 flex flex-col gap-6">
                     {servicesLeft.map((service, index) =>
                         renderCard(service, `L-${index}`)

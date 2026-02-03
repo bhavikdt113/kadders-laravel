@@ -1,6 +1,6 @@
 const LocationCard = ({ country, address, phone }) => {
     return (
-        <div className="self-stretch max-sm:w-[20rem] w-[40rem] pr-6 lg:px-14 py-10 bg-slate-900 inline-flex justify-center items-center overflow-hidden max-sm:justify-start max-sm:items-start">
+        <div className="self-stretch w-full lg:w-[40rem] pr-6 lg:px-14 py-10 bg-slate-900 inline-flex justify-center items-center overflow-hidden max-sm:justify-start max-sm:items-start">
             <div className="w-96 md:p-6 flex justify-center items-start gap-4">
                 <div className="size-24 relative overflow-hidden">
                     <div

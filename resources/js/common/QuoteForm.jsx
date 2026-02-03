@@ -93,7 +93,7 @@ export default function QuoteForm({ quoteFor }) {
     const errorText = (field) => errors[field]?.[0];
 
     return (
-        <div className="flex-1 rounded-3xl outline outline-1 outline-offset-[-1px] outline-neutral-300 lg:inline-flex flex-col justify-start items-start overflow-hidden">
+        <div className="flex-1 rounded-3xl outline outline-1 outline-offset-[-1px] outline-neutral-300 xl:inline-flex flex-col justify-start items-start overflow-hidden">
             <div className="self-stretch px-8 py-5 bg-neutral-50 border-b border-zinc-100 flex flex-col justify-center items-center gap-12">
                 <div className="self-stretch justify-start text-neutral-950 text-2xl font-medium font-['Mona_Sans'] leading-loose">👋🏻 Get a free Quote!</div>
             </div>
